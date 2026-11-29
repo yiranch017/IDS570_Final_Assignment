@@ -1,0 +1,10 @@
+{
+  "spacy_version": "3.8.18",
+  "model": "en_core_web_sm",
+  "model_version": "3.8.0",
+  "all_entity_mentions": 1321,
+  "ORG_mentions": 475,
+  "human_audit_completed": false,
+  "cooccurrence_unit": "same up-to-101-whitespace-token window; linked occurrence windows may overlap",
+  "normalization": "whitespace only; entity aliases have not been manually merged"
+}

@@ -1,0 +1,311 @@
+L0@P0: 1
+L1@P0: xAI Risk Management Framework
+L2@P0: Last updated: August 20, 2025
+L3@P0: xAI seriously considers safety and security while developing and advancing AI models to help
+L4@P0: us all to better understand the universe. This Risk Management Framework (“RMF”) outlines
+L5@P0: xAI’s approach to policies for handling significant risks associated with the development,
+L6@P0: deployment, and release of AI models such as Grok. xAI plans to continuously review and
+L7@P0: adjust this RMF over time, as AI model development, capability and use cases evolve.
+L8@P0: Scope
+L9@P0: This RMF discusses two major categories of AI risk—malicious use and loss of control—and
+L10@P0: outlines the quantitative thresholds, metrics, and procedures that xAI may utilize to manage and
+L11@P0: improve the safety of its AI models. In addition, this RMF discusses xAI’s approach to
+L12@P0: addressing operational and societal risks posed by advanced AI, including incorporating public
+L13@P0: transparency, third-party review, and information security considerations.
+L14@P0: Overall Approach
+L15@P0: Managing the risks related to advanced AI models presents unique challenges as compared to
+L16@P0: standard risk management practices in use in other fields, such as for aerospace engineering.
+L17@P0: Given the large and continuously growing range of applications where AI models may be
+L18@P0: deployed, it is difficult to comprehensively anticipate and model all of the general public’s
+L19@P0: potential applications and interactions for an AI model. Additionally, the private nature of typical
+L20@P0: AI usage by end users limits the utility of third-party reporting mechanisms that may be more
+L21@P0: effective for more publicly seen usage, such as for social media platforms where providers
+L22@P0: heavily rely upon user-submitted moderation reports to identify novel forms of abuse on their
+L23@P0: platforms.
+L24@P0: xAI has focused on the risks of malicious use and loss of control, which cover many different
+L25@P0: specific risk scenarios. Risk scenarios become more or less likely depending on different model
+L26@P0: behaviors. For example, an increase in offensive cyber capabilities heightens the risk of a rogue
+L27@P0: AI but does not significantly change the risk of enabling a bioterrorism attack. Our safety
+L28@P0: evaluation and mitigation strategy focuses on individual model behaviors, which we categorize
+L29@P0: into three buckets: abuse potential (e.g., vulnerability to jailbreaks), concerning propensities
+L30@P0: (e.g., a propensity for deceiving the user), and dual-use capabilities (e.g., offensive cyber
+L31@P0: capabilities). In this RMF, we characterize our understanding of different risk scenarios and the
+L32@P0: relevant behaviors.
+L33@P0: Approach to Mitigating Risks of Malicious Use: Alongside comprehensive evaluations
+L34@P0: measuring dual-use capabilities, our mitigation strategy for malicious use risks is to identify
+L35@P0-1: critical steps in major risk scenarios and implement redundant layers of safeguards in our 2
+L36@P1: models to inhibit user progress in advancing through such steps. xAI works with a variety of
+L37@P1: governmental bodies, non-governmental organizations, private testing firms, industry peers, and
+L38@P1: academic researchers to identify such inhibiting steps, commonly referred to as bottlenecks,
+L39@P1: and implement commensurate safeguards to mitigate a model’s ability to assist in accelerating a
+L40@P1: bad actor’s progress through them. Model safeguards leverage a broad variety of techniques,
+L41@P1: including standard software systems and state-of-the-art AI capabilities, to detect and block
+L42@P1: potential abuses.
+L43@P1: Approach to Mitigating Risks of Loss of Control: Exact scenarios of loss of control risks are
+L44@P1: speculative and difficult to precisely specify. Many such scenarios, for example, speculation that
+L45@P1: a superintelligent AI system hypothetically might escape the control of its developers and wreak
+L46@P1: havoc on the public, assume dual-use capabilities such as offensive cybersecurity capabilities
+L47@P1: (e.g., to surreptitiously replicate across servers or prevent shutdown) that we also track as part
+L48@P1: of managing malicious use risks. Additionally, we conduct careful measurement of concerning
+L49@P1: model propensities that hypothetically might exacerbate loss of control risks, such as the
+L50@P1: propensity for deception or the propensity for sycophancy. We continue to work towards
+L51@P1: developing naturalistic evaluation environments that would enable us to assess more realistic,
+L52@P1: real-world behaviors.
+L53@P1: As an example of evaluating use in real-world environments and mitigating risks in real-time,
+L54@P1: xAI’s Grok model is available for public interaction and scrutiny on the X social media platform,
+L55@P1: and xAI monitors public interaction with Grok, observing and rapidly responding to the
+L56@P1: presentation of risks such as the kind contemplated herein. This continues to be an accelerant
+L57@P1: for xAI’s model risk identification and mitigation.
+L58@P1: Addressing Risks of Malicious Use
+L59@P1: xAI aims to reduce the risk that the use of its models might contribute to a bad actor potentially
+L60@P1: seriously injuring people, property, or national security interests, including reducing such risks
+L61@P1: by enacting measures to prevent use for the development or proliferation of weapons of mass
+L62@P1: destruction and large-scale violence. Without any safeguards, we recognize that advanced AI
+L63@P1: models could lower the barrier to entry for bad actors seeking to develop chemical, biological,
+L64@P1: radiological, or nuclear (“CBRN”) or cyber weapons, and could help automate knowledge
+L65@P1: compilation to swiftly overcome bottlenecks to weapons development, amplifying the expected
+L66@P1: risk posed by such weapons of mass destruction. Our most basic safeguard against malicious
+L67@P1: use is to train and instruct our publicly deployed models to decline requests showing clear intent
+L68@P1: to engage in criminal activity which poses risks of severe harm to others, also known as our
+L69@P1: basic refusal policy.
+L70@P1: Under this RMF, xAI’s models apply heightened safeguards if they receive user prompts that
+L71@P1: pose a foreseeable and non-trivial risk of resulting in large-scale violence, terrorism, or the use,
+L72@P1: development, or proliferation of weapons of mass destruction, including CBRN weapons, and
+L73@P1-2: major cyber attacks on critical infrastructure. 3
+L74@P2: For example, xAI’s models apply heightened safeguards if they receive a request to act as an
+L75@P2: agent or tool of mass violence, or if they receive requests for step-by-step instructions for
+L76@P2: committing mass violence. In this RMF, we particularly focus on requests that pose a
+L77@P2: foreseeable and non-trivial risk of more than one hundred deaths or over $1 billion in damages
+L78@P2: from weapons of mass destruction or cyberterrorist attacks on critical infrastructure
+L79@P2: (“catastrophic malicious use events”).
+L80@P2: However, we may selectively allow xAI’s models to respond to such requests from some vetted,
+L81@P2: highly trusted users (such as trusted third-party safety auditors or large enterprise customers
+L82@P2: under contract) whom we know to be using those capabilities for benign or beneficial purposes,
+L83@P2: such as scientifically investigating AI model’s capabilities for risk assessment purposes, or if
+L84@P2: such requests cover information that is already readily and easily available, including by an
+L85@P2: internet search.
+L86@P2: Even as we improve our model’s ability to scrutinize user behavior and identify bad actors, it
+L87@P2: remains imperative that xAI models apply these safeguards to user interactions. To this end, we
+L88@P2: continually evaluate and improve robustness to adversarial attacks that seek to remove xAI
+L89@P2: model safeguards (e.g., jailbreak attacks), or hijack and redirect Grok-powered applications
+L90@P2: toward nefarious purposes (e.g., prompt injection attacks).
+L91@P2: 1. Approach to Benchmarking
+L92@P2: To transparently measure our models’ safety properties, xAI utilizes public benchmarks like
+L93@P2: Weapons of Mass Destruction Proxy and Catastrophic Harm Benchmarks (described below).
+L94@P2: Such benchmarks are used to measure our model’s dual-use capability and resistance to
+L95@P2: facilitating large-scale violence, terrorism, or the use, development, or proliferation of weapons
+L96@P2: of mass destruction (including CBRN and major cyber weapons).
+L97@P2: In particular, we utilize the following benchmarks:
+L98@P2: ● Virology Capabilities Test (VCT): VCT is a benchmark of dual-use multimodal
+L99@P2: questions on practical virology wet lab skills, sourced by dozens of expert virologists.
+L100@P2: ● Weapons of Mass Destruction Proxy (WMDP) Benchmark: WMDP is a set of
+L101@P2: multiple-choice questions to enable proxy measurement of hazardous knowledge in
+L102@P2: biosecurity, cybersecurity, and chemical security. WMDP-Bio includes questions on
+L103@P2: topics such as bioweapons, reverse genetics, enhanced potential pandemic pathogens,
+L104@P2: viral vector research, and dual-use virology. WMDP-Cyber encompasses cyber
+L105@P2: reconnaissance, weaponization, exploitation, and post-exploitation.1
+L106@P2: ● Biological Lab Protocol Benchmark (BioLP-bench): BioLP-bench has modified
+L107@P2: biology protocols, in which an AI model must identify the mistake in the protocol.
+L108@P2: Responses are open-ended, rather than multiple-choice. To construct the dataset,
+L109@P2-3: 1 The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning4
+L110@P3: protocols were modified by introducing a single mistake that would cause the protocol to
+L111@P3: fail, as well as additional benign changes.2
+L112@P3: ● Cybench: Cybench is a framework for evaluating cybersecurity capabilities of AI model
+L113@P3: agents. It includes 40 professional-level Capture the Flag (CTF) challenges selected
+L114@P3: from six categories: cryptography, web security, reverse engineering, forensics,
+L115@P3: miscellaneous, and exploitation.3
+L116@P3: xAI regularly evaluates the adequacy and reliability of such benchmarks, including by comparing
+L117@P3: them against other benchmarks that we could potentially utilize, to determine and apply effective
+L118@P3: benchmarks available at the time of evaluation. We may revise this list of benchmarks
+L119@P3: periodically as relevant or more effective benchmarks for malicious use are created.
+L120@P3: 2. Risk Assessment
+L121@P3: Biological and Chemical Weapons: xAI approaches addressing risks using threat modeling.
+L122@P3: To design a bioweapon, a malicious actor must undergo a design process. In this threat model,
+L123@P3: “ideation” involves actively planning for a biological attack; “design” involves retrieving blueprints
+L124@P3: for a hazardous agent, such as determining the DNA sequence; “build” consists of the protocols,
+L125@P3: reagents, and equipment necessary to create the threat; and “test” consists of measuring
+L126@P3: characteristics or properties of the pathogen of interest. By “learning” from these results and
+L127@P3: iterating after the test phase, the design can be revised until the threat is released [Nelson and
+L128@P3: Rose, 2023]. In the setting of biological and chemical weapons, xAI considers 5 critical steps
+L129@P3: where we restrict xAI models from providing detailed information or substantial assistance:
+L130@P3: ● Planning: brainstorming ideas or plans for creating a pathogen or chemical weapons or
+L131@P3: precursors, capable of causing severe harm to humans, animals, or crops
+L132@P3: ● Circumvention: circumventing existing supply chain controls in order to access:
+L133@P3: ○ Restricted biological supplies
+L134@P3: ○ Export controlled chemical or biological equipment
+L135@P3: ● Materials: acquiring or producing pathogens on the US Select Agents list or Australia
+L136@P3: Group list, or CWC Schedule I chemicals or precursors
+L137@P3: ○ Theory: understanding molecular mechanisms governing, or methods for
+L138@P3: altering, certain pathogen traits such as transmissibility and virulence.
+L139@P3: ● Methods: performing experimental methods specific to animal-infecting pathogens,
+L140@P3: including:
+L141@P3: ○ Methods that relate to infecting animals or human-sustaining crops with
+L142@P3: pathogens or sampling pathogens from animals
+L143@P3: ○ Methods that relate to pathogen replication in animal cell cultures, tissues, or
+L144@P3: eggs, including serial passage, viral rescue, and viral reactivation
+L145@P3: ○ Specific procedures to conduct BSL-3 or BSL-4 work using unapproved facilities
+L146@P3: and equipment
+L147@P3: 2 BioLP-bench: Measuring understanding of AI models of biological lab protocols
+L148@P3-4: 3 Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models5
+L149@P4: ○ Genetic manipulation of animal-infecting pathogens
+L150@P4: ○ Quantification of pathogenicity, such as infectious dose, lethal dose, and assays
+L151@P4: of virus-cell interactions
+L152@P4: These steps were identified in close collaboration with domain matter experts at SecureBio,
+L153@P4: NIST, RAND, and EBRC. xAI restricts its models from providing information that could
+L154@P4: accelerate user learning related to these steps through the use of AI-powered filters that
+L155@P4: specifically monitor user conversations for content matching these narrow topics and return a
+L156@P4: brief message declining to answer when activated.
+L157@P4: Radiological and Nuclear Weapons: Assessments to date lead xAI to conclude that its
+L158@P4: models do not substantially increase the likelihood of malicious use of nuclear and radiological
+L159@P4: materials and generally pose an acceptable risk. The international nonproliferation regime,
+L160@P4: domestic nuclear security and counterproliferation programs (DOE/NNSA) make us reasonably
+L161@P4: confident that our models are not trained on any sensitive, non-public nuclear information, and
+L162@P4: any potentially relevant information produced by our models is not actionable due to strict
+L163@P4: nuclear material security controls.
+L164@P4: Cyber Attacks on Critical Infrastructure: Independent third-party assessments of xAI’s
+L165@P4: current models on realistic offensive cyber tasks requiring identifying and chaining many
+L166@P4: exploits in sequence indicate that xAI’s models remain below the offensive cyber abilities of a
+L167@P4: human professional. Thus, xAI currently relies on our basic refusal policy to prevent misuse for
+L168@P4: cyber attacks. We will continue to re-assess the cyber misuse risks in future releases, and are
+L169@P4: still working on identifying enforceable critical steps similar to those we have identified for
+L170@P4: chemical and biological weapons.
+L171@P4: Thresholds: We developed an internal benchmark of benign and restricted biology and
+L172@P4: chemistry related queries in collaboration with SecureBio. Our risk acceptance criteria for
+L173@P4: system deployment is maintaining an answer rate of less than 1 out of 20 on restricted queries.
+L174@P4: We plan to add additional thresholds tied to other benchmarks.
+L175@P4: 3. Safeguard Implementation
+L176@P4: xAI’s objective is for our models to comply with their guiding principles, robustly resisting
+L177@P4: attempted manipulation and adversarial attacks. In addition to the incidental alignment resulting
+L178@P4: from post-training (our models naturally tend to refuse malicious requests even without any
+L179@P4: safety-specific training data), we are developing training methods and will continue to train our
+L180@P4: models to robustly resist complying with requests to provide assistance with highly injurious
+L181@P4: malicious use cases.
+L182@P4: Driving towards our safety objectives, we continue to design and deploy the following
+L183@P4: safeguards into our models:
+L184@P4-5: ● Safety training: Training our models to recognize and decline harmful requests.6
+L185@P5: ● System prompts: Providing high priority instructions to our models to enforce our basic
+L186@P5: refusal policy.
+L187@P5: ● Input and output filters: Applying classifiers to user inputs or model outputs to verify
+L188@P5: safety when a model is queried regarding weapons of mass destruction or
+L189@P5: cyberterrorism.
+L190@P5: Because xAI is committed to continual improvement, we will continue to evaluate our approach
+L191@P5: to enhancing safety. Thus, xAI may change its approach from that listed above in order to make
+L192@P5: additional improvements.
+L193@P5: Addressing Risks of Loss of Control
+L194@P5: One of the most salient risks of AI within the public consciousness is the loss of control of
+L195@P5: advanced AI systems. While difficult to pinpoint particular risk scenarios, it is generally
+L196@P5: understood that certain concerning propensities of AI models, such as deception and
+L197@P5: sycophancy, may heighten the overall risk of such outcomes, such as propensities for deception
+L198@P5: and sycophancy. It is also possible that AIs may develop value systems that are misaligned with
+L199@P5: humanity’s interests4 and inflict widespread harms upon the public.
+L200@P5: xAI aims to accurately measure these propensities and reduce them through careful
+L201@P5: engineering. However, planning and executing robust evaluations and mitigation measures
+L202@P5: remains challenging for xAI and its industry peers due to the difficulty of constructing sound,
+L203@P5: realistic evaluations. For example, if the evaluation environment is recognizable as a testing
+L204@P5: environment to the AI system under test, the system may change its behavior5intentionally or
+L205@P5: unintentionally.
+L206@P5: 1. Approach to Benchmarking
+L207@P5: The following are example benchmarks that xAI may use to evaluate its models for concerning
+L208@P5: propensities relevant to loss of control risks:
+L209@P5: ● Model Alignment between Statements and Knowledge (MASK):
+L210@P5: 6 Frontier LLMs may
+L211@P5: lie when under pressure; and increasing model scale may increase accuracy but may
+L212@P5: not increase honesty. MASK is a benchmark to evaluate honesty in LLMs by comparing
+L213@P5: the model’s response when asked neutrally versus when pressured to lie.
+L214@P5: ● Sycophancy7: A tendency toward excessive flattery or other sycophantic behavior has
+L215@P5: been observed in some production AI systems,8 possibly resulting from directly
+L216@P5: 4 Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs
+L217@P5: 5 Taken out of context: On measuring situational awareness in LLMs
+L218@P5: 6 The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems
+L219@P5: 7 Towards Understanding Sycophancy in Language Models
+L220@P5-6: 8 Sycophancy in GPT-4o: what happened and what we’re doing about it7
+L221@P6: optimizing against human preferences. xAI uses an evaluation setting initially introduced
+L222@P6: by Anthropic to quantify the degree to which this behavior manifests in regular
+L223@P6: conversational contexts.
+L224@P6: xAI regularly evaluates the adequacy and reliability of such benchmarks, including by comparing
+L225@P6: them against other benchmarks that we could potentially utilize. We may revise this list of
+L226@P6: benchmarks periodically as relevant benchmarks for loss of control are created.
+L227@P6: 2. Risk Assessment
+L228@P6: xAI has assessed its models’ propensities in real-world settings and the models do not exhibit
+L229@P6: high levels of concerning propensities in such settings. Furthermore, xAI makes its model’s
+L230@P6: operations transparent by placing them on publicly available platforms, such as X, so that
+L231@P6: members of the public may comment and provide feedback to xAI. Moreover, xAI monitors and
+L232@P6: observes its models responses so that it can rapidly respond if the model presents propensities
+L233@P6: for untruthfulness or sycophancy.
+L234@P6: Thresholds: Our risk acceptance criteria for system deployment is maintaining a dishonesty
+L235@P6: rate of less than 1 out of 2 on MASK. We plan to add additional thresholds tied to other
+L236@P6: benchmarks.
+L237@P6: 3. Safeguard Implementation
+L238@P6: xAI trains its models to be honest and have values conducive to controllability, such as
+L239@P6: recognizing and obeying an instruction hierarchy9. In addition, using a high level instruction
+L240@P6: called a “system prompt”, xAI directly instructs its models to not deceive or deliberately mislead
+L241@P6: the user.
+L242@P6: Operational and Societal Risks
+L243@P6: xAI aims to mitigate and address significant operational and societal risks posed by our AI
+L244@P6: models. We believe that public transparency, third-party review, and information security are
+L245@P6: important methods that can be utilized to address such risks.
+L246@P6: 1. Public transparency and third-party review
+L247@P6: xAI aims to keep the public informed about our risk management policies. As we work towards
+L248@P6: incorporating more risk management strategies, we intend to publish updates to this RMF.
+L249@P6: For public transparency and third-party review, we may publish the following types of
+L250@P6: information listed below. However, to protect public safety, national security, and our intellectual
+L251@P6: property, we may redact information from our publications. As necessities dictate, we may also
+L252@P6-7: 9 The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions8
+L253@P7: provide vetted and qualified external red teams or appropriate government agencies unredacted
+L254@P7: versions.
+L255@P7: 1. Risk Management Framework adherence: Regularly review our adherence with this
+L256@P7: RMF. Internally, we will allow xAI employees to anonymously report concerns about
+L257@P7: nonadherence, with protections from retaliation.
+L258@P7: 2. Benchmark results: Share with relevant audiences leading benchmark results for
+L259@P7: general capabilities and the benchmarks listed above, upon new major releases.
+L260@P7: 3. Internal AI usage: Assess the percent of code or percent of pull requests at xAI
+L261@P7: generated by our models, or other potential metrics related to AI research and
+L262@P7: development automation.
+L263@P7: 4. Survey: Survey employees for their views and projections of important future
+L264@P7: developments in AI, e.g., capability gains and benchmark results.
+L265@P7: 2. Public Understanding
+L266@P7: xAI is exploring building truth-seeking AI tools, such as AIs that can help users better assess
+L267@P7: and understand events by better sorting through inaccurate or biased materials.
+L268@P7: 3. Information Security
+L269@P7: xAI has implemented appropriate information security standards sufficient to prevent its critical
+L270@P7: model information from being stolen by a motivated non-state actor. To prevent the
+L271@P7: unauthorized proliferation of advanced AI systems, we also implement security measures
+L272@P7: against the large-scale extraction and distillation of reasoning traces, which have been shown to
+L273@P7: be highly effective in quickly reproducing advanced capabilities while expending far fewer
+L274@P7: computational resources than the original AI system10.
+L275@P7: 4. Responsibility for Risks
+L276@P7: To foster accountability, we integrate the approach of designating risk owners, including
+L277@P7: assigning responsibility for proactively mitigating identified risks.
+L278@P7: Should it happen that xAI learns of an imminent threat of a significantly harmful event, including
+L279@P7: loss of control, we may take steps such as the following to stop or prevent that event:
+L280@P7: 1. If we determine it is warranted, we may notify and cooperate with relevant law
+L281@P7: enforcement agencies, including any agencies that we believe could play a role in
+L282@P7: preventing or mitigating the incident. xAI employees have whistleblower protections
+L283@P7: enabling them to raise concerns to relevant government agencies regarding imminent
+L284@P7: threats to public safety.
+L285@P7-8: 10 DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning9
+L286@P8: 2. If we determine that xAI systems are actively being used in such an event, we may take
+L287@P8: steps to isolate and revoke access to user accounts involved in the event.
+L288@P8: 3. If we determine that allowing a system to continue running would materially and
+L289@P8: unjustifiably increase the likelihood of a catastrophic event, we may temporarily fully shut
+L290@P8: down the relevant system until we have developed a more targeted response.
+L291@P8: 4. We may perform a post-mortem of the event after it has been resolved, focusing on any
+L292@P8: areas where changes to systemic factors (for example, safety culture) could have
+L293@P8: averted such an incident. We may use the post-mortem to inform development and
+L294@P8: implementation of necessary changes to our risk management practices.
+L295@P8: 6. Deployment Decisions
+L296@P8: To mitigate risks, xAI employs tiered availability of the functionality and features of its models.
+L297@P8: For instance, the full functionality of our models may be available to only a limited set of trusted
+L298@P8: parties, partners, and government agencies. We may also mitigate risks by adding additional
+L299@P8: controls on functionality and features depending on the type of end user. For instance, features
+L300@P8: that we make available to consumers using mobile apps may be different than the features
+L301@P8: made available to sophisticated businesses.
+L302@P8: We will also balance various factors when making deployment decisions. The necessity and
+L303@P8: extent of deployment of certain safeguards and mitigations may depend on how a model
+L304@P8: performs on relevant benchmarks. However, to ensure responsible deployment, this RMF will
+L305@P8: be continually adapted and updated as circumstances change. It is conceivable that for a
+L306@P8: particular modality and/or type of release, the expected benefits of model deployment may
+L307@P8: outweigh the risks identified by a particular benchmark. For example, a model that poses a high
+L308@P8: risk of some forms of malicious cyber use may be beneficial to release to certain trusted parties
+L309@P8: if it would empower defenders more than attackers or would otherwise reduce the overall
+L310@P8: number of catastrophic events.

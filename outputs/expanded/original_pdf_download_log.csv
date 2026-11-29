@@ -1,0 +1,5 @@
+document_id,url,retrieved_on,status,pdf_pages,sha256,bytes,notes
+openai_preparedness_v2,https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf,2026-11-28,downloaded,22,fae6e4cc6f7212a010bb9348fc0cde1fe711b9cad426c6a99db97740ee52729b,170399,
+anthropic_rsp_v22,https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf,2026-11-28,downloaded,23,4807f3970c76968a75a6dffa55d8ffe547014522b63c67e261cd02f7b6fc1e39,342638,
+xai_rmf_2025,https://data.x.ai/2025-08-20-xai-risk-management-framework.pdf,2026-11-28,downloaded,9,39fab200a4b36f149c6e24ee00d3e31adc84ed59f95a734290ed80a69de73f74,144214,
+xai_grok4_2025,https://data.x.ai/2025-08-20-grok-4-model-card.pdf,2026-11-28,downloaded,8,54068c0d9570d94dfc63c08247707b8c48045a79b5bbe865af709af95ee14415,252686,

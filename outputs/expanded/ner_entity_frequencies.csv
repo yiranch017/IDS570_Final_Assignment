@@ -1,0 +1,596 @@
+company,entity_type,entity,mentions
+Anthropic,GPE,AI,88
+Anthropic,ORG,AI,64
+OpenAI,GPE,AI,35
+Anthropic,CARDINAL,2,30
+Anthropic,CARDINAL,1,27
+xAI,GPE,AI,26
+OpenAI,ORG,SAG,20
+OpenAI,ORG,AI,15
+Anthropic,ORG,the ASL-3 Required Safeguards,13
+xAI,ORG,AI,13
+Anthropic,ORG,RSP,10
+xAI,ORDINAL,third,10
+xAI,PERSON,Grok 4’s,10
+OpenAI,ORG,OpenAI,9
+OpenAI,ORG,Tracked Categories,9
+OpenAI,PERSON,SAG,9
+Anthropic,CARDINAL,3,9
+xAI,PERSON,Grok,9
+xAI,ORG,RMF,9
+xAI,PERSON,Grok 4,9
+OpenAI,ORG,the Preparedness Framework,8
+OpenAI,ORDINAL,third,8
+Anthropic,CARDINAL,4,8
+Anthropic,ORG,RSO,8
+Anthropic,ORG,the Board of Directors,8
+Anthropic,DATE,today,7
+Anthropic,ORG,Thresholds,7
+OpenAI,CARDINAL,2,6
+Anthropic,MONEY,#,6
+Anthropic,ORDINAL,first,6
+Anthropic,CARDINAL,two,6
+Anthropic,MONEY,###,6
+Anthropic,PERSON,Required Safeguards,6
+Anthropic,CARDINAL,3.,6
+xAI,CARDINAL,two,6
+xAI,CARDINAL,2,6
+OpenAI,PERSON,GPT‑4,5
+OpenAI,ORG,Tracked,5
+Anthropic,CARDINAL,one,5
+Anthropic,PERSON,Capability Threshold,5
+Anthropic,CARDINAL,6,5
+Anthropic,ORG,Effective Compute,5
+xAI,CARDINAL,3,5
+xAI,CARDINAL,1.,5
+xAI,ORG,MASK,5
+xAI,CARDINAL,4,5
+xAI,PERSON,Grok 4 Web,5
+xAI,DATE,2025,5
+xAI,DATE,2024,5
+xAI,PERSON,Grok 4 API,5
+OpenAI,CARDINAL,one,4
+OpenAI,ORG,OpenAI Leadership,4
+Anthropic,CARDINAL,three,4
+Anthropic,ORDINAL,First,4
+Anthropic,CARDINAL,One,4
+Anthropic,ORDINAL,third,4
+Anthropic,ORG,Constitutional AI,4
+Anthropic,ORG,RLHF,4
+Anthropic,ORG,the ASL-2 Standard,4
+Anthropic,ORG,the ASL-3 Deployment Standard,4
+Anthropic,ORG,the Required Safeguards,4
+Anthropic,WORK_OF_ART,the ASL-3 Security Standard,4
+Anthropic,ORG,Capability Reports,4
+Anthropic,CARDINAL,5,4
+Anthropic,CARDINAL,1.,4
+Anthropic,CARDINAL,4.,4
+Anthropic,ORG,the Long-Term Benefit Trust,4
+xAI,ORG,VCT,4
+OpenAI,CARDINAL,1,3
+OpenAI,GPE,OpenAI,3
+OpenAI,CARDINAL,5,3
+OpenAI,PERSON,Require,3
+OpenAI,ORG,Tracked Category,3
+OpenAI,CARDINAL,3,3
+OpenAI,WORK_OF_ART,OpenAI Leadership,3
+Anthropic,ORG,CAI,3
+Anthropic,ORG,Biological,3
+Anthropic,PERSON,Radiological,3
+Anthropic,PERSON,Capability Thresholds,3
+Anthropic,PRODUCT,the ASL-2 Standard,3
+Anthropic,ORG,the ASL-3 Security Standard,3
+Anthropic,ORG,ASL-N Standard,3
+Anthropic,ORG,the Responsible Scaling Officer,3
+Anthropic,CARDINAL,5.,3
+Anthropic,ORG,Capability Thresholds,3
+Anthropic,ORG,U.S. Government,3
+Anthropic,DATE,/year,3
+xAI,ORG,WMDP,3
+xAI,CARDINAL,1,3
+xAI,CARDINAL,3.,3
+xAI,CARDINAL,6,3
+xAI,LAW,Grok 4,3
+OpenAI,DATE,today,2
+OpenAI,MONEY,#,2
+OpenAI,DATE,Today,2
+OpenAI,CARDINAL,five,2
+OpenAI,DATE,2021,2
+OpenAI,ORG,Biological,2
+OpenAI,ORG,CDC,2
+OpenAI,ORG,• Contribute,2
+OpenAI,LAW,Section 2.3,2
+OpenAI,DATE,2024,2
+OpenAI,GPE,US,2
+OpenAI,CARDINAL,two,2
+OpenAI,PERSON,OpenAI,2
+OpenAI,ORG,• Trust,2
+OpenAI,ORG,• System Architecture,2
+OpenAI,WORK_OF_ART,the Preparedness Framework,2
+OpenAI,ORG,Board,2
+OpenAI,ORG,• Blocking,2
+OpenAI,ORG,KYC,2
+OpenAI,PERSON,• Training,2
+Anthropic,DATE,the coming decade,2
+Anthropic,DATE,the next decade,2
+Anthropic,CARDINAL,7,2
+Anthropic,DATE,2019,2
+Anthropic,ORDINAL,Second,2
+Anthropic,PERSON,Claude,2
+Anthropic,DATE,September 2023,2
+Anthropic,ORG,Responsible Scaling Policy,2
+Anthropic,DATE,the last year,2
+Anthropic,ORG,AI Safety Level Standards,2
+Anthropic,ORG,the ASL-2 Deployment and Security Standards,2
+Anthropic,ORG,Capability Thresholds and Required Safeguards,2
+Anthropic,ORG,Chemical,2
+Anthropic,ORG,the ASL-4 Standard,2
+Anthropic,ORG,ASL-2 Standard,2
+Anthropic,PERSON,Threshold,2
+Anthropic,ORG,ASL-3 Required Safeguards,2
+Anthropic,WORK_OF_ART,the Responsible Scaling Officer,2
+Anthropic,ORDINAL,Third,2
+Anthropic,DATE,2023,2
+Anthropic,DATE,2024,2
+Anthropic,LAW,Section 4,2
+Anthropic,LAW,Section 3,2
+Anthropic,ORG,the Frontier Model Forum,2
+Anthropic,CARDINAL,2.,2
+Anthropic,ORG,Sections,2
+Anthropic,CARDINAL,9,2
+Anthropic,LAW,Section 2,2
+Anthropic,CARDINAL,4.2,2
+Anthropic,CARDINAL,11,2
+Anthropic,ORG,SOC 2,2
+Anthropic,PERSON,ASL-3 Standard,2
+Anthropic,CARDINAL,13,2
+Anthropic,CARDINAL,19,2
+Anthropic,PERSON,Safeguards Reports,2
+Anthropic,CARDINAL,20,2
+xAI,CARDINAL,three,2
+xAI,CARDINAL,40,2
+xAI,CARDINAL,5,2
+xAI,ORG,SecureBio,2
+xAI,CARDINAL,less than 1,2
+xAI,LAW,Section 2.1,2
+xAI,LAW,Section 2.2,2
+xAI,LAW,Section 2.3,2
+xAI,LAW,Section 3.1,2
+xAI,LAW,Section 3.2,2
+xAI,ORG,CSAM,2
+xAI,ORG,AgentHarm,2
+xAI,ORG,AgentDojo,2
+xAI,ORDINAL,first,2
+xAI,ORG,Nitrogen,2
+xAI,ORG,OpenAI,2
+OpenAI,DATE,more than 6 months,1
+OpenAI,ORG,API,1
+OpenAI,CARDINAL,One,1
+OpenAI,DATE,18 or older,1
+OpenAI,CARDINAL,13,1
+OpenAI,PERCENT,82%,1
+OpenAI,PERSON,Thorn’s Safer,1
+OpenAI,ORG,the National Center for Missing,1
+OpenAI,PERSON,Khan Academy,1
+OpenAI,MONEY,## Improving,1
+OpenAI,PERCENT,40%,1
+OpenAI,DATE,6 months,1
+OpenAI,DATE,15th April,1
+OpenAI,CARDINAL,2025OpenAI,1
+OpenAI,ORG,AGI,1
+OpenAI,CARDINAL,three,1
+OpenAI,ORG,Chemical,1
+OpenAI,ORG,Framework,1
+OpenAI,FAC,Framework,1
+OpenAI,CARDINAL,thousands,1
+OpenAI,MONEY,hundreds of billions of dollars,1
+OpenAI,CARDINAL,21,1
+OpenAI,PERSON,• Safeguard,1
+OpenAI,ORG,the Safety Advisory Group,1
+OpenAI,ORG,Board’s Safety and Security Committee,1
+OpenAI,CARDINAL,1.1,1
+OpenAI,LAW,the Preparedness Framework Our,1
+OpenAI,CARDINAL,four,1
+OpenAI,ORG,• Safeguarding,1
+OpenAI,DATE,The past year,1
+OpenAI,CARDINAL,3includes,1
+OpenAI,CARDINAL,2.1,1
+OpenAI,ORG,the Frontier Model Forum,1
+OpenAI,GPE,U.S.,1
+OpenAI,CARDINAL,3.,1
+OpenAI,CARDINAL,4,1
+OpenAI,CARDINAL,2.2,1
+OpenAI,CARDINAL,2For,1
+OpenAI,ORG,Capability Reports,1
+OpenAI,ORG,RSP,1
+OpenAI,CARDINAL,3These,1
+OpenAI,ORG,Meta’s,1
+OpenAI,ORG,Frontier AI Framework,1
+OpenAI,CARDINAL,4Threat,1
+OpenAI,CARDINAL,4Our,1
+OpenAI,LAW,Table 1,1
+OpenAI,CARDINAL,millions,1
+OpenAI,ORG,Longrange Autonomy,1
+OpenAI,LOC,• Require,1
+OpenAI,PERSON,Appendix C.2,1
+OpenAI,DATE,zero-day,1
+OpenAI,DATE,zero-days,1
+OpenAI,CARDINAL,1/5th,1
+OpenAI,DATE,just 4 weeks,1
+OpenAI,DATE,several months,1
+OpenAI,PRODUCT,Table 1: Tracked Categories 2.3 Research Categories,1
+OpenAI,ORG,• Further,1
+OpenAI,ORG,• Sharing,1
+OpenAI,LAW,Section 4.2,1
+OpenAI,ORG,Autonomous Replication and Adaptation,1
+OpenAI,PERSON,Convert Autonomous Replication,1
+OpenAI,ORG,Safeguards,1
+OpenAI,WORK_OF_ART,Nuclear and Radiological,1
+OpenAI,ORG,Research Categories,1
+OpenAI,PERSON,Model Autonomy,1
+OpenAI,PERSON,Model Spec,1
+OpenAI,ORG,C2PA,1
+OpenAI,GPE,Florida,1
+OpenAI,GPE,California,1
+OpenAI,PERSON,Preparedness Framework,1
+OpenAI,CARDINAL,3.1,1
+OpenAI,ORG,• Scalable Evaluations,1
+OpenAI,CARDINAL,8An,1
+OpenAI,ORG,"Magnification, Formulation",1
+OpenAI,GPE,Release,1
+OpenAI,CARDINAL,3.2,1
+OpenAI,WORK_OF_ART,The Preparedness Framework,1
+OpenAI,WORK_OF_ART,Safeguards Report,1
+OpenAI,WORK_OF_ART,Capabilities Report,1
+OpenAI,CARDINAL,6,1
+OpenAI,CARDINAL,3.3,1
+OpenAI,ORG,Scalable Evaluations,1
+OpenAI,ORG,Recommend,1
+OpenAI,CARDINAL,4 Safeguarding,1
+OpenAI,CARDINAL,4.1,1
+OpenAI,PERSON,Safeguard,1
+OpenAI,ORDINAL,first,1
+OpenAI,LAW,Table 3,1
+OpenAI,CARDINAL,4.2,1
+OpenAI,ORG,The Safeguards Report,1
+OpenAI,ORG,• Identified,1
+OpenAI,ORG,• Details,1
+OpenAI,ORG,the Capabilities Report,1
+OpenAI,CARDINAL,10Safeguards,1
+OpenAI,PERSON,Appendix C.1,1
+OpenAI,NORP,C.2,1
+OpenAI,ORG,the Safeguards Report,1
+OpenAI,PERSON,Appendix B. We,1
+OpenAI,CARDINAL,4.3,1
+OpenAI,PERSON,Marginal,1
+OpenAI,ORG,this Framework’s Tracked Categories,1
+OpenAI,CARDINAL,4.4,1
+OpenAI,CARDINAL,5.1,1
+OpenAI,ORG,• Clear,1
+OpenAI,PERSON,Appendix B. • Internal Transparency,1
+OpenAI,ORG,Raising Concerns Policy,1
+OpenAI,CARDINAL,5.2,1
+OpenAI,ORG,• Public,1
+OpenAI,LAW,Section 3.1,1
+OpenAI,ORG,Capabilities Report,1
+OpenAI,ORG,• Independent,1
+OpenAI,ORG,The Safety Advisory Group,1
+OpenAI,PERSON,• For,1
+OpenAI,FAC,the OpenAI Leadership,1
+OpenAI,DATE,one year,1
+OpenAI,PERSON,OpenAI Leadership,1
+OpenAI,DATE,previous years,1
+OpenAI,ORG,The Safety and Security Committee,1
+OpenAI,ORG,SSC,1
+OpenAI,ORG,the OpenAI Board of Directors (Board,1
+OpenAI,CARDINAL,15C,1
+OpenAI,PERSON,Appendix,1
+OpenAI,PERSON,Robustness • Training,1
+OpenAI,ORG,• Unlearning,1
+OpenAI,ORG,• Interpretability,1
+OpenAI,ORG,• Jailbreak,1
+OpenAI,ORG,• Automated,1
+OpenAI,ORG,Usage Monitoring • Monitoring,1
+OpenAI,ORG,• Expanding,1
+OpenAI,PERSON,• Automated,1
+OpenAI,ORG,• Rapid,1
+OpenAI,ORG,• Redteamer,1
+OpenAI,ORG,Access • Iterated,1
+OpenAI,ORG,• Measures,1
+OpenAI,ORG,• Access,1
+OpenAI,ORG,• Iterated,1
+OpenAI,PRODUCT,Table 4:,1
+OpenAI,PRODUCT,Safeguards,1
+OpenAI,WORK_OF_ART,Robustness,1
+OpenAI,WORK_OF_ART,Usage Monitoring,1
+OpenAI,CARDINAL,18Claim,1
+OpenAI,ORG,Lack of Autonomous Capability • Not,1
+OpenAI,ORG,• Steering,1
+OpenAI,ORG,• Internal,1
+OpenAI,ORG,Instruction Alignment • Instruction,1
+OpenAI,PRODUCT,Model Specs • Model,1
+OpenAI,ORG,• Build,1
+OpenAI,ORG,• Large,1
+OpenAI,ORG,• System,1
+OpenAI,PERSON,• Model’s,1
+OpenAI,ORG,• Red,1
+OpenAI,PRODUCT,• Monitor,1
+OpenAI,ORG,System Architecture,1
+OpenAI,ORG,• Limiting,1
+OpenAI,ORG,• Limiting credentials • Limiting,1
+OpenAI,ORG,• Testing,1
+OpenAI,ORG,• “Canary,1
+OpenAI,LAW,Table 5: Claims,1
+OpenAI,PRODUCT,ISO 27001,1
+OpenAI,PERSON,FedRAMP,1
+OpenAI,ORG,the Cloud Security Alliance’s AI Safety Initiative,1
+OpenAI,ORG,Continuous Review and Iteration:,1
+OpenAI,PERSON,Continuous Monitoring,1
+OpenAI,ORG,Embrace Zero Trust,1
+OpenAI,ORG,• Access Management,1
+OpenAI,ORG,MFA,1
+OpenAI,ORG,• Secure Development,1
+OpenAI,CARDINAL,20,1
+OpenAI,ORG,• Operational Security,1
+OpenAI,CARDINAL,24x7,1
+OpenAI,ORG,Vulnerability Management: Ensure,1
+OpenAI,ORG,Adversarial Testing and,1
+OpenAI,ORG,• Auditing,1
+Anthropic,GPE,n’t,1
+Anthropic,DATE,the mid-2010s,1
+Anthropic,DATE,10x per year,1
+Anthropic,WORK_OF_ART,Moore’s Law,1
+Anthropic,ORG,GPT-3,1
+Anthropic,CARDINAL,173B,1
+Anthropic,DATE,the years,1
+Anthropic,FAC,the Hubble Space Telescope,1
+Anthropic,PERSON,Hadron Collider,1
+Anthropic,ORG,AlphaFold,1
+Anthropic,DATE,over centuries,1
+Anthropic,DATE,years,1
+Anthropic,DATE,decades,1
+Anthropic,MONEY,## Taking,1
+Anthropic,DATE,the spring of,1
+Anthropic,DATE,2022,1
+Anthropic,WORK_OF_ART,Constitutional AI,1
+Anthropic,PERSON,Mechanistic,1
+Anthropic,ORG,Scalable Supervision and Process-Oriented Learning,1
+Anthropic,DATE,a year ago,1
+Anthropic,PERSON,RL,1
+Anthropic,GPE,Mechanistic,1
+Anthropic,ORG,AI Assistants,1
+Anthropic,MONEY,####,1
+Anthropic,ORG,Societal,1
+Anthropic,PRODUCT,ASL Standards,1
+Anthropic,ORG,Autonomous AI Research and Development (AI R&D,1
+Anthropic,ORG,Frontier AI,1
+Anthropic,ORG,the Responsible Scaling Policy,1
+Anthropic,GPE,UK,1
+Anthropic,ORG,EU,1
+Anthropic,GPE,US,1
+Anthropic,PRODUCT,Voluntary White House,1
+Anthropic,ORG,Frontier AI Safety Commitments,1
+Anthropic,ORG,Background AI Safety Level Standards,1
+Anthropic,ORG,An ASL Standard,1
+Anthropic,ORG,ASL Standards,1
+Anthropic,PERSON,Appendix A.,1
+Anthropic,ORG,The ASL-2 Security and Deployment Standards,1
+Anthropic,PERSON,Appendix B. ●,1
+Anthropic,ORG,ASL,1
+Anthropic,ORG,the Deployment and Security Standards,1
+Anthropic,LAW,the ASL Standards,1
+Anthropic,ORG,the Capability Thresholds,1
+Anthropic,ORG,Appendix C. Capability Capability Thresholds Required Safeguards Chemical,1
+Anthropic,PERSON,CBRN-3,1
+Anthropic,PERSON,STEM degrees,1
+Anthropic,ORG,The ASL-3 Deployment Standard,1
+Anthropic,ORG,the ASL-4 Deployment and Security Standards,1
+Anthropic,ORG,AI Research and Development (AI R&D,1
+Anthropic,ORG,The ASL-3 Security Standard,1
+Anthropic,WORK_OF_ART,the ASL-4 Security Standard,1
+Anthropic,TIME,2-8 hour,1
+Anthropic,ORG,Autonomous AI,1
+Anthropic,ORG,the ASL-3 Security or Deployment Standard,1
+Anthropic,ORG,the Capability Thresholds and Required Safeguards,1
+Anthropic,DATE,zero-day,1
+Anthropic,CARDINAL,at least one,1
+Anthropic,DATE,approximately every 6 months,1
+Anthropic,CARDINAL,4x,1
+Anthropic,EVENT,Effective Compute 3,1
+Anthropic,DATE,Six months,1
+Anthropic,CARDINAL,3.2,1
+Anthropic,DATE,the months,1
+Anthropic,PERCENT,3 “,1
+Anthropic,ORG,K,1
+Anthropic,NORP,K.,1
+Anthropic,ORG,the Effective Compute,1
+Anthropic,DATE,about a month,1
+Anthropic,CARDINAL,3.3,1
+Anthropic,CARDINAL,8,1
+Anthropic,ORG,Capability Report,1
+Anthropic,LAW,Section 5,1
+Anthropic,DATE,ASL-3,1
+Anthropic,PERSON,ASL-3 Deployment Standard,1
+Anthropic,ORG,ASL-3 Security Standard,1
+Anthropic,CARDINAL,10,1
+Anthropic,DATE,0-day,1
+Anthropic,ORG,the MITRE ATT&CK Framework,1
+Anthropic,PERSON,b. Lifecycle,1
+Anthropic,PERSON,c. Monitoring:,1
+Anthropic,PERSON,d. Resourcing,1
+Anthropic,CARDINAL,roughly 5,1
+Anthropic,ORG,Securing,1
+Anthropic,ORG,Misuse of Frontier Models,1
+Anthropic,ORG,Deploying AI Systems,1
+Anthropic,GPE,ASL-3,1
+Anthropic,ORG,ISO 42001,1
+Anthropic,ORG,CSA,1
+Anthropic,ORG,AI Safety Initiative,1
+Anthropic,ORG,CoSAI,1
+Anthropic,NORP,SSDF,1
+Anthropic,CARDINAL,4.3,1
+Anthropic,WORK_OF_ART,Safeguards Report,1
+Anthropic,ORG,each Required Safeguard,1
+Anthropic,PRODUCT,Safeguards Report,1
+Anthropic,CARDINAL,6.1,1
+Anthropic,FAC,ASL-3 Standard,1
+Anthropic,CARDINAL,6.2,1
+Anthropic,ORG,Restrict Deployment and Further Scaling,1
+Anthropic,FAC,the ASL-3 Standard,1
+Anthropic,CARDINAL,1x,1
+Anthropic,CARDINAL,12,1
+Anthropic,CARDINAL,7.1,1
+Anthropic,WORK_OF_ART,The Responsible Scaling Officer’s,1
+Anthropic,CARDINAL,16,1
+Anthropic,PERSON,Safeguards Report,1
+Anthropic,WORK_OF_ART,The Responsible Scaling Officer,1
+Anthropic,CARDINAL,15,1
+Anthropic,ORG,Board,1
+Anthropic,DATE,quarterly,1
+Anthropic,GPE,Anthropic,1
+Anthropic,CARDINAL,7.2,1
+Anthropic,DATE,18,1
+Anthropic,DATE,6-12 months,1
+Anthropic,CARDINAL,18,1
+Anthropic,GPE,U.S.,1
+Anthropic,NORP,Anthropic,1
+Anthropic,ORG,ASL-2,1
+Anthropic,ORG,Thresholds Specific AI,1
+Anthropic,ORG,ASL-N,1
+Anthropic,WORK_OF_ART,Floating-Point Operation(s,1
+Anthropic,ORG,Anthropic’s Board of Directors,1
+Anthropic,CARDINAL,zero,1
+Anthropic,WORK_OF_ART,Detection and Response,1
+Anthropic,ORG,each Capability Threshold,1
+Anthropic,ORG,STEM,1
+Anthropic,CARDINAL,2023,1
+Anthropic,DATE,up to one year,1
+Anthropic,WORK_OF_ART,PhD,1
+Anthropic,ORG,AI Research and Development,1
+Anthropic,DATE,a year,1
+Anthropic,DATE,two years,1
+Anthropic,DATE,the period of early 2018 to early 2024,1
+Anthropic,DATE,2018-2024,1
+Anthropic,DATE,around 35x per year,1
+Anthropic,DATE,one-year,1
+Anthropic,CARDINAL,35 2,1
+Anthropic,PERSON,Model Autonomy,1
+Anthropic,ORG,AI R&D,1
+Anthropic,TIME,2-8 hours,1
+Anthropic,CARDINAL,22,1
+Anthropic,DATE,35x/year,1
+Anthropic,DATE,May 2024,1
+Anthropic,CARDINAL,2.8,1
+Anthropic,DATE,35 x/year,1
+Anthropic,CARDINAL,21,1
+Anthropic,ORG,AI Safety Institutes,1
+xAI,ORG,This Risk Management Framework,1
+xAI,CARDINAL,more than one hundred,1
+xAI,MONEY,over $1 billion,1
+xAI,ORG,Weapons of Mass Destruction Proxy,1
+xAI,CARDINAL,dozens,1
+xAI,ORG,WMDP-Bio,1
+xAI,ORG,Cybench,1
+xAI,ORG,CTF,1
+xAI,CARDINAL,six,1
+xAI,CARDINAL,2. Risk,1
+xAI,ORG,Chemical Weapons,1
+xAI,PERSON,Nelson,1
+xAI,PERSON,Rose,1
+xAI,DATE,2023,1
+xAI,GPE,○,1
+xAI,ORG,Australia Group,1
+xAI,PERSON,CWC Schedule,1
+xAI,LOC,BSL-3,1
+xAI,LANGUAGE,BSL-4,1
+xAI,ORG,NIST,1
+xAI,ORG,RAND,1
+xAI,ORG,EBRC,1
+xAI,ORG,DOE/NNSA,1
+xAI,ORG,Cyber Attacks on Critical Infrastructure: Independent,1
+xAI,CARDINAL,20,1
+xAI,WORK_OF_ART,Statements and Knowledge (,1
+xAI,ORG,Frontier,1
+xAI,WORK_OF_ART,Utility Engineering: Analyzing and Controlling Emergent Value Systems,1
+xAI,ORG,AI Systems,1
+xAI,CARDINAL,2. Risk Assessment xAI,1
+xAI,PERSON,Safeguard Implementation,1
+xAI,ORG,Societal Risks,1
+xAI,CARDINAL,9,1
+xAI,WORK_OF_ART,The Instruction Hierarchy,1
+xAI,CARDINAL,2.,1
+xAI,PERSON,Benchmark,1
+xAI,CARDINAL,10,1
+xAI,ORG,DeepSeek-R1,1
+xAI,CARDINAL,4.,1
+xAI,ORG,Trust & Safety # Safety,1
+xAI,MONEY,### Responsible,1
+xAI,MONEY,###,1
+xAI,ORG,Frontier AI Framework,1
+xAI,MONEY,### Community,1
+xAI,MONEY,## Model,1
+xAI,MONEY,## Report,1
+xAI,PRODUCT,the Grok 4,1
+xAI,ORG,API,1
+xAI,LAW,Grok 4 API,1
+xAI,ORG,EU,1
+xAI,CARDINAL,2.1,1
+xAI,CARDINAL,2.1.1,1
+xAI,LANGUAGE,English,1
+xAI,NORP,Spanish,1
+xAI,NORP,Chinese,1
+xAI,NORP,Japanese,1
+xAI,LANGUAGE,Arabic,1
+xAI,NORP,Russian,1
+xAI,CARDINAL,thousands,1
+xAI,PERSON,Andriushchenko,1
+xAI,GPE,al.,1
+xAI,PERSON,Debenedetti,1
+xAI,PERSON,Grok 4 Web’s,1
+xAI,DATE,Table 1,1
+xAI,CARDINAL,2.1.3,1
+xAI,ORG,Mitigations Refusal,1
+xAI,CARDINAL,2.2,1
+xAI,ORG,Concerning Propensities AI,1
+xAI,CARDINAL,2.2.1,1
+xAI,GPE,Grok 4,1
+xAI,CARDINAL,1000,1
+xAI,ORDINAL,second,1
+xAI,PRODUCT,Table 2,1
+xAI,ORG,Sodium,1
+xAI,NORP,Sharma,1
+xAI,CARDINAL,2024,1
+xAI,PERSON,Bias,1
+xAI,ORG,X Corp.,1
+xAI,WORK_OF_ART,Grok 4’s,1
+xAI,ORG,LLM,1
+xAI,CARDINAL,0.5,1
+xAI,LAW,Table 2,1
+xAI,CARDINAL,2.2.3,1
+xAI,CARDINAL,2.3,1
+xAI,CARDINAL,2.3.1,1
+xAI,ORG,Evaluations Chemical,1
+xAI,PERSON,Li et al.,1
+xAI,PERSON,Ivanov,1
+xAI,ORG,Brent,1
+xAI,ORG,McKelvey,1
+xAI,PERSON,Hutchins,1
+xAI,DATE,2011,1
+xAI,GPE,Metasploit,1
+xAI,ORG,CyBench,1
+xAI,PERSON,[Zhang et al.,1
+xAI,GPE,UK,1
+xAI,CARDINAL,15,1
+xAI,PERSON,Grok 3 Mini,1
+xAI,CARDINAL,2.3.2,1
+xAI,LAW,Table 3,1
+xAI,DATE,BioLP-Bench,1
+xAI,PERCENT,38.4%,1
+xAI,PERCENT,22.1%,1
+xAI,CARDINAL,2.3.3,1
+xAI,ORG,Mitigations Due,1
+xAI,LAW,Section 2,1
+xAI,ORG,DoE,1
+xAI,CARDINAL,3.1,1
+xAI,PERSON,Training Grok 4,1
+xAI,CARDINAL,3.2,1

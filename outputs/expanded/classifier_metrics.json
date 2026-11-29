@@ -1,0 +1,146 @@
+[
+  {
+    "variant": "original",
+    "macro_f1": 0.48877448877448876,
+    "label_mode": "weak",
+    "evaluation_target": "agreement with heuristic labels; not human semantic accuracy",
+    "majority_baseline_macro_f1": 0.4521072796934866,
+    "classification_report": {
+      "GOVERNANCE": {
+        "precision": 0.5,
+        "recall": 0.04,
+        "f1-score": 0.07407407407407407,
+        "support": 25.0
+      },
+      "TECHNICAL": {
+        "precision": 0.8297872340425532,
+        "recall": 0.9915254237288136,
+        "f1-score": 0.9034749034749034,
+        "support": 118.0
+      },
+      "accuracy": 0.8251748251748252,
+      "macro avg": {
+        "precision": 0.6648936170212766,
+        "recall": 0.5157627118644068,
+        "f1-score": 0.48877448877448876,
+        "support": 143.0
+      },
+      "weighted avg": {
+        "precision": 0.772132123195953,
+        "recall": 0.8251748251748252,
+        "f1-score": 0.7584747584747584,
+        "support": 143.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "GOVERNANCE",
+      "TECHNICAL"
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        24
+      ],
+      [
+        1,
+        117
+      ]
+    ]
+  },
+  {
+    "variant": "company_policy_names_masked",
+    "macro_f1": 0.48877448877448876,
+    "label_mode": "weak",
+    "evaluation_target": "agreement with heuristic labels; not human semantic accuracy",
+    "majority_baseline_macro_f1": 0.4521072796934866,
+    "classification_report": {
+      "GOVERNANCE": {
+        "precision": 0.5,
+        "recall": 0.04,
+        "f1-score": 0.07407407407407407,
+        "support": 25.0
+      },
+      "TECHNICAL": {
+        "precision": 0.8297872340425532,
+        "recall": 0.9915254237288136,
+        "f1-score": 0.9034749034749034,
+        "support": 118.0
+      },
+      "accuracy": 0.8251748251748252,
+      "macro avg": {
+        "precision": 0.6648936170212766,
+        "recall": 0.5157627118644068,
+        "f1-score": 0.48877448877448876,
+        "support": 143.0
+      },
+      "weighted avg": {
+        "precision": 0.772132123195953,
+        "recall": 0.8251748251748252,
+        "f1-score": 0.7584747584747584,
+        "support": 143.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "GOVERNANCE",
+      "TECHNICAL"
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        24
+      ],
+      [
+        1,
+        117
+      ]
+    ]
+  },
+  {
+    "variant": "names_and_rule_cues_masked",
+    "macro_f1": 0.48877448877448876,
+    "label_mode": "weak",
+    "evaluation_target": "agreement with heuristic labels; not human semantic accuracy",
+    "majority_baseline_macro_f1": 0.4521072796934866,
+    "classification_report": {
+      "GOVERNANCE": {
+        "precision": 0.5,
+        "recall": 0.04,
+        "f1-score": 0.07407407407407407,
+        "support": 25.0
+      },
+      "TECHNICAL": {
+        "precision": 0.8297872340425532,
+        "recall": 0.9915254237288136,
+        "f1-score": 0.9034749034749034,
+        "support": 118.0
+      },
+      "accuracy": 0.8251748251748252,
+      "macro avg": {
+        "precision": 0.6648936170212766,
+        "recall": 0.5157627118644068,
+        "f1-score": 0.48877448877448876,
+        "support": 143.0
+      },
+      "weighted avg": {
+        "precision": 0.772132123195953,
+        "recall": 0.8251748251748252,
+        "f1-score": 0.7584747584747584,
+        "support": 143.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "GOVERNANCE",
+      "TECHNICAL"
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        24
+      ],
+      [
+        1,
+        117
+      ]
+    ]
+  }
+]

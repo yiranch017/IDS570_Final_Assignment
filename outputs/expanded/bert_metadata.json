@@ -1,0 +1,14 @@
+{
+  "model": "google-bert/bert-base-uncased",
+  "revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+  "transformers_version": "5.24.1",
+  "torch_version": "2.15.0",
+  "vectors": 157,
+  "dimensions": 768,
+  "pooling": "mean last four hidden layers, then mean focal WordPieces only",
+  "keyword": "literal safety only; other spellings are not pooled into semantic clusters",
+  "device": "cpu",
+  "fine_tuned": false,
+  "semantic_validation_completed": false,
+  "warning": "exploratory geometric groups require close reading; PCA cannot validate frames"
+}

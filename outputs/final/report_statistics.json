@@ -1,0 +1,10 @@
+{
+  "documents": 7,
+  "words": 30824,
+  "keyword_occurrences": 421,
+  "literal_safety": 157,
+  "nontraining_occurrences": 278,
+  "near_half_all": 66,
+  "near_half_nontraining": 59,
+  "interpretation": "Predictions are model outputs, not estimated frame prevalence; close readings are assistant-produced and user-unreviewed."
+}

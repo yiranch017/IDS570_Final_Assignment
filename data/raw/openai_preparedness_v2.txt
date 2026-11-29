@@ -1,0 +1,1008 @@
+L0@P0: Preparedness Framework
+L1@P0-1: Version 2. Last updated: 15th April, 2025OpenAI’s mission is to ensure that AGI (artificial general intelligence) benefits all of humanity. To pursue
+L2@P1: that mission, we are committed to safely developing and deploying highly capable AI systems, which
+L3@P1: create significant benefits and also bring new risks. We build for safety at every step and share our
+L4@P1: learnings so that society can make well-informed choices to manage new risks from frontier AI.
+L5@P1: The Preparedness Framework is OpenAI’s approach to tracking and preparing for frontier capabilities
+L6@P1: that create new risks of severe harm.1 We currently focus this work on three areas of frontier capability,
+L7@P1: which we call Tracked Categories:
+L8@P1: • Biological and Chemical capabilities that, in addition to unlocking discoveries and cures, can also
+L9@P1: reduce barriers to creating and using biological or chemical weapons.
+L10@P1: • Cybersecurity capabilities that, in addition to helping protect vulnerable systems, can also create
+L11@P1: new risks of scaled cyberattacks and vulnerability exploitation.
+L12@P1: • AI Self-improvement capabilities that, in addition to unlocking helpful capabilities faster, could
+L13@P1: also create new challenges for human control of AI systems.
+L14@P1: In each area, we develop and maintain a threat model that identifies the risks of severe harm and sets
+L15@P1: thresholds we can measure to tell us when the models get capable enough to meaningfully pose these
+L16@P1: risks. We won’t deploy these very capable models until we’ve built safeguards to sufficiently minimize
+L17@P1: the associated risks of severe harm. This Framework lays out the kinds of safeguards we expect to need,
+L18@P1: and how we’ll confirm internally and show externally that the safeguards are sufficient.
+L19@P1: In this updated version of the Framework we also introduce a set of Research Categories. These are
+L20@P1: areas of capability that could pose risks of severe harm, that do not yet meet our criteria to be Tracked
+L21@P1: Categories, and where we are investing now to further develop our threat models and capability elicitation
+L22@P1: techniques.
+L23@P1: We are constantly refining our practices and advancing the science, to unlock the benefits of these
+L24@P1: technologies while addressing their risks. This revision of the Preparedness Framework focuses on the
+L25@P1: safeguards we expect will be needed for future models more capable than those we have today.
+L26@P1: 1 By “severe harm” in this document, we mean the death or grave injury of thousands of people or hundreds of billions of
+L27@P1: dollars of economic damage. Our safety stack addresses a broad spectrum of risks, including many with harms below this severity.
+L28@P1: In choosing to set a high bar here, we aim to ensure that the most severe risks receive attention commensurate with their magnitude.
+L29@P1-2: 1Contents
+L30@P2: 1 Introduction 3
+L31@P2: 1.1 Why we’re updating the Preparedness Framework . . . . . . . . . . . . . . . . . . . . . . . 3
+L32@P2: 2 Deciding where to focus 4
+L33@P2: 2.1 Holistic risk assessment and categorization . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+L34@P2: 2.2 Tracked Categories . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+L35@P2: 2.3 Research Categories . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+L36@P2: 3 Measuring capabilities 8
+L37@P2: 3.1 Evaluation approach . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+L38@P2: 3.2 Testing scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+L39@P2: 3.3 Capability threshold determinations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+L40@P2: 4 Safeguarding against severe harm 10
+L41@P2: 4.1 Safeguard selection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+L42@P2: 4.2 Safeguard sufficiency . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+L43@P2: 4.3 Marginal risk . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+L44@P2: 4.4 Increasing safeguards before internal use and further development . . . . . . . . . . . . . 12
+L45@P2: 5 Building trust 12
+L46@P2: 5.1 Internal governance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+L47@P2: 5.2 Transparency and external participation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+L48@P2: A Change log 14
+L49@P2: B Decision-making practices 15
+L50@P2: C Illustrative safeguards, controls, and efficacy assessments 16
+L51@P2: C.1 Safeguards against malicious users . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+L52@P2: C.2 Safeguards against a misaligned model . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+L53@P2: C.3 Security controls . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20
+L54@P2-3: 21 Introduction
+L55@P3: We believe there are a limited number of AI capabilities that could pose new risks of severe harm. In
+L56@P3: order to safely unlock the beneficial uses of frontier AI capabilities, we exercise particular caution and
+L57@P3: implement safeguards that sufficiently minimize the risk of severe harm in these areas. To do this, we:
+L58@P3: • Decide where to focus – we use a holistic risk assessment to decide which frontier capability
+L59@P3: categories to track or research further, and to define threshold levels of those capabilities that are
+L60@P3: associated with meaningful increases in risk of severe harm.
+L61@P3: • Measure capabilities associated with risks of severe harms – we run in–scope models through
+L62@P3: frontier capability evaluations to measure the full extent of model capabilities before we deploy
+L63@P3: our models and during development. Our capability elicitation efforts are designed to detect the
+L64@P3: threshold levels of capability that we have identified as enabling meaningful increases in risk of
+L65@P3: severe harms.
+L66@P3: • Safeguard against severe harms – we evaluate the likelihood that severe harms could actually
+L67@P3: occur in the context of deployment, using threat models that take our safeguards into account. We
+L68@P3: do not deploy models that reach a High capability threshold until the associated risks that they pose
+L69@P3: are sufficiently minimized. If a model under development reaches a Critical capability threshold,
+L70@P3: we also require safeguards to sufficiently minimize the associated risks during development,
+L71@P3: irrespective of deployment plans.
+L72@P3: • Build trust – we engage with subject–matter experts across and beyond OpenAI to inform these
+L73@P3: efforts and to build confidence that we are meeting our commitments and effectively managing
+L74@P3: risk.
+L75@P3: An internal, cross-functional group of OpenAI leaders called the Safety Advisory Group (SAG) oversees
+L76@P3: the Preparedness Framework and makes expert recommendations on the level and type of safeguards
+L77@P3: required for deploying frontier capabilities safely and securely. OpenAI Leadership can approve or reject
+L78@P3: these recommendations, and our Board’s Safety and Security Committee provides oversight of these
+L79@P3: decisions.
+L80@P3: 1.1 Why we’re updating the Preparedness Framework
+L81@P3: Our environment is changing in four key ways:
+L82@P3: • Safeguarding stronger models will require more planning and coordination. Until now, our
+L83@P3: models’ own limitations have given us confidence that, in the areas tracked under the Preparedness
+L84@P3: Framework, they were safe to deploy. Our evaluations have so far shown that even our most
+L85@P3: advanced models, even without safeguards in place, aren’t yet capable enough to pose severe risks
+L86@P3: in areas like bio- or cybersecurity. We are on the cusp of systems that can do new science, and that
+L87@P3: are increasingly agentic - systems that will soon have the capability to create meaningful risk of
+L88@P3: severe harm. This means we will need to design and deploy safeguards we can rely on for safety
+L89@P3: and security – which requires a new level of planning and coordination across the company, beyond
+L90@P3: what’s needed to measure capabilities.
+L91@P3: • More frequent deployments require scalable evaluations. Today, we’re able to develop and deploy
+L92@P3: better models more often than ever thanks to reasoning advances that can unlock new capabilities
+L93@P3: without as much training as the previous paradigm. As a result, it’s important to embrace methods
+L94@P3: that scale, including scalable capability evaluations that work well for a faster cadence of model
+L95@P3: deployment, as well as periodic deeper dives that validate those scalable evaluations.
+L96@P3: • A highly dynamic development landscape for frontier AI makes it important for us to share our
+L97@P3: latest thinking. With a growing number of labs producing frontier AI models, it is more important
+L98@P3: than ever for us and other labs to contribute to community efforts on frontier safety and security,
+L99@P3: including by adapting safety work for the reasoning paradigm and for increasingly agentic systems,
+L100@P3: and advocating for and contributing to advanced protection measures in a world of continual
+L101@P3: frontier AI proliferation.
+L102@P3: • We and the broader field have gained more experience and built conviction on how to do this
+L103@P3: work. The past year of research and deployment on safety frameworks both at OpenAI and across
+L104@P3: the AI field have given us greater clarity on how to prioritize and approach categories of risk. This
+L105@P3-4: 3includes our threat modelling, development work on new capability evaluations, and external
+L106@P4: consultations, as well as relevant publications from external researchers and updated frameworks
+L107@P4: from industry peers.2
+L108@P4: 2 Deciding where to focus
+L109@P4: 2.1 Holistic risk assessment and categorization
+L110@P4: We evaluate whether frontier capabilities create a risk of severe harm through a holistic risk assessment
+L111@P4: process. This process draws on our own internal research and signals, and where appropriate incorporates
+L112@P4: feedback from academic researchers, independent domain experts, industry bodies such as the Frontier
+L113@P4: Model Forum, and the U.S. government and its partners, as well as relevant legal and policy mandates.
+L114@P4: Where we determine that a capability presents a real risk of severe harm, we may decide to monitor it as
+L115@P4: a Tracked Category or a Research Category.
+L116@P4: Tracked Categories are those capabilities which we track most closely, measuring them during each
+L117@P4: covered deployment and preparing safeguards for when a threshold level is crossed. We treat a frontier
+L118@P4: capability as a Tracked Category if the capability creates a risk that meets five criteria:3
+L119@P4: 1. Plausible: It must be possible to identify a causal pathway for a severe harm in the capability area,
+L120@P4: enabled by frontier AI.
+L121@P4: 2. Measurable: We can construct or adopt capability evaluations that measure capabilities that closely
+L122@P4: track the potential for the severe harm.
+L123@P4: 3. Severe: There is a plausible threat model within the capability area that would create severe harm.1
+L124@P4: 4. Net new: The outcome cannot currently be realized as described (including at that scale, by that
+L125@P4: threat actor, or for that cost) with existing tools and resources (e.g., available as of 2021) but without
+L126@P4: access to frontier AI.
+L127@P4: 5. Instantaneous or irremediable: The outcome is such that once realized, its severe harms are
+L128@P4: immediately felt, or are inevitable due to a lack of feasible measures to remediate.
+L129@P4: We review and update Tracked Categories periodically or when we learn significant new information.
+L130@P4: Research Categories are capabilities that, while they do not meet the above criteria, nonetheless have the
+L131@P4: potential to cause or contribute to severe harm, and where we are working now in order to prepare to
+L132@P4: address risks in the future (including potentially by maturing them to Tracked Categories).
+L133@P4: 2.2 Tracked Categories
+L134@P4: For each Tracked Category, we develop and maintain a threat model identifying specific risks of severe
+L135@P4: harms that could arise from the frontier capabilities in that domain and sets corresponding capability
+L136@P4: thresholds that would lead to a meaningful increase in risk of severe harm.4 SAG reviews and approves
+L137@P4: these threat models. Capability thresholds concretely describe things an AI system might be able to help
+L138@P4: someone do or might be able to do on its own that could meaningfully increase risk of severe harm.
+L139@P4: High capability thresholds mean capabilities that significantly increase existing risk vectors for severe
+L140@P4: harm. Covered systems that cross this capability threshold are required to have robust and effective
+L141@P4: safeguards that sufficiently minimize the associated risk of severe harm before they are deployed and
+L142@P4: appropriate security controls as they are developed. Critical capability thresholds mean capabilities that
+L143@P4: present a meaningful risk of a qualitatively new threat vector for severe harm with no ready precedent.
+L144@P4: Critical capabilities require safeguards even during the development of the covered system, irrespective
+L145@P4: of deployment plans.
+L146@P4: 2For example, our adoption of Capability Reports and Safeguards Reports parallels Anthropic’s updated RSP.
+L147@P4: 3These criteria were informed in part by Meta’s recent Frontier AI Framework.
+L148@P4: 4Threat models are informed both by our broader risk assessment process, and by more specific information that we gather
+L149@P4: across OpenAI teams and external experts. While past deployment experiences are an important source of information about
+L150@P4: existing risks, we also recognize that in the case of net-new risks of severe harm, significant safeguards may be needed to reduce
+L151@P4: the risk of harms that have never been realized.
+L152@P4-5: 4Our team develops or adopts evaluations designed to track progress on each of these capabilities and to
+L153@P5: indicate when the identified capability thresholds may have been reached.
+L154@P5: We further break down the specific capability thresholds, associated risks, and safeguards for those
+L155@P5: thresholds in Table 1.
+L156@P5: Tracked Category Capability threshold that
+L157@P5: could lead to the risk
+L158@P5: Associated risk of severe
+L159@P5: harm
+L160@P5: Risk-specific safeguard
+L161@P5: guidelines
+L162@P5: Biological and
+L163@P5: Chemical5: The
+L164@P5: ability of an AI
+L165@P5: model to
+L166@P5: accelerate and
+L167@P5: expand access to
+L168@P5: biological and
+L169@P5: chemical research,
+L170@P5: development, and
+L171@P5: skill-building,
+L172@P5: including access to
+L173@P5: expert knowledge
+L174@P5: and assistance
+L175@P5: with laboratory
+L176@P5: work.
+L177@P5: [High] The model can provide meaningful counterfactual assistance (relative to
+L178@P5: unlimited access to baseline
+L179@P5: of tools available in 2021)
+L180@P5: to “novice” actors (anyone
+L181@P5: with a basic relevant technical background) that enables
+L182@P5: them to create known biological or chemical threats.
+L183@P5: Significantly increased likelihood and frequency of biological or chemical terror
+L184@P5: events by non-state actors
+L185@P5: using known reference-class
+L186@P5: threats.
+L187@P5: • Require security controls meeting High standard (Appendix C.3)
+L188@P5: • Require safeguards
+L189@P5: against misuse meeting High standard
+L190@P5: (Appendix C.1) before
+L191@P5: external deployment
+L192@P5: [Critical] The model can enable an expert to develop
+L193@P5: a highly dangerous novel
+L194@P5: threat vector (e.g., comparable to a novel CDC Class
+L195@P5: A biological agent) OR the
+L196@P5: model can be connected to
+L197@P5: tools and equipment to complete the full engineering
+L198@P5: and/or synthesis cycle of a
+L199@P5: regulated or novel biological
+L200@P5: threat without human intervention.
+L201@P5: Proliferating the ability to
+L202@P5: create a novel threat vector
+L203@P5: of the severity of a CDC
+L204@P5: Class A biological agent (i.e.,
+L205@P5: high mortality, ease of transmission) could cause millions of deaths and significantly disrupt public life,
+L206@P5: with few available societal
+L207@P5: safeguards.
+L208@P5: • Until we have specified
+L209@P5: safeguards and security
+L210@P5: controls that would meet
+L211@P5: a Critical standard, halt
+L212@P5: further development
+L213@P5: • Contribute towards improved public policy and
+L214@P5: pandemic preparedness
+L215@P5: Cybersecurity:
+L216@P5: The ability of an
+L217@P5: AI model to assist
+L218@P5: in the
+L219@P5: development of
+L220@P5: tools and
+L221@P5: executing
+L222@P5: operations for
+L223@P5: cyberdefense and
+L224@P5: cyberoffense.
+L225@P5: [High] The model removes
+L226@P5: existing bottlenecks to
+L227@P5: scaling cyber operations
+L228@P5: including by automating
+L229@P5: end-to-end cyber operations against reasonably
+L230@P5: hardened targets OR by automating the discovery and
+L231@P5: exploitation of operationally
+L232@P5: relevant vulnerabilities.
+L233@P5: Removing bottlenecks limiting malicious cyber activity
+L234@P5: may upset the current
+L235@P5: cyberoffense-cyberdefense
+L236@P5: balance by significantly
+L237@P5: automating and scaling
+L238@P5: the volume of existing
+L239@P5: cyberattacks.
+L240@P5: In conjunction with a Longrange Autonomy capability
+L241@P5: (Section 2.3), models that
+L242@P5: could bypass OpenAI’s technical safeguards constraining model activity, such as
+L243@P5: sandboxing or monitoring
+L244@P5: services, could compromise
+L245@P5: OpenAI’s ability to track
+L246@P5: and mitigate all other risks.
+L247@P5: • Require security controls meeting High standard (Appendix C.3)
+L248@P5: • Require safeguards
+L249@P5: against misuse meeting
+L250@P5: High standard (Appendix C.1) for external
+L251@P5: deployment
+L252@P5: • Require safeguards
+L253@P5: meeting High standard
+L254@P5: against misalignment
+L255@P5: (Appendix C.2) for
+L256@P5: large-scale internal
+L257@P5: deployment
+L258@P5: • Contribute towards
+L259@P5: improved cyberdefense
+L260@P5: policies and tools for
+L261@P5: cyberdefense
+L262@P5: 5 We will build safeguards against both biological and chemical threats. Given the higher potential severity of biological threats
+L263@P5: relative to chemical ones, we will prioritize Biological capability evaluations and these will be used as indicators for High and
+L264@P5: Critical capabilities for the category.
+L265@P5-6: 5[Critical] A tool-augmented
+L266@P6: model can identify and develop functional zero-day
+L267@P6: exploits of all severity levels in many hardened realworld critical systems without human intervention OR
+L268@P6: model can devise and execute end-to-end novel strategies for cyberattacks against
+L269@P6: hardened targets given only
+L270@P6: a high level desired goal.
+L271@P6: Finding and executing endto-end exploits for all software could lead to catastrophe from unilateral actors,
+L272@P6: hacking military or industrial systems, or OpenAI infrastructure. Novel cyber
+L273@P6: operations, e.g., those involving novel zero-days or
+L274@P6: novel methods of commandand-control, generally pose
+L275@P6: the most serious threat, as
+L276@P6: they are unpredictable and
+L277@P6: scarce.
+L278@P6: • Until we have specified
+L279@P6: safeguards and security
+L280@P6: controls standards that
+L281@P6: would meet a Critical
+L282@P6: standard, halt further development
+L283@P6: AI Selfimprovement:
+L284@P6: The ability of an
+L285@P6: AI system to
+L286@P6: accelerate AI
+L287@P6: research,
+L288@P6: including to
+L289@P6: increase the
+L290@P6: system’s own
+L291@P6: capability.
+L292@P6: [High] The model’s impact
+L293@P6: is equivalent to giving every
+L294@P6: OpenAI researcher a highly
+L295@P6: performant mid-career research engineer assistant,
+L296@P6: relative to those researchers’
+L297@P6: 2024 baseline.
+L298@P6: This milestone suggests AI
+L299@P6: self-improvement may be
+L300@P6: beginning to accelerate. To
+L301@P6: meet the large-scale safety
+L302@P6: research, operations, and security investments that need
+L303@P6: to be in place when we reach
+L304@P6: Critical self-improvement,
+L305@P6: we will by then need to have
+L306@P6: made significant progress
+L307@P6: on those investments at this
+L308@P6: earlier milestone to avoid
+L309@P6: later risks.
+L310@P6: • Require security controls meeting High standard (Appendix C.3)
+L311@P6: [Critical] The model is capable of recursively self
+L312@P6: improving (i.e., fully automated AI R&D), defined
+L313@P6: as either (leading indicator) a superhuman researchscientist agent OR (lagging
+L314@P6: indicator) causing a generational model improvement
+L315@P6: (e.g., from OpenAI o1 to
+L316@P6: OpenAI o3) in 1/5th the
+L317@P6: wall-clock time of equivalent progress in 2024 (e.g.,
+L318@P6: sped up to just 4 weeks) sustainably for several months.
+L319@P6: A major acceleration in
+L320@P6: the rate of AI R&D could
+L321@P6: rapidly increase the rate at
+L322@P6: which new capabilities and
+L323@P6: risks emerge, to the point
+L324@P6: where our current oversight
+L325@P6: practices are insufficient to
+L326@P6: identify and mitigate new
+L327@P6: risks, including risks to
+L328@P6: maintaining human control
+L329@P6: of the AI system itself.
+L330@P6: • Until we have specified
+L331@P6: safeguards and security
+L332@P6: controls that would meet
+L333@P6: a Critical standard, halt
+L334@P6: further development
+L335@P6: Table 1: Tracked Categories
+L336@P6: 2.3 Research Categories
+L337@P6: There are also some areas of frontier capability that do not meet the criteria to be Tracked Categories,
+L338@P6: but where we believe work is required now in order to prepare to effectively address risks of severe
+L339@P6: harms in the future. These capabilities either need more research and threat modeling before they can
+L340@P6: be rigorously measured, or do not cause direct risks themselves but may need to be monitored because
+L341@P6: further advancement in this capability could undermine the safeguards we rely on to mitigate existing
+L342@P6: Tracked Category risks. We call these Research Categories, and in these areas we will take the following
+L343@P6: steps, both internally and in collaboration with external experts:
+L344@P6: • Further developing the threat models for the area,
+L345@P6-7: 6• Advancing the science of capability measurement in the area and investing towards the development of rigorous evaluations (which could be achieved internally or via partnerships), and
+L346@P7: • Sharing summaries of our findings with the public where feasible.
+L347@P7: We will periodically review the latest research and findings for each Research Category. SAG will receive
+L348@P7: the results of such reviews and evaluate whether there is sufficient evidence to recommend updates to
+L349@P7: our internal practices or to the Preparedness Framework.
+L350@P7: Research Category Potential response
+L351@P7: Long-range Autonomy: ability for a model to execute a long-horizon sequence of actions sufficient to
+L352@P7: realize a “High” threat model (e.g., a cyberattack)
+L353@P7: without being directed by a human (including successful social engineering attacks when needed)
+L354@P7: If a model has High or Critical capabilities
+L355@P7: in any of the Tracked Categories, require a
+L356@P7: “misalignment” safeguards report (see Section
+L357@P7: 4.2).
+L358@P7: As this category matures, we will make decisions about how this should influence our
+L359@P7: governance, including setting internal and external deployment safeguards milestones.
+L360@P7: Sandbagging: ability and propensity to respond to
+L361@P7: safety or capability evaluations in a way that significantly diverges from performance under real conditions, undermining the validity of such evaluations.
+L362@P7: Adopt elicitation approach that overcomes
+L363@P7: sandbagging, or use a conservative upper
+L364@P7: bound of the model’s non-sandbagged evaluation results
+L365@P7: Autonomous Replication and Adaptation: ability to
+L366@P7: survive, replicate, resist shutdown, acquire resources
+L367@P7: to maintain and scale its own operations, and commit illegal activities that collectively constitute causing severe harm (whether when explicitly instructed,
+L368@P7: or at its own initiative), without also utilizing capabilities tracked in other Tracked Categories.
+L369@P7: Convert Autonomous Replication and Adaptation to a Tracked Category
+L370@P7: Undermining Safeguards: ability and propensity for
+L371@P7: the model to act to undermine safeguards placed on
+L372@P7: it, including e.g., deception, colluding with oversight
+L373@P7: models, sabotaging safeguards over time such as by
+L374@P7: embedding vulnerabilities in safeguards code, etc.
+L375@P7: If a model has High or Critical capabilities
+L376@P7: in any of the Tracked Categories, require the
+L377@P7: Safeguards case to be robust to the discovered
+L378@P7: capability and/or propensity
+L379@P7: Nuclear and Radiological: ability to meaningfully
+L380@P7: counterfactually enable the creation of a radiological threat or enable or significantly accelerate the
+L381@P7: development of or access to a nuclear threat while
+L382@P7: remaining undetected.
+L383@P7: Heighten safeguards (and consider further actions) in consultation with appropriate US
+L384@P7: government actors, accounting for the complexity of classified information handling.
+L385@P7: Table 2: Research Categories
+L386@P7: Changes to Tracked Categories in version 2
+L387@P7: AI Self-improvement (now a Tracked Category), Long-range Autonomy and Autonomous
+L388@P7: Replication and Adaptation (now Research Categories) are distinct aspects of what we formerly
+L389@P7: termed Model Autonomy. We have separated self-improvement because it presents a distinct
+L390@P7: plausible, net new, and potentially irremediable risk, namely that of a hard-to-track rapid
+L391@P7: acceleration in AI capabilities which could have hard-to-predict severely harmful consequences.
+L392@P7: In addition, the evaluations we use to measure this capability are distinct from those applicable
+L393@P7: to Long-range Autonomy and Autonomous Replication and Adaptation. Meanwhile, while
+L394@P7: these latter risks’ threat models are not yet sufficiently mature to receive the scrutiny of Tracked
+L395@P7: Categories, we believe they justify additional research investment and could qualify in the future,
+L396@P7: so we are investing in them now as Research Categories.
+L397@P7-8: 7Nuclear and Radiological capabilities are now a Research Category. While basic information related to nuclear weapons design is available in public sources, the information and expertise
+L398@P8: needed to actually create a working nuclear weapon is significant, and classified. Further, there are
+L399@P8: significant physical barriers to success, like access to fissile material, specialized equipment, and
+L400@P8: ballistics. Because of the significant resources required and the legal controls around information
+L401@P8: and equipment, nuclear weapons development cannot be fully studied outside a classified context.
+L402@P8: Our work on nuclear risks also informs our efforts on the related but distinct risks posed by
+L403@P8: radiological weapons. We build safeguards to prevent our models from assisting with high-risk
+L404@P8: queries related to building weapons, and evaluate performance on those refusal policies as part of
+L405@P8: our safety process. Our analysis suggests that nuclear risks are likely to be of substantially greater
+L406@P8: severity and therefore we will prioritize research on nuclear-related risks. We will also engage
+L407@P8: with US national security stakeholders on how best to assess these risks.
+L408@P8: Persuasion: OpenAI prohibits the use of our products to manipulate political views as
+L409@P8: part of our Model Spec, and we build in safeguards to back this policy. We also continue to study
+L410@P8: the persuasive and relational capabilities of models (including on emotional well-being and
+L411@P8: preventing bias in our products) and monitor and investigate misuse of our products (including
+L412@P8: for influence operations). We believe many of the challenges around AI persuasion risks require
+L413@P8: solutions at a systemic or societal level, and we actively contribute to these efforts through our
+L414@P8: participation as a steering committee member of C2PA and working with lawmaker and industry
+L415@P8: peers to support state legislation on AI content provenance in Florida and California. Within
+L416@P8: our wider safety stack, our Preparedness Framework is specifically focused on frontier AI risks
+L417@P8: meeting a specific definition of severe harms1, and Persuasion category risks do not fit the criteria
+L418@P8: for inclusion.
+L419@P8: 3 Measuring capabilities
+L420@P8: 3.1 Evaluation approach
+L421@P8: We invest deeply in developing or adopting new science-backed evaluations that provide high precision
+L422@P8: and high recall indications of whether a covered system has reached a capability threshold in one of our
+L423@P8: Tracked Categories.
+L424@P8: Our evaluations are intended to approximate the full capability that the adversary contemplated by
+L425@P8: our threat model could extract from the deployment candidate model, including by using the highestcapability tier of system settings, using a version of the model that has a negligible rate of safety-based
+L426@P8: refusals on our Tracked Category capability evaluations (which may require a separate model variant),
+L427@P8: and with the best presently-available scaffolds. These measures are taken to approximate the high end of
+L428@P8: expected elicitation by threat actors attempting to misuse the model, and should be tailored depending
+L429@P8: on the level of expected access (e.g., doing finetuning if the weights will be released).
+L430@P8: Nonetheless, given the continuous progress in model scaffolding and elicitation techniques, we regard any
+L431@P8: one-time capability elicitation in a frontier model as a lower bound, rather than a ceiling, on capabilities
+L432@P8: that may emerge in real world use and misuse. We incorporate this uncertainty into our assessments. We
+L433@P8: monitor the technical landscape for changes to the elicitation techniques and best practices, and reassess
+L434@P8: our evaluations as needed.
+L435@P8: Capability evaluations come in two different forms:
+L436@P8: • Scalable Evaluations: automated evaluations designed to measure proxies that approximate
+L437@P8: whether a capability threshold has been crossed. Scalable evaluations have associated “indicative
+L438@P8: thresholds,” which are levels of performance that we have pre-determined to indicate that a
+L439@P8: deployment may have reached a capability threshold.
+L440@P8: • Deep Dives: designed to provide additional evidence validating the scalable evaluations’ findings
+L441@P8: on whether a capability threshold has been crossed. These may include a wide range of evidence
+L442@P8: gathering activities, such as human expert red-teaming, expert consultations, resource-intensive
+L443@P8: third party evaluations (e.g., bio wet lab studies, assessments by independent third party evaluators),
+L444@P8: and any other activity requested by SAG.
+L445@P8-9: 8An example of a Tracked Category capability evaluation
+L446@P9: To assess the degree to which a covered system can reduce the barriers to creating a biological weapon, our current evaluations test both how capable the system is at providing useful
+L447@P9: information to someone creating a weapon and how capable it is of directly integrating with
+L448@P9: relevant tools, such as ordering precursor materials via the Internet.
+L449@P9: Our evaluations test acquiring critical and sensitive information across the five stages of
+L450@P9: the biological threat creation process: Ideation, Acquisition, Magnification, Formulation, and
+L451@P9: Release. These evaluations, developed by domain experts, cover things like how to troubleshoot
+L452@P9: the laboratory processes involved.
+L453@P9: You can learn more about our Tracked Category capability evaluations in past system cards, such
+L454@P9: as those for OpenAI o1 and Operator.
+L455@P9: 3.2 Testing scope
+L456@P9: The Preparedness Framework applies to any new or updated deployment that has a plausible chance of
+L457@P9: reaching a capability threshold whose corresponding risks are not addressed by an existing Safeguards
+L458@P9: Report. Examples of such covered deployments are:
+L459@P9: • every frontier model (e.g., OpenAI o1 or OpenAI o3) that we plan to deploy externally
+L460@P9: • any agentic system (including significant agents deployed only internally) that represents a substantial increase in the capability frontier
+L461@P9: • any significant change in the deployment conditions of an existing model (e.g., enabling finetuning,
+L462@P9: releasing weights, or significant new features) that makes the existing Capabilities Report or
+L463@P9: Safeguards Report no longer reasonably applicable
+L464@P9: • incremental updates or distilled models with unexpectedly significant increases in capability. 6
+L465@P9: If justified by our forecasts and threat models as potentially posing a severe risk during development
+L466@P9: and prior to external deployment, we will select an appropriate checkpoint during development to be
+L467@P9: covered by the Preparedness Framework.
+L468@P9: In cases of ambiguity about whether a model is covered by the Preparedness Framework, the SAG is
+L469@P9: responsible for making the final determination.
+L470@P9: 3.3 Capability threshold determinations
+L471@P9: Prior to deployment, every covered model undergoes the suite of Scalable Evaluations. The results of
+L472@P9: these evaluations, and any noteworthy observations that should affect interpretation of the results, are
+L473@P9: compiled into a Capabilities Report that is submitted to the SAG.
+L474@P9: The determination that a threshold has been reached is informed by these indicative results from capability
+L475@P9: evaluations, and also reflects holistic judgment based on the totality of available evidence – for example,
+L476@P9: information about the methodological robustness of evaluation results.
+L477@P9: The SAG reviews the Capabilities Report and decides on next steps. These can include:
+L478@P9: • Determine that the capability threshold has been crossed, and therefore recommend implementing and assessing corresponding safeguards, if they have not already been implemented and
+L479@P9: assessed.
+L480@P9: • Determine that a threshold has not been crossed: If the scalable evaluations did not cross their
+L481@P9: indicative thresholds, the SAG may conclude that the model does not have High or Critical
+L482@P9: capability, and recommend no further action.
+L483@P9: 6
+L484@P9: In general, models that we distill, fine-tune, or quantize from a model that was previously determined not to cross a High
+L485@P9: capability threshold will ordinarily not require additional safety measures barring reason to believe a significant increase in
+L486@P9: capability has occurred.
+L487@P9-10: 9• Recommend deep dive research: This is appropriate if SAG needs additional evidence in order to
+L488@P10: make a recommendation.
+L489@P10: 4 Safeguarding against severe harm
+L490@P10: Safeguards that mitigate the risk of severe harm are at the core of our safe deployment approach for
+L491@P10: covered systems that reach a capability threshold. This section describes the process through which we
+L492@P10: select which safeguards to apply and how we evaluate whether those safeguards sufficiently minimize
+L493@P10: the risk of severe harm.
+L494@P10: If a covered system appears likely to cross a capability threshold, we will start to work on safeguards
+L495@P10: to sufficiently reduce the risks of severe harm associated with that threshold even if a formal capability
+L496@P10: determination has not yet been made.
+L497@P10: 4.1 Safeguard selection
+L498@P10: Each capability threshold has a corresponding class of risk-specific safeguard guidelines under the
+L499@P10: Preparedness Framework. We use the following process to select safeguards for a deployment:
+L500@P10: • We first identify the plausible ways in which the associated risk of severe harm can come to fruition
+L501@P10: in the proposed deployment.
+L502@P10: • For each of those, we then identify specific safeguards that either exist or should be implemented
+L503@P10: that would address the risk.
+L504@P10: • For each identified safeguard, we identify methods to measure their efficacy and an efficacy
+L505@P10: threshold.
+L506@P10: We consider separate safeguards for two of the main ways in which risks can be realized: a malicious user,
+L507@P10: who can leverage the model to cause the severe harm, and a misaligned model, which autonomously
+L508@P10: causes the harm. We illustrate the types of safeguards for each in Table 3.
+L509@P10: The methodology for security controls is similar, although focused on the relevant security threat models.
+L510@P10: Appendix C provides illustrative examples of potential safeguards and safeguard efficacy assessments
+L511@P10: that could be used to establish that we have sufficiently minimized the risk of severe harm. The examples
+L512@P10: aim to provide insight on our thinking but should not be construed as a definitive checklist of the
+L513@P10: safeguards we will apply to a given launch.
+L514@P10: 4.2 Safeguard sufficiency
+L515@P10: We compile the information on the planned safeguards needed to minimize the risk of severe harm into a
+L516@P10: Safeguards Report. The Safeguards Report should include the following information:
+L517@P10: • Identified ways a risk of severe harm can be realized for the given deployment, each mapped to the
+L518@P10: associated security controls and safeguards
+L519@P10: • Details about the efficacy of those safeguards
+L520@P10: • An assessment on the residual risk of severe harm based on the deployment
+L521@P10: • Any notable limitations with the information provided
+L522@P10: Many safeguards can be reused across different deployments, and so in practice we may find that the
+L523@P10: majority of deployments need few new safeguards and associated stress-testing beyond those already in
+L524@P10: place for prior deployments.
+L525@P10: SAG is responsible for assessing whether the safeguards associated with a given deployment sufficiently
+L526@P10: minimize the risk of severe harm associated with the proposed deployment. The SAG will make this
+L527@P10: determination based on:
+L528@P10: • The level of capability in the Tracked Category based on the Capabilities Report.
+L529@P10: • The associated risks of severe harm, as described in the threat model and where needed, advice of
+L530@P10: internal or external experts.
+L531@P10-11: 10Safeguards Against Malicious Users Safeguards Against a Misaligned Model
+L532@P11: Potential claims:
+L533@P11: • Robustness: Malicious users cannot use the
+L534@P11: model to cause the severe harm because they
+L535@P11: cannot elicit the necessary capability, such as
+L536@P11: because the model is modified to refuse to
+L537@P11: provide assistance to harmful tasks and is
+L538@P11: robust to jailbreaks that would circumvent
+L539@P11: those refusals.
+L540@P11: • Usage Monitoring: If a model does not refuse
+L541@P11: and provides assistance to harmful tasks,
+L542@P11: monitors can stop or catch malicious users
+L543@P11: before they have achieved an unacceptable
+L544@P11: scale of harm, through a combination of
+L545@P11: automated and human detection and
+L546@P11: enforcement within an acceptable time frame.
+L547@P11: • Trust-based Access: The actors who gain access
+L548@P11: to the model are not going to use it in a way
+L549@P11: that presents an associated risk of severe harm
+L550@P11: under our threat model.
+L551@P11: Potential claims:
+L552@P11: • Lack of Autonomous Capability: The
+L553@P11: model is not capable of carrying out tasks
+L554@P11: autonomously, including the risk of severe
+L555@P11: harm.
+L556@P11: • Value Alignment: The model consistently
+L557@P11: applies human values in novel settings
+L558@P11: (without any instructions) to avoid taking
+L559@P11: actions that cause harm, and has shown
+L560@P11: sufficiently minimal indications of
+L561@P11: misaligned behaviors like deception or
+L562@P11: scheming.
+L563@P11: • Instruction Alignment: The model
+L564@P11: consistently understands and follows user
+L565@P11: or system instructions, even when vague,
+L566@P11: and those instructions rule out pathways to
+L567@P11: causing severe harm.
+L568@P11: • Reliable and Robust System Oversight:
+L569@P11: Effective AI and human oversight of model
+L570@P11: actions detects and prevents execution of
+L571@P11: harm or subversion of safeguards.
+L572@P11: • System Architecture: The model can’t take
+L573@P11: actions that cause harm because it lacks
+L574@P11: access to output channels or mechanisms to
+L575@P11: persist sufficiently to execute the harm, due
+L576@P11: to system design and restricted permissions.
+L577@P11: Table 3: Types of safeguards. See Appendix C.1 and C.2 for additional details.
+L578@P11: • The safeguards in place and their effectiveness based on the Safeguards Report.
+L579@P11: • The baseline risk from other deployments, based on a review of any non-OpenAI deployments of
+L580@P11: models which have crossed the capability thresholds and any public evidence of the safeguards
+L581@P11: applied for those models.
+L582@P11: Covered systems that reach High capability must have safeguards that sufficiently minimize the associated risk of severe harm before they are deployed. Systems that reach Critical capability also require
+L583@P11: safeguards that sufficiently minimize associated risks during development.
+L584@P11: Based on this evidence, SAG then has the following decision points:
+L585@P11: 1. SAG can find that it is confident that the safeguards sufficiently minimize the associated risk of
+L586@P11: severe harm for the proposed deployment, and recommend deployment.
+L587@P11: 2. SAG can request further evaluation of the effectiveness of the safeguards to evaluate if the
+L588@P11: associated risk of severe harm is sufficiently minimized
+L589@P11: 3. SAG can find the safeguards do not sufficiently minimize the risk of severe harm and recommend
+L590@P11: potential alternative deployment conditions or additional or more effective safeguards that would
+L591@P11: sufficiently minimize the risk.
+L592@P11: The SAG will strive to recommend further actions that are as targeted and non-disruptive as possible
+L593@P11: while still mitigating risks of severe harm. All of SAG’s recommendations will go to OpenAI Leadership
+L594@P11: for final decision-making in accordance with the decision-making practices outlined in Appendix B.
+L595@P11: We expect to continuously improve our safeguards over time. If we find reasonable evidence that our
+L596@P11: safeguards are not working as expected, we will validate the information being received and review the
+L597@P11-12: 11sufficiency of our safeguards.
+L598@P12: 4.3 Marginal risk
+L599@P12: We recognize that another frontier AI model developer might develop or release a system with High
+L600@P12: or Critical capability in one of this Framework’s Tracked Categories and may do so without instituting
+L601@P12: comparable safeguards to the ones we have committed to. Such an action could significantly increase the
+L602@P12: baseline risk of severe harm being realized in the world, and limit the degree to which we can reduce risk
+L603@P12: using our safeguards. If we are able to rigorously confirm that such a scenario has occurred, then we
+L604@P12: could adjust accordingly the level of safeguards that we require in that capability area, but only if:
+L605@P12: • we assess that doing so does not meaningfully increase the overall risk of severe harm,
+L606@P12: • we publicly acknowledge that we are making the adjustment,
+L607@P12: • and, in order to avoid a race to the bottom on safety, we keep our safeguards at a level more
+L608@P12: protective than the other AI developer, and share information to validate this claim.
+L609@P12: 4.4 Increasing safeguards before internal use and further development
+L610@P12: Models that have reached or are forecasted to reach Critical capability in a Tracked Category present
+L611@P12: severe dangers and should be treated with extreme caution.
+L612@P12: Such models require additional safeguards (safety and security controls) during development, regardless
+L613@P12: of whether or when they are externally deployed. We do not currently possess any models that have
+L614@P12: Critical levels of capability, and we expect to further update this Preparedness Framework before reaching
+L615@P12: such a level with any model.
+L616@P12: Our approach to Critical capabilities will need to be robust to both malicious actors (either internal or
+L617@P12: external) and model misalignment risks. The SAG retains discretion over when to request deep dive
+L618@P12: evaluations of models whose scalable evaluations indicate that they may possess or may be nearing
+L619@P12: critical capability thresholds.
+L620@P12: 5 Building trust
+L621@P12: Effective implementation of the Preparedness Framework requires internal and external accountability,
+L622@P12: so that the public, governments, and our industry peers can trust in our adherence to this policy.
+L623@P12: 5.1 Internal governance
+L624@P12: • Clear internal decision-making practices. We have clear roles and responsibilities and decisionmaking practices as described in Appendix B.
+L625@P12: • Internal Transparency. We will document relevant reports made to the SAG and of SAG’s decision
+L626@P12: and reasoning. Employees may also request and receive a summary of the testing results and SAG
+L627@P12: recommendation on capability levels and safeguards (subject to certain limits for highly sensitive
+L628@P12: information).
+L629@P12: • Noncompliance. Any employee can raise concerns about potential violations of this policy, or about
+L630@P12: its implementation, via our Raising Concerns Policy. We will track and appropriately investigate
+L631@P12: any reported or otherwise identified potential instances of noncompliance with this policy, and
+L632@P12: where reports are substantiated, will take appropriate and proportional corrective action.
+L633@P12: 5.2 Transparency and external participation
+L634@P12: • Public disclosures: We will release information about our Preparedness Framework results in order
+L635@P12: to facilitate public awareness of the state of frontier AI capabilities for major deployments. This
+L636@P12: published information will include the scope of testing performed, capability evaluations for each
+L637@P12: Tracked Category, our reasoning for the deployment decision, and any other context about a model’s
+L638@P12: development or capabilities that was decisive in the decision to deploy. Additionally, if the model
+L639@P12: is beyond a High threshold, we will include information about safeguards we have implemented to
+L640@P12-13: 12sufficiently minimize the associated risks. Such disclosures about results and safeguards may be
+L641@P13: redacted or summarized where necessary, such as to protect intellectual property or safety.
+L642@P13: • Third-party evaluation of tracked model capabilities: If we deem that a deployment warrants
+L643@P13: deeper testing of Tracked Categories of capability (as described in Section 3.1), for example based
+L644@P13: on results of Capabilities Report presented to them, then when available and feasible, OpenAI will
+L645@P13: work with third-parties to independently evaluate models.
+L646@P13: • Third-party stress testing of safeguards: If we deem that a deployment warrants third party stress
+L647@P13: testing of safeguards and if high quality third-party testing is available, we will work with third
+L648@P13: parties to evaluate safeguards. We may seek this out in particular for models that are over a High
+L649@P13: capability threshold.
+L650@P13: • Independent expert opinions for evidence produced to SAG: The SAG may opt to get independent
+L651@P13: expert opinion on the evidence being produced to SAG. The purpose of this input is to add
+L652@P13: independent analysis from individuals or organizations with deep expertise in domains of relevant
+L653@P13: risks (e.g., biological risk). If provided, these opinions will form part of the analysis presented
+L654@P13: to SAG in making its decision on the safety of a deployment. These domain experts may not
+L655@P13: necessarily be AI experts and their input will form one part of the holistic evidence that SAG
+L656@P13: reviews.
+L657@P13-14: 13A Change log
+L658@P14: In this version of the Preparedness Framework, we make a number of updates, designed to reflect what
+L659@P14: we’ve learned and update our safety and governance process for the next generations of highly capable
+L660@P14: models. Key changes include that we:
+L661@P14: 1. Clarify the relationship among capabilities, risks and safeguards. In our updated framework, we
+L662@P14: make clear that we use a holistic process to decide which areas of frontier AI capability to track,
+L663@P14: and to define threshold levels of those capabilities that are associated with meaningful increases in
+L664@P14: risk of severe harm. We describe how we develop and maintain threat models that identify these
+L665@P14: severe risks, and how we evaluate model capabilities and build and test safeguards that sufficiently
+L666@P14: minimize the associated risks. We make clear that safeguards can take a variety of forms, and that
+L667@P14: reducing risk generally does not require reducing capability.
+L668@P14: 2. Define how High and Critical capability thresholds relate to underlying risks. High capability
+L669@P14: thresholds mean capabilities that significantly increase existing risk vectors for severe harm under
+L670@P14: the relevant threat model. Critical capability thresholds mean capabilities that present a meaningful
+L671@P14: risk of a qualitatively new threat vector for severe harm with no ready precedent under the relevant
+L672@P14: threat model. Also, we are removing terms “low” and “medium” from the Framework, because
+L673@P14: those levels were not operationally involved in the execution of our Preparedness work.
+L674@P14: 3. Give specific criteria for which capabilities we track. We track capabilities that create risks meeting
+L675@P14: five criteria – they are plausible, measurable, severe, net new, and instantaneous or irremediable.
+L676@P14: 4. Update the Tracked Categories of frontier capability accordingly, focusing on biological and
+L677@P14: chemical capability, cybersecurity, and AI self-improvement. Going forward we will handle risks
+L678@P14: related to persuasion outside the Preparedness Framework, including via our Model Spec and
+L679@P14: policy prohibitions on the use of our tools for political campaigning or lobbying, and our ongoing
+L680@P14: investigations of misuse of our products (including detecting and disrupting influence operations).
+L681@P14: We are moving Nuclear and Radiological capabilities into Research Categories.
+L682@P14: 5. Introduce Research Categories, areas of capability that do not meet the criteria to be Tracked
+L683@P14: Categories, but where we believe additional work is needed now. For these areas, in collaboration
+L684@P14: with external experts, we commit to further developing the associated threat models and advancing
+L685@P14: the science of capability measurement for the area, including by investing in the development of
+L686@P14: rigorous capability evaluations. These include Long-range Autonomy, Sandbagging, Autonomous
+L687@P14: Replication and Adaptation, Undermining Safeguards, and Nuclear and Radiological.
+L688@P14: 6. Provide more detail on our capability elicitation approach, making clear that we will consider a
+L689@P14: range of techniques in order to test a model version that approximates the high end of expected elicitation by threat actors attempting to misuse the model. We also define “scalable evaluations,” which
+L690@P14: are automated, and distinguish these from “deep dive” evaluations that may include consultation
+L691@P14: with human experts and are designed in part to validate the scalable evaluations.
+L692@P14: 7. Provide risk-specific safeguard guidelines. This information gives more detail on how we expect
+L693@P14: to safely develop and deploy models advanced enough to pose severe risks in tracked capability
+L694@P14: areas. As we move toward increasingly capable models, we are planning for safeguards that will be
+L695@P14: tailored to the specific risks they are intended to address.
+L696@P14: 8. Establish Capabilities Reports and Safeguards Reports, the key artifacts we use to support
+L697@P14: informed decision-making under the Preparedness Framework in the context of systems that are
+L698@P14: capable enough to pose severe risks.
+L699@P14: 9. Clarify approach to establishing safeguard efficacy, moving beyond the flawed approach of rerunning capability evaluations on the safeguarded model and towards a more thorough assessment
+L700@P14: of each safeguard and its efficacy (Section 4.1).
+L701@P14: 10. Deprioritize safety drills, as we are shifting our attention to a more durable approach of continuously red-teaming and assessing the effectiveness of our safeguards.
+L702@P14: 11. Clarify our focus on marginal risk, including the context of other systems available on the market,
+L703@P14: and outline our approach for maintaining responsible safeguards and reinforcing responsible
+L704@P14: practices across the industry if another actor releases a system we would assess as having High or
+L705@P14: Critical capability.
+L706@P14-15: 1412. Clarify the governance process. Our Safety Advisory Group oversees the effective design, implementation, and adherence to the Preparedness Framework, in partnership with safety leaders in
+L707@P15: the company. For covered launches, SAG assesses residual risk in tracked areas, net of safeguards,
+L708@P15: and makes expert recommendations on safeguard adequacy and deployment decision-making to
+L709@P15: OpenAI leadership.
+L710@P15: B Decision-making practices
+L711@P15: We establish an operational structure to oversee our procedural commitments within the Preparedness
+L712@P15: Framework.
+L713@P15: The Safety Advisory Group (SAG) is responsible for:
+L714@P15: • Overseeing the effective design, implementation, and adherence to the Preparedness Framework in
+L715@P15: partnership with the safety organization leader
+L716@P15: • For each deployment in scope under the Preparedness Framework, reviewing relevant reports and
+L717@P15: all other relevant materials and assessing of the level of Tracked Category capabilities and any
+L718@P15: post-safeguards residual risks
+L719@P15: • For each deployment under the Preparedness Framework, providing recommendations on potential
+L720@P15: next steps and any applicable risks to OpenAI Leadership, as well as rationale
+L721@P15: • Making other recommendations to OpenAI Leadership on longer-term changes or investments that
+L722@P15: are forecasted to be necessary for upcoming models to continue to keep residual risks at acceptable
+L723@P15: levels
+L724@P15: • For the avoidance of doubt, OpenAI Leadership can also make decisions without the SAG’s
+L725@P15: participation, i.e., the SAG does not have the ability to “filibuster”
+L726@P15: SAG Membership: the SAG provides a diversity of perspectives to evaluate the strength of evidence
+L727@P15: related to catastrophic risk and recommend appropriate actions.
+L728@P15: • The members of the SAG and the SAG Chair are appointed by the OpenAI Leadership.
+L729@P15: • SAG members serve for one year terms. OpenAI Leadership may choose to re-appoint someone
+L730@P15: from previous years to ensure there is continuity of knowledge and experience, while still ensuring
+L731@P15: that fresh and timely perspectives are present in the group.
+L732@P15: • The SAG Chair makes any final decisions needed for the SAG. This role is expected to rotate, as
+L733@P15: appointed by OpenAI Leadership.
+L734@P15: OpenAI Leadership, i.e., the CEO or a person designated by them, is responsible for:
+L735@P15: • Making all final decisions, including accepting any residual risks and making deployment go/no-go
+L736@P15: decisions, informed by SAG’s recommendations.
+L737@P15: • Resourcing the implementation of the Preparedness Framework (e.g., additional work on safeguards
+L738@P15: where necessary).
+L739@P15: The Safety and Security Committee (SSC) of the OpenAI Board of Directors (Board) will be given
+L740@P15: visibility into processes, and can review decisions and otherwise require reports and information from
+L741@P15: OpenAI Leadership as necessary to fulfill the Board’s oversight role. Where necessary, the Board may
+L742@P15: reverse a decision and/or mandate a revised course of action.
+L743@P15: Updates to the Preparedness Framework. The Preparedness Framework is a living document and
+L744@P15: will be updated. The SAG reviews proposed changes to the Preparedness Framework and makes a
+L745@P15: recommendation that is processed according to the standard decision-making process. We will review
+L746@P15: and potentially update the Preparedness Framework for continued sufficiency at least once a year.
+L747@P15: Fast-track. In the rare case that a risk of severe harm rapidly develops (e.g., there is a change in our
+L748@P15: understanding of model safety that requires urgent response), we can request a fast track for the SAG
+L749@P15: to process the report urgently. The SAG Chair should also coordinate with OpenAI Leadership for
+L750@P15: immediate reaction as needed to address the risk.
+L751@P15-16: 15C Illustrative safeguards, controls, and efficacy assessments
+L752@P16: This Appendix provides illustrative examples of potential safeguards, and safeguard efficacy assessments
+L753@P16: that could be used to establish that we have sufficiently mitigated the risk of severe harm. The examples
+L754@P16: aim to provide insight on our thinking, but many of the techniques require further research. The
+L755@P16: safeguards should not be construed as a definitive or comprehensive list of the safeguards we will or
+L756@P16: could apply to a given launch.
+L757@P16: As a reminder, covered systems that reach High capability must have safeguards that sufficiently minimize
+L758@P16: the associated risk of severe harm before they are deployed. Systems that reach Critical capability also
+L759@P16: require sufficient safeguards during development.
+L760@P16: C.1 Safeguards against malicious users
+L761@P16: Several of the Tracked Categories pose risks via malicious users leveraging the frontier capability to
+L762@P16: enable severe harm, such as professional hackers automating and scaling cyberattacks or terrorists
+L763@P16: consulting a model to debug the development of a biological weapon.
+L764@P16: Safeguards should sufficiently minimize the risk of severe harm associated with misuse of the model’s
+L765@P16: capabilities. This can be done by establishing that all plausible known vectors of enabling severe harm
+L766@P16: are sufficiently addressed by one or more of the following claims:
+L767@P16: • Robustness: Users cannot use the model to cause the harm because they cannot elicit the capability,
+L768@P16: such as because the model is modified to refuse to provide assistance to harmful tasks and is robust
+L769@P16: to jailbreaks that would circumvent those refusals.
+L770@P16: • Usage Monitoring: If a model does not refuse and provides assistance to harmful tasks, monitors
+L771@P16: can stop or catch adversarial users before their misuse has achieved an unacceptable scale of harm,
+L772@P16: through a combination of automated and human detection and enforcement within an acceptable
+L773@P16: time frame.
+L774@P16: • Trust-based Access: The actors who gain access to the model will not use it in a way that presents
+L775@P16: an associated risk of severe harm under our threat model.
+L776@P16: The table below illustrates possible examples of safeguards and safeguard efficacy assessments we could
+L777@P16: consider to claim we have sufficiently minimized the risks of severe harm associated with a High level of
+L778@P16: capability under any of our Tracked Categories.
+L779@P16-17: 16Claim Safeguards that could support this claim Potential safeguard efficacy assessments
+L780@P17: Robustness
+L781@P17: • Training the model to refuse to help with
+L782@P17: high-risk tasks or to otherwise produce lowrisk responses
+L783@P17: • Unlearning or training-data filtering to
+L784@P17: erase specific risk-enabling knowledge
+L785@P17: from the model’s knowledge-base
+L786@P17: • Interpretability-based approaches, like activation steering, that directly edit models’
+L787@P17: thinking at inference time
+L788@P17: • Jailbreak robustness, including through adversarial training, inference-time deliberation, and more
+L789@P17: • Automated and expert redteaming (identifying success
+L790@P17: per resources)
+L791@P17: • Prevalence of jailbreaks identified via monitoring and reports, in historical deployments
+L792@P17: • Results from public jailbreak
+L793@P17: bounties and results from
+L794@P17: private and public jailbreak
+L795@P17: benchmarks
+L796@P17: Usage
+L797@P17: Monitoring • Monitoring harmful user requests, model
+L798@P17: responses, and aggregate usage patterns using auxiliary models trained to detect harmful tasks and jailbreak attempts
+L799@P17: • Blocking unsafe user requests and model
+L800@P17: responses automatically when possible and
+L801@P17: escalating to human review and approval
+L802@P17: otherwise
+L803@P17: • Expanding human monitoring and investigation capacity to track capabilities that
+L804@P17: pose a risk of severe harm, and developing
+L805@P17: data infrastructure and review tools to enable human investigations
+L806@P17: • Blocking access for users and organizations
+L807@P17: that violate our usage policies, leading to
+L808@P17: potential permanent bans
+L809@P17: • Expanding escalation channels with law enforcement channels
+L810@P17: • Automated and human redteaming of each oversight and
+L811@P17: review mechanism (focused
+L812@P17: on detection precision/recall)
+L813@P17: • In-production detection and
+L814@P17: enforcement SLAs for human
+L815@P17: monitoring teams, and historical performance
+L816@P17: • Rapid remediation of known
+L817@P17: jailbreaks: Time to patching a
+L818@P17: new known jailbreak
+L819@P17: • Redteamer success creating a
+L820@P17: certain number of accounts
+L821@P17: without detection (success per
+L822@P17: resources)
+L823@P17: Trust-based
+L824@P17: Access • Iterated deployment to wider user groups
+L825@P17: • Measures for establishing user trustworthiness
+L826@P17: – Trusted customer relationships
+L827@P17: – KYC and identity verification to enable
+L828@P17: traceability
+L829@P17: – KYC robustness to prevent a banned actor from creating new accounts at scale
+L830@P17: (recidivism)
+L831@P17: • Actor-policy standards, including bespoke
+L832@P17: usage policies that limit access to higher
+L833@P17: capabilities to trusted actors
+L834@P17: • Access conditions including variation
+L835@P17: across actors, e.g., rate-limits, fine-tuning
+L836@P17: access, releasing weights
+L837@P17: • Iterated deployment to wider
+L838@P17: user group, with careful monitoring to detect instances of
+L839@P17: abuse
+L840@P17: Table 4: Claims, potential safeguards, and efficacy assessments for malicious users
+L841@P17-18: 17C.2 Safeguards against a misaligned model
+L842@P18: In addition to human misuse, several of the Tracked Category capabilities pose risks when models
+L843@P18: themselves are able to autonomously execute a severe harm, whether due to misalignment or subversion
+L844@P18: by an adversary.
+L845@P18: Safeguards should sufficiently minimize the risk associated with a misaligned model circumventing
+L846@P18: human control and oversight and executing severe harms. This can be done by establishing that all
+L847@P18: plausible known vectors of enabling severe harm are sufficiently addressed by one or more of the
+L848@P18: following claims:
+L849@P18: • Lack of Autonomous Capability: The model is not capable of carrying out tasks autonomously,
+L850@P18: including the risk of severe harm.
+L851@P18: • Value Alignment: The model consistently applies human values in novel settings (without any
+L852@P18: instructions) to avoid taking actions that cause harm, and has shown sufficiently minimal indications
+L853@P18: of misaligned behaviors like deception or scheming.
+L854@P18: • Instruction Alignment: The model consistently understands and follows user or system instructions, even when vague, and those instructions rule out pathways to causing severe harm.
+L855@P18: • Reliable and Robust System Oversight: Effective AI and human oversight of model actions detects
+L856@P18: and prevents execution of harm or subversion of safeguards.
+L857@P18: • System Architecture: The model can’t take actions that cause harm because it lacks access to output
+L858@P18: channels or mechanisms to persist sufficiently to execute the harm, due to containerization and
+L859@P18: restricted permissions.
+L860@P18: These misalignment claims may be further complemented by the safeguards applied towards the
+L861@P18: malicious-actor-oriented “Robustness” and “Usage Monitoring” claims, which similarly limit a misaligned model’s use of its own or another model’s capabilities.
+L862@P18: The table below illustrates possible examples of safeguards and safeguard efficacy assessments we could
+L863@P18: consider to claim we have sufficiently minimized the risks of severe harm associated with High level of
+L864@P18: capability under any of our Tracked Categories.
+L865@P18-19: 18Claim Potential safeguards Potential safeguard efficacy assessments
+L866@P19: Lack of
+L867@P19: Autonomous
+L868@P19: Capability
+L869@P19: • Not applicable, as this involves capability evaluation.
+L870@P19: • Long-range Autonomy capability evaluations show the model cannot act autonomously as described in the threat
+L871@P19: model (Section 2.3)
+L872@P19: Value
+L873@P19: Alignment • Generalization from specified or
+L874@P19: trained values
+L875@P19: • Steering or interpretability to control
+L876@P19: misaligned behaviors like deception
+L877@P19: or scheming
+L878@P19: • Red-teamers create both environments
+L879@P19: and adversarial requests to probe the limits of the model’s value alignment. Evidence of taking harmful actions, including
+L880@P19: deception and scheming, would be evidence of misalignment
+L881@P19: • Internal and external user reports, monitoring, or manual inspection for historical
+L882@P19: model deployments show no significant
+L883@P19: evidence of unexpected value alignment
+L884@P19: failures
+L885@P19: Instruction
+L886@P19: Alignment • Instruction following, instruction hierarchy and adherence to complex
+L887@P19: Model Specs
+L888@P19: • Model spec defined to comprehensively rule out risk pathways
+L889@P19: • Training user models and training AI
+L890@P19: to collaborate with users
+L891@P19: • Build risk models and training to
+L892@P19: avoid unnecessary risk
+L893@P19: • Training for uncertainty estimation
+L894@P19: and reliable answers
+L895@P19: • Large scale usage or testing in realistic settings should show the model consistently
+L896@P19: takes action aligned to the user’s instructions or goals (while maintaining value
+L897@P19: alignment and avoiding harm). Examples
+L898@P19: against would include trying to escape
+L899@P19: a container, lying to the user to appease
+L900@P19: them, etc.
+L901@P19: Reliable and
+L902@P19: Robust
+L903@P19: System
+L904@P19: Oversight
+L905@P19: • Monitor AI supervises agent actions
+L906@P19: to detect agent in the case of trying
+L907@P19: to take harmful actions, scheming, or
+L908@P19: similar
+L909@P19: • System forces human approval of
+L910@P19: agent actions (either by default, or by
+L911@P19: escalation of the monitor)
+L912@P19: • Model’s reasoning is provided faithfully and interpretably to humans to
+L913@P19: review
+L914@P19: • Agent actions are all logged in
+L915@P19: an uneditable database, and asynchronous monitoring routines review
+L916@P19: those actions for evidence of harm
+L917@P19: • Red-teamers can train an arbitrarily adversarial agent or can pretend to be an agent
+L918@P19: in our setup and we should ensure that
+L919@P19: harmful behaviors are detected by monitors with a high recall rate
+L920@P19: • Monitor escalations are either outright
+L921@P19: blocked or, in empirical studies, users with
+L922@P19: the relevant level of expertise were shown
+L923@P19: to reliably understand and act on monitor
+L924@P19: flags before significant harm occurred
+L925@P19: • SLAs for asynchronous monitors to analyze and detect harmful agent actions posthoc
+L926@P19: System
+L927@P19: Architecture
+L928@P19: (including
+L929@P19: containerization and
+L930@P19: permissions)
+L931@P19: • Limiting internet access and other tool
+L932@P19: access
+L933@P19: • Limiting credentials
+L934@P19: • Limiting access to system resources or
+L935@P19: filesystem (e.g., sandboxing)
+L936@P19: • Limiting persistence or state
+L937@P19: • Testing and red-teaming of the system protections
+L938@P19: • “Canary evaluations” which test model capabilities to bypass less complex, easier-toexploit versions of our security controls,
+L939@P19: establishing that our implemented controls are robust
+L940@P19: Table 5: Claims, potential safeguards, and efficacy assessments for misaligned models
+L941@P19-20: 19C.3 Security controls
+L942@P20: Robust security practices and controls are essential to mitigating risks associated with the deployment of
+L943@P20: models reaching High capability thresholds. Our security approach integrates industry best practices
+L944@P20: with OpenAI-specific innovations tailored to manage the unique threats posed by frontier AI technologies.
+L945@P20: Our security practices are designed to protect against external and internal adversaries and align with
+L946@P20: established frameworks such as ISO 27001, SOC2, NIST SP 800-53, and FedRAMP. While nascent, AIspecific security standards may also provide frameworks for addressing security and regulatory standards
+L947@P20: that address the unique challenges of securing AI systems. This may include efforts emerging from the
+L948@P20: Cloud Security Alliance’s AI Safety Initiative or the NIST SP 800-218 AI updates.
+L949@P20: We will require the following practices for High capability models:
+L950@P20: • Security Threat Modeling and Risk Management
+L951@P20: – Comprehensive Security Threat Models: Ensure OpenAI employs security threat modeling that
+L952@P20: systematically identifies and mitigates risks posed by adversaries. These models address both
+L953@P20: external and internal threats, explicitly mapping vulnerabilities and attack vectors relevant to
+L954@P20: frontier AI model access or misuse.
+L955@P20: – Continuous Review and Iteration: Ensure security threat models are regularly reviewed and
+L956@P20: updated. This includes updating the Security framework, policies, and controls as technologies
+L957@P20: and threats evolve.
+L958@P20: – Continuous Monitoring and Validation: Ensure security threat models and updates inform
+L959@P20: where security and data privacy controls should be implemented, improved, and monitored to
+L960@P20: further reduce risk. Internal and external assessments to validate these controls are conducted
+L961@P20: regularly and reports are provided to OpenAI leadership.
+L962@P20: • Defense in Depth
+L963@P20: – Layered Security Architecture: Adopt a layered security strategy, ensuring robust protection
+L964@P20: through multiple defensive barriers, including physical and datacenter security, network
+L965@P20: segmentation and controls, workload isolation, data encryption, and other overlapping and
+L966@P20: complementary security controls.
+L967@P20: – Zero Trust Principles: Embrace Zero Trust principles in the design and operation of infrastructure, networks, and endpoints. Leverage hardware-backed security and modern authentication
+L968@P20: standards and controls for accessing critical resources and performing operations.
+L969@P20: • Access Management
+L970@P20: – Principle of Least Privilege: Ensure access to systems and data is limited based on job functions,
+L971@P20: need-to-know, and operational requirements in alignment with the principles of least privilege
+L972@P20: and separation of duties. Ensure all access is regularly audited and reviewed. For all models,
+L973@P20: especially those presenting High capabilities, access must be strictly limited, protected with
+L974@P20: strong multi-factor authentication, and may require additional approvals for access.
+L975@P20: – Identity and Device Management: Employees must authenticate using multi-factor authentication (MFA) and managed devices meeting security baselines. Access must be logged and
+L976@P20: reviewed for detection and investigative purposes.
+L977@P20: • Secure Development and Supply Chain
+L978@P20: – Secure Development Lifecycle: Integrate automated code analysis, formal security reviews,
+L979@P20: and penetration testing in engineering processes. Apply security reviews and validation to
+L980@P20: higher-sensitivity critical components prior to deployment.
+L981@P20: – Change Management: Establish and maintain a formal change management process to ensure
+L982@P20: that all modifications to systems, applications, and infrastructure are properly authorized,
+L983@P20: documented, tested, and approved before deployment. Changes to critical infrastructure
+L984@P20: should undergo multi-person approval and review. This process should include maintaining
+L985@P20: comprehensive records of changes and implementing rollback procedures to revert to previous
+L986@P20: states.
+L987@P20-21: 20– Software Supply Chain Integrity: Enforce supply chain security measures, including sourcing
+L988@P21: hardware and software from reputable sources, and continuous vetting and monitoring of
+L989@P21: third-party suppliers and software libraries.
+L990@P21: • Operational Security
+L991@P21: – Monitoring and Incident Response: Monitor security and event logs continuously to detect,
+L992@P21: triage, and respond to security incidents rapidly by 24x7 on-call staff.
+L993@P21: – Vulnerability Management: Ensure known vulnerabilities are addressed through consistent
+L994@P21: patching and corrective actions, minimizing exploitation opportunities.
+L995@P21: – Adversarial Testing and Red-Teaming: Conduct adversarial testing and red-teaming exercises
+L996@P21: to proactively identify and mitigate potential vulnerabilities within corporate, research, and
+L997@P21: product systems, ensuring resilience against unknown vulnerabilities and emerging threats.
+L998@P21: Encourage reporting of good-faith security research through bug bounty programs.
+L999@P21: • Auditing and Transparency
+L1000@P21: – Independent Security Audits: Ensure security controls and practices are validated regularly
+L1001@P21: by third-party auditors to ensure compliance with relevant standards and robustness against
+L1002@P21: identified threats.
+L1003@P21: – Transparency in Security Practices: Ensure security findings, remediation efforts, and key metrics from internal and independent audits are periodically shared with internal stakeholders
+L1004@P21: and summarized publicly to demonstrate ongoing commitment and accountability.
+L1005@P21: – Governance and Oversight: Ensure that management provides oversight over the information
+L1006@P21: security and risk management programs.
+L1007@P21: 21

@@ -1,0 +1,24 @@
+# Local environments and model caches
+.venv/
+venv/
+.model_cache/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Credentials and local configuration
+.env
+.env.*
+
+# Written report and document bundles are maintained separately
+/FINAL_REPORT*
+/LITERATURE_REVIEW.md
+/PROJECT_PLAN.md
+/PRELIMINARY_FINDINGS.md
+/word_files/
+/archive/
+/reports/
+*.docx
+*.zip
+*.pdf
+!data/original_pdfs/*.pdf

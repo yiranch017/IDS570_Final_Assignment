@@ -1,0 +1,7 @@
+document_id,company,genre,publication_date,words,safety_mentions,safety_per_1000_words,safe_mentions,safer_mentions,source_pdf_pages,core_2025_framework
+openai_approach_2023,OpenAI,public_essay,2023-04-05,1202,12,9.98,4,2,,False
+openai_preparedness_v2,OpenAI,risk_framework,2025-04-15,8608,23,2.67,2,0,22,True
+anthropic_core_2023,Anthropic,public_essay,2023-03-08,6151,67,10.89,15,2,,False
+anthropic_rsp_v22,Anthropic,risk_framework,2025-05-14,8456,27,3.19,3,0,23,True
+xai_rmf_2025,xAI,risk_framework,2025-08-20,3408,13,3.81,0,0,9,True
+xai_safety_snapshot,xAI,safety_landing_page,,130,9,69.23,0,0,,False

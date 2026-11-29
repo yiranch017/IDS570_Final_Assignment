@@ -1,0 +1,865 @@
+L0@P0: Responsible
+L1@P0: Scaling Policy
+L2@P0: Version 2.2
+L3@P0: Effective May 14, 2025
+L4@P0-1: Supplementary info available at www.anthropic.com/rsp-updatesExecutive Summary
+L5@P1: In September 2023, we released our Responsible Scaling Policy (RSP), a public commitment not to train or
+L6@P1: deploy models capable of causing catastrophic harm unless we have implemented safety and security
+L7@P1: measures that will keep risks below acceptable levels. We are now updating our RSP to account for the lessons
+L8@P1: we’ve learned over the last year. This updated policy reflects our view that risk governance in this rapidly
+L9@P1: evolving domain should be proportional, iterative, and exportable.
+L10@P1: Background. AI Safety Level Standards (ASL Standards) are a set of technical and operational measures for
+L11@P1: safely training and deploying frontier AI models. These currently fall into two categories: Deployment
+L12@P1: Standards and Security Standards. As model capabilities increase, so will the need for stronger safeguards,
+L13@P1: which are captured in successively higher ASL Standards. At present, all of our models must meet the ASL-2
+L14@P1: Deployment and Security Standards. To determine when a model has become sufficiently advanced such that
+L15@P1: its deployment and security measures should be strengthened, we use the concepts of Capability Thresholds
+L16@P1: and Required Safeguards. A Capability Threshold tells us when we need to upgrade our protections, and the
+L17@P1: corresponding Required Safeguards tell us what standard should apply.
+L18@P1: Capability Thresholds and Required Safeguards. The Required Safeguards for each Capability Threshold are
+L19@P1: intended to mitigate risk to acceptable levels. This update to our RSP provides specifications for Capabilities
+L20@P1: Thresholds related to Chemical, Biological, Radiological, and Nuclear (CBRN) weapons and Autonomous AI
+L21@P1: Research and Development (AI R&D) and identifies the corresponding Required Safeguards.
+L22@P1: Capability assessment. We will routinely test models to determine whether their capabilities fall sufficiently
+L23@P1: far below the Capability Thresholds such that the ASL-2 Standard remains appropriate. We will first conduct
+L24@P1: preliminary assessments to determine whether a more comprehensive evaluation is needed. For models
+L25@P1: requiring comprehensive testing, we will assess whether the model is unlikely to reach any relevant Capability
+L26@P1: Thresholds absent surprising advances in widely accessible post-training enhancements. If, after the
+L27@P1: comprehensive testing, we determine that the model is sufficiently below the relevant Capability Thresholds,
+L28@P1: then we will continue to apply the ASL-2 Standard. If, however, we are unable to make the required showing,
+L29@P1: we will act as though the model has surpassed the Capability Threshold. This means that we will both upgrade
+L30@P1: to the ASL-3 Required Safeguards and conduct a follow-up capability assessment to confirm that the ASL-4
+L31@P1: Standard is not necessary.
+L32@P1: Safeguards assessment. To determine whether the measures we have adopted satisfy the ASL-3 Required
+L33@P1: Safeguards, we will conduct a safeguards assessment. For the ASL-3 Deployment Standard, we will evaluate
+L34@P1: whether it is robust to persistent attempts to misuse the capability in question. For the ASL-3 Security
+L35@P1: Standard, we will evaluate whether it is highly protected against non-state attackers attempting to steal model
+L36@P1: weights. If we determine that we have met the ASL-3 Required Safeguards, then we will proceed to
+L37@P1: deployment, provided we have also conducted a follow-up capability assessment.
+L38@P1: Follow-up capability assessment. In parallel with upgrading a model to the ASL-3 Required Safeguards, we
+L39@P1: will conduct a follow-up capability assessment to confirm that further safeguards are not necessary.
+L40@P1: Deployment and scaling outcomes. We may deploy or store a model if either of the following criteria are met:
+L41@P1: (1) the model’s capabilities are sufficiently far away from the existing Capability Thresholds, making the
+L42@P1: current ASL-2 Standard appropriate; or (2) the model’s capabilities have surpassed the existing Capabilities
+L43@P1: Threshold, but we have implemented the ASL-3 Required Safeguards and conducted the follow-up capability
+L44@P1: assessment. In any scenario where we determine that a model requires ASL-3 Required Safeguards but we are
+L45@P1-2: Responsible Scaling Policy, Anthropicunable to implement them immediately, we will act promptly to reduce interim risk to acceptable levels until
+L46@P2: the ASL-3 Required Safeguards are in place.
+L47@P2: Governance and transparency. To facilitate the effective implementation of this policy across the company,
+L48@P2: we commit to several internal governance measures, including maintaining the position of Responsible
+L49@P2: Scaling Officer, establishing a process through which Anthropic staff may anonymously notify the
+L50@P2: Responsible Scaling Officer of any potential instances of noncompliance, and developing internal safety
+L51@P2: procedures for incident scenarios. To advance the public dialogue on the regulation of frontier AI model risks
+L52@P2: and to enable examination of our actions, we will also publicly release key materials related to the evaluation
+L53@P2: and deployment of our models with sensitive information removed and solicit input from external experts in
+L54@P2: relevant domains.
+L55@P2-3: Responsible Scaling Policy, AnthropicContents
+L56@P3: Introduction 1
+L57@P3: 1. Background 2
+L58@P3: 2. Capability Thresholds and Required Safeguards 3
+L59@P3: 3. Capability Assessment 5
+L60@P3: 3.1. Preliminary Assessment 5
+L61@P3: 3.2. Comprehensive Assessment 6
+L62@P3: 3.3. Capability Decision 7
+L63@P3: 4. Safeguards Assessment 7
+L64@P3: 4.1. ASL-3 Deployment Standard 8
+L65@P3: 4.2. ASL-3 Security Standard 8
+L66@P3: 4.3. Safeguards Decision 10
+L67@P3: 5. Follow-Up Capability Assessment 10
+L68@P3: 6. Deployment and Scaling Outcomes 11
+L69@P3: 6.1. Continue Deployment and Further Scaling 11
+L70@P3: 6.2. Restrict Deployment and Further Scaling 11
+L71@P3: 7. Governance and Transparency 12
+L72@P3: 7.1. Internal Governance 12
+L73@P3: 7.2. Transparency and External Input 13
+L74@P3: Appendices 14
+L75@P3: Appendix A: Glossary 14
+L76@P3: Appendix B: ASL-2 Standard 15
+L77@P3: Appendix C: Detailed Capability Thresholds 16
+L78@P3-4: Responsible Scaling Policy, AnthropicIntroduction
+L79@P4: As frontier AI models advance, we believe they will bring about transformative benefits for our society and
+L80@P4: economy. AI could accelerate scientific discoveries, revolutionize healthcare, enhance our education system,
+L81@P4: and create entirely new domains for human creativity and innovation. Frontier AI models also, however,
+L82@P4: present new challenges and risks that warrant careful study and effective safeguards. In September 2023, we
+L83@P4: released our Responsible Scaling Policy (RSP), a first-of-its-kind public commitment not to train or deploy
+L84@P4: models capable of causing catastrophic harm unless we have implemented safety and security measures that
+L85@P4: will keep risks below acceptable levels. Our RSP serves several purposes: it is an internal operating procedure
+L86@P4: for investigating and mitigating these risks and helps inform the public of our plans and commitments. We
+L87@P4: also hope it will serve as a prototype for other companies looking to adopt similar frameworks and,
+L88@P4: potentially, inform regulators about possible best practices.
+L89@P4: We are now updating our RSP to account for the lessons we’ve learned over the last year. This policy reflects
+L90@P4: our view that risk governance in this rapidly evolving domain should be proportional, iterative, and
+L91@P4: exportable.
+L92@P4: First, our approach to risk should be proportional. Central to our policy is the concept of AI Safety Level
+L93@P4: Standards: technical and operational standards for safely training and deploying frontier models that
+L94@P4: correspond with a particular level of risk. By implementing safeguards that are proportional to the nature and
+L95@P4: extent of an AI model’s risks, we can balance innovation with safety, maintaining rigorous protections without
+L96@P4: unnecessarily hindering progress. This approach also enables us to allocate resources efficiently, focusing our
+L97@P4: most stringent safeguards on the models that pose the greater risk, while affording more flexibility for
+L98@P4: lower-risk systems.
+L99@P4: Second, our approach to risk should be iterative. Since the frontier of AI is rapidly evolving, we cannot
+L100@P4: anticipate what safety and security measures will be appropriate for models far beyond the current frontier.
+L101@P4: We will thus regularly measure the capability of our models and adjust our safeguards accordingly. Further, we
+L102@P4: will continue to research potential risks and next-generation mitigation techniques. And, at the highest level
+L103@P4: of generality, we will look for opportunities to improve and strengthen our overarching risk management
+L104@P4: framework.
+L105@P4: Third, our approach to risk should be exportable. To demonstrate that it is possible to balance innovation
+L106@P4: with safety, we must put forward our proof of concept: a pragmatic, flexible, and scalable approach to risk
+L107@P4: governance. By sharing our approach externally, we aim to set a new industry standard that encourages
+L108@P4: widespread adoption of similar frameworks. In the long term, we hope that our policy may offer relevant
+L109@P4: insights for regulation. In the meantime, we will continue to share our findings with policymakers.
+L110@P4: Although this policy focuses on catastrophic risks, they are not the only risks that we consider important. Our
+L111@P4: Usage Policy sets forth our standards for the use of our products, including prohibitions on using our models
+L112@P4: to spread misinformation, incite violence or hateful behavior, or engage in fraudulent or abusive practices, and
+L113@P4: we continually refine our technical measures for enforcing our trust and safety standards at scale. Further, we
+L114@P4: conduct research to understand the broader societal impacts of our models. Our Responsible Scaling Policy
+L115@P4: complements our work in these areas, contributing to our understanding of current and potential risks.
+L116@P4: At Anthropic, we are committed to developing AI responsibly and transparently. Since our founding, we have
+L117@P4: recognized the importance of proactively addressing potential risks as we push the boundaries of AI capability
+L118@P4: and of clearly communicating about the nature and extent of those risks. We look forward to continuing to
+L119@P4: refine our approach to risk governance and to collaborating with stakeholders across the AI ecosystem.
+L120@P4-5: Responsible Scaling Policy, Anthropic 1This policy is designed in the spirit of the Responsible Scaling Policy (RSP) framework introduced by the non-profit AI
+L121@P5: safety organization METR, as well as emerging government policy proposals in the UK, EU, and US. This policy also
+L122@P5: helps satisfy our Voluntary White House Commitments (2023) and Frontier AI Safety Commitments (2024). We extend
+L123@P5: our sincere gratitude to the many external groups that provided invaluable guidance on the development and
+L124@P5: refinement of our Responsible Scaling Policy. We actively welcome feedback on our policy and suggestions for
+L125@P5: improvement from other entities engaged in frontier AI risk evaluations or safety and security standards. To submit
+L126@P5: your feedback or suggestions, please contact us at rsp@anthropic.com.
+L127@P5: 1. Background
+L128@P5: AI Safety Level Standards (ASL Standards) are core to our risk mitigation strategy. An ASL Standard is a set
+L129@P5: of technical and operational measures for safely training and deploying frontier AI models. As model
+L130@P5: capabilities increase, so will the need for stronger safeguards, which are captured in successively higher ASL
+L131@P5: Standards. Definitions of ASL Standards and other key terms are available in Appendix A.
+L132@P5: The types of measures that compose an ASL Standard currently fall into two categories–Deployment
+L133@P5: Standards and Security Standards–which map onto the types of risks that frontier AI models may pose.
+L134@P5: ● Deployment Standards: Deployment Standards are technical, operational, and policy measures to
+L135@P5: ensure the safe usage of AI models by external users (i.e., our users and customers) as well as internal
+L136@P5: users (i.e., our employees). Deployment Standards aim to strike a balance between enabling beneficial
+L137@P5: use of AI technologies and mitigating the risks of potentially catastrophic cases of misuse.
+L138@P5: ● Security Standards: Security Standards are technical, operational, and policy measures to protect AI
+L139@P5: models–particularly their weights and associated systems–from unauthorized access, theft, or
+L140@P5: compromise by malicious actors. Security Standards are intended to maintain the integrity and
+L141@P5: controlled use of AI models throughout their lifecycle, from development to deployment.
+L142@P5: We expect to continue refining our framework in response to future risks (for example, the risk that an AI
+L143@P5: system attempts to subvert the goals of its operators).
+L144@P5: At present, all of our models must meet the ASL-2 Deployment and Security Standards. The ASL-2 Security
+L145@P5: and Deployment Standards provide a baseline level of safe deployment and model security for AI models.
+L146@P5: These standards, which are summarized below, are available in full in Appendix B.
+L147@P5: ● The ASL-2 Deployment Standard reduces the prevalence of misuse, and includes the publication of
+L148@P5: model cards and enforcement of Usage Policy; harmlessness training such as Constitutional AI and
+L149@P5: automated detection mechanisms; and establishing vulnerability reporting channels as well as a bug
+L150@P5: bounty for universal jailbreaks.
+L151@P5: ● The ASL-2 Security Standard requires a security system that can likely thwart most opportunistic
+L152@P5: attackers and includes vendor and supplier security reviews, physical security measures, and the use
+L153@P5: of secure-by-design principles.
+L154@P5: Although the ASL-2 Standard is appropriate for all of our current models, that may not hold true in the future
+L155@P5: as our models become more capable. To determine when a model has become sufficiently advanced such that
+L156@P5: its deployment and security measures should be strengthened, we use the concepts of Capability Thresholds
+L157@P5: and Required Safeguards.
+L158@P5-6: Responsible Scaling Policy, Anthropic 2A Capability Threshold tells us when we need to upgrade our protections, and the corresponding Required
+L159@P6: Safeguards tell us what standard should apply. A Capability Threshold is a prespecified level of AI capability
+L160@P6: that, if reached, signals (1) a meaningful increase in the level of risk if the model remains under the existing
+L161@P6: set of safeguards and (2) a corresponding need to upgrade the safeguards to a higher ASL Standard. In other
+L162@P6: words, a Capability Threshold serves as a trigger for shifting from an ASL-N Standard to an ASL-N+1 Standard
+L163@P6: (or, in some cases, moving straight to ASL N+2 or higher). Depending on the Capability Threshold, it may not
+L164@P6: be necessary to upgrade both the Deployment and Security Standards; each Capability Threshold corresponds
+L165@P6: to specific Required Safeguards that identify which of the ASL Standards must be met.
+L166@P6: 2. Capability Thresholds and Required Safeguards
+L167@P6: Below, we specify the Capability Thresholds and their corresponding Required Safeguards. The Required
+L168@P6: Safeguards for each Capability Threshold are intended to mitigate risk from a model with such capabilities to
+L169@P6: acceptable levels. In developing these standards, we have weighed the risks and benefits of frontier model
+L170@P6: development. We believe these safeguards are achievable with sufficient investment and advance planning
+L171@P6: into research and development and would advocate for the industry as a whole to adopt them. We will conduct
+L172@P6: assessments to inform when to implement the Required Safeguards (see Section 4). The Capability Thresholds
+L173@P6: summarized below are available in full in Appendix C.
+L174@P6-7: Responsible Scaling Policy, Anthropic 3Capability Capability Thresholds Required Safeguards
+L175@P7: Chemical,
+L176@P7: Biological,
+L177@P7: Radiological,
+L178@P7: and Nuclear
+L179@P7: (CBRN)
+L180@P7: weapons
+L181@P7: CBRN-3: The ability to significantly
+L182@P7: help individuals or groups with basic
+L183@P7: technical backgrounds (e.g.,
+L184@P7: undergraduate STEM degrees)
+L185@P7: create/obtain and deploy CBRN
+L186@P7: weapons.
+L187@P7: This capability could greatly increase the
+L188@P7: number of actors who could cause this sort of
+L189@P7: damage, and there is no clear reason to expect
+L190@P7: an offsetting improvement in defensive
+L191@P7: capabilities. The ASL-3 Deployment Standard
+L192@P7: and the ASL-3 Security Standard, which protect
+L193@P7: against misuse and model-weight theft by
+L194@P7: non-state adversaries, are required.
+L195@P7: CBRN-4: The ability to substantially
+L196@P7: uplift CBRN development capabilities
+L197@P7: of moderately resourced state
+L198@P7: programs (with relevant expert teams),
+L199@P7: such as by novel weapons design,
+L200@P7: substantially accelerating existing
+L201@P7: processes, or dramatic reduction in
+L202@P7: technical barriers.
+L203@P7: We expect this threshold will require the ASL-4
+L204@P7: Deployment and Security Standards. We plan to
+L205@P7: add more information about what those entail in
+L206@P7: a future update.
+L207@P7: Autonomous
+L208@P7: AI Research
+L209@P7: and
+L210@P7: Development
+L211@P7: (AI R&D)
+L212@P7: AI R&D-4: The ability to fully
+L213@P7: automate the work of an entry-level,
+L214@P7: remote-only Researcher at Anthropic.
+L215@P7: The ASL-3 Security Standard is required. In
+L216@P7: addition, we will develop an affirmative case
+L217@P7: that (1) identifies the most immediate and
+L218@P7: relevant risks from models pursuing
+L219@P7: misaligned goals and (2) explains how we have
+L220@P7: mitigated these risks to acceptable levels. The
+L221@P7: affirmative case will describe, as relevant,
+L222@P7: evidence on model capabilities; evidence on AI
+L223@P7: alignment; mitigations (such as monitoring
+L224@P7: and other safeguards); and our overall
+L225@P7: reasoning.
+L226@P7: AI R&D-5: The ability to cause
+L227@P7: dramatic acceleration in the rate of
+L228@P7: effective scaling
+L229@P7: At minimum, the ASL-4 Security Standard
+L230@P7: (which would protect against model-weight
+L231@P7: theft by state-level adversaries) is required,
+L232@P7: although we expect a higher security standard
+L233@P7: may be required. As with AI R&D-4, we also
+L234@P7: expect an affirmative case will be required.
+L235@P7: These Capability Thresholds represent our current understanding of the most pressing catastrophic risks. As
+L236@P7: our understanding evolves, we may identify additional thresholds. For each threshold, we will identify and
+L237@P7: describe the corresponding Required Safeguards as soon as feasible, and at minimum before training or
+L238@P7: deploying any model that reaches that threshold.
+L239@P7: We will consider it sufficient to rule out the possibility that a model has surpassed the two Autonomous AI
+L240@P7: R&D Capability Thresholds by considering an earlier (i.e., less capable) checkpoint: the ability to autonomously
+L241@P7: perform a wide range of 2-8 hour software engineering tasks. We would view this level of capability as an
+L242@P7: important checkpoint towards both Autonomous AI R&D as well as other capabilities that may warrant similar
+L243@P7: attention (for example, autonomous replication). We will test for this checkpoint and, by the time we reach it,
+L244@P7: we will (1) aim to have met (or be close to meeting) the ASL-3 Security Standard as an intermediate goal; (2)
+L245@P7-8: Responsible Scaling Policy, Anthropic 4share an update on our progress around that time; and (3) begin testing for the full Autonomous AI R&D
+L246@P8: Capability Threshold and any additional risks.
+L247@P8: We will also maintain a list of capabilities that we think require significant investigation and may require
+L248@P8: stronger safeguards than ASL-2 provides. This group of capabilities could pose serious risks, but the exact
+L249@P8: Capability Threshold and the Required Safeguards are not clear at present. These capabilities may warrant a
+L250@P8: higher standard of safeguards, such as the ASL-3 Security or Deployment Standard. However, it is also possible
+L251@P8: that by the time these capabilities are reached, there will be evidence that such a standard is not necessary (for
+L252@P8: example, because of the potential use of similar capabilities for defensive purposes). Instead of prespecifying
+L253@P8: particular thresholds and safeguards today, we will conduct ongoing assessments of the risks with the goal of
+L254@P8: determining in a future iteration of this policy what the Capability Thresholds and Required Safeguards would
+L255@P8: be.
+L256@P8: At present, we have identified one such capability:
+L257@P8: Capabilities Ongoing Assessment
+L258@P8: Cyber Operations: The ability to
+L259@P8: significantly enhance or automate
+L260@P8: sophisticated destructive cyber attacks,
+L261@P8: including but not limited to discovering
+L262@P8: novel zero-day exploit chains, developing
+L263@P8: complex malware, or orchestrating extensive
+L264@P8: hard-to-detect network intrusions.
+L265@P8: This will involve engaging with experts in cyber operations
+L266@P8: to assess the potential for frontier models to both enhance
+L267@P8: and mitigate cyber threats, and considering the
+L268@P8: implementation of tiered access controls or phased
+L269@P8: deployments for models with advanced cyber capabilities.
+L270@P8: We will conduct either pre- or post-deployment testing,
+L271@P8: including specialized evaluations. We will document any
+L272@P8: salient results alongside our Capability Reports (see Section
+L273@P8: 3).
+L274@P8: 1
+L275@P8: Overall, our decision to prioritize the capabilities in the two tables above is based on commissioned research
+L276@P8: reports, discussions with domain experts, input from expert forecasters, public research, conversations with
+L277@P8: other industry actors through the Frontier Model Forum, and internal discussions. As the field evolves and our
+L278@P8: understanding deepens, we remain committed to refining our approach.
+L279@P8: 2
+L280@P8: 3. Capability Assessment
+L281@P8: 3.1. Preliminary Assessment
+L282@P8: We will routinely test models to determine whether their capabilities fall sufficiently far below the
+L283@P8: Capability Thresholds such that we are confident that the ASL-2 Standard remains appropriate. We will
+L284@P8: first conduct preliminary assessments (on both new and existing models, as needed) to determine
+L285@P8: whether a more comprehensive evaluation is needed. The purpose of this preliminary assessment is to
+L286@P8: identify whether the model is notably more capable than the last model that underwent a comprehensive
+L287@P8: assessment.
+L288@P8: The term “notably more capable” is operationalized as at least one of the following:
+L289@P8: 2 We recognize the potential risks of highly persuasive AI models. While we are actively consulting experts, we believe this capability
+L290@P8: is not yet sufficiently understood to include in our current commitments.
+L291@P8: 1 We hope to publish updates approximately every 6 months.
+L292@P8-9: Responsible Scaling Policy, Anthropic 51. The model is notably more performant on automated tests in risk-relevant domains (defined as 4x or
+L293@P9: more in Effective Compute
+L294@P9: 3).
+L295@P9: 2. Six months’ worth of finetuning and other capability elicitation methods have accumulated.
+L296@P9: 4 This is
+L297@P9: measured in calendar time, since we do not yet have a metric to estimate the impact of these
+L298@P9: improvements more precisely.
+L299@P9: 5
+L300@P9: In addition, the Responsible Scaling Officer may in their discretion determine that a comprehensive
+L301@P9: assessment is warranted.
+L302@P9: If a new or existing model is below the “notably more capable” standard, no further testing is necessary.
+L303@P9: 3.2. Comprehensive Assessment
+L304@P9: For models requiring comprehensive testing, we will assess whether the model is unlikely to reach any
+L305@P9: relevant Capability Thresholds absent surprising advances in widely accessible post-training
+L306@P9: enhancements.
+L307@P9: 6 To make the required showing, we will need to satisfy the following criteria:
+L308@P9: 1. Threat model mapping: For each capability threshold, make a compelling case that we have mapped
+L309@P9: out the most likely and consequential threat models: combinations of actors (if relevant), attack
+L310@P9: pathways, model capability bottlenecks, and types of harms. We also make a compelling case that
+L311@P9: there does not exist a threat model that we are not evaluating that represents a substantial amount of
+L312@P9: risk.
+L313@P9: 2. Evaluations: Design and run empirical tests that provide strong evidence that the model does not
+L314@P9: have the requisite skills; explain why the tests yielded such results; and check at test time that the
+L315@P9: results are attributable to the model’s capabilities rather than issues with the test design. Findings
+L316@P9: from partner organizations and external evaluations of our models (or similar models) should also be
+L317@P9: incorporated into the final assessment, when available.
+L318@P9: 3. Elicitation: Demonstrate that, when given enough resources to extrapolate to realistic attackers,
+L319@P9: researchers cannot elicit sufficiently useful results from the model on the relevant tasks. We should
+L320@P9: assume that jailbreaks and model weight theft are possibilities, and therefore perform testing on
+L321@P9: models without safety mechanisms (such as harmlessness training) that could obscure these
+L322@P9: capabilities. We will also consider the possible performance increase from using resources that a
+L323@P9: realistic attacker would have access to, such as scaffolding, finetuning, and expert prompting. At
+L324@P9: minimum, we will perform basic finetuning for instruction following, tool use, minimizing refusal
+L325@P9: rates.
+L326@P9: 6 By “widely accessible,” we mean techniques that are available to a moderately resourced group (i.e., do not involve setting up large
+L327@P9: amounts of custom infrastructure or using confidential information). We include headroom to account for the possibility that the
+L328@P9: model is either modified via one of our own finetuning products or stolen in the months following testing, and used to create a model
+L329@P9: that has reached a Capability Threshold. That said, estimating these future effects is very difficult given the state of research today.
+L330@P9: 5 Exploring ways to integrate these types of improvements into an overall metric is an ongoing area of research.
+L331@P9: 4 This is a broad category, including techniques like improved prompting and agent scaffolding.
+L332@P9: 3 “Effective Compute” is a scaling-trend-based metric that accounts for both FLOPs and algorithmic improvements. An Effective
+L333@P9: Compute increase of K represents a performance improvement from a pretrained model on relevant task(s) equivalent to scaling up
+L334@P9: the baseline model’s training compute by a factor of K. We plan to track Effective Compute during pretraining on a weighted
+L335@P9: aggregation of datasets relevant to our Capability Thresholds (e.g., coding and science). This is, however, an open research question,
+L336@P9: and we will explore different possible methods. More generally, the Effective Compute concept is fairly new, and we may replace it
+L337@P9: with another metric in a similar spirit in the future.
+L338@P9-10: Responsible Scaling Policy, Anthropic 64. Forecasting: Make informal forecasts about the likelihood that further training and elicitation will
+L339@P10: improve test results between the time of testing and the next expected round of comprehensive
+L340@P10: testing.
+L341@P10: 7
+L342@P10: This testing and the subsequent capability decision should ideally be concluded within about a month of
+L343@P10: reaching the “notably more capable” threshold.
+L344@P10: 3.3. Capability Decision
+L345@P10: If, after the comprehensive testing, we determine that the model is sufficiently below the relevant
+L346@P10: Capability Thresholds, then we will continue to apply the ASL-2 Standard.
+L347@P10: 8 The process for making such a
+L348@P10: determination is as follows:
+L349@P10: 1. First, we will compile a Capability Report that documents the findings from the comprehensive
+L350@P10: assessment, makes an affirmative case for why the Capability Threshold is sufficiently far away, and
+L351@P10: advances recommendations on deployment decisions.
+L352@P10: 2. The report will be escalated to the CEO and the Responsible Scaling Officer, who will (1) make the
+L353@P10: ultimate determination as to whether we have sufficiently established that we are unlikely to reach
+L354@P10: the Capability Threshold and (2) decide any deployment-related issues.
+L355@P10: 3. In general, as noted in Sections 7.1.4 and 7.2.2, we will solicit both internal and external expert
+L356@P10: feedback on the report as well as the CEO and RSO’s conclusions to inform future refinements to our
+L357@P10: methodology. For high-stakes issues, however, the CEO and RSO will likely solicit internal and
+L358@P10: external feedback on the report prior to making any decisions.
+L359@P10: 4. If the CEO and RSO decide to proceed with deployment, they will share their decision–as well as the
+L360@P10: underlying Capability Report, internal feedback, and any external feedback–with the Board of
+L361@P10: Directors and the Long-Term Benefit Trust before moving forward.
+L362@P10: If, however, we determine we are unable to make the required showing, we will act as though the model
+L363@P10: has surpassed the Capability Threshold.
+L364@P10: 9 This means that we will (1) upgrade to the ASL-3 Required
+L365@P10: Safeguards (see Section 4) and (2) conduct follow-up a capability assessment to confirm that the ASL-4
+L366@P10: Standard is not necessary (see Section 5).
+L367@P10: 4. Safeguards Assessment
+L368@P10: To determine whether the measures we have adopted satisfy the ASL-3 Required Safeguards, we will
+L369@P10: conduct a safeguards assessment. As noted, the Required Safeguards for each Capability Threshold are
+L370@P10: specified in Section 2. We will document our implementation of the Required Safeguards in a Safeguards
+L371@P10: Report.
+L372@P10: 9 There may be a substantial period during which models are not demonstrably close to the Capability Threshold, but we
+L373@P10: nevertheless are unable to rule out the risk to our satisfaction, and thus choose to implement the Required Safeguards.
+L374@P10: 8
+L375@P10: In the case where the capability assessment shows a model is just barely below the threshold, the Responsible Scaling Officer may
+L376@P10: choose to limit further training to some amount less than the default 4x Effective Compute increase until ASL-3 measures are in
+L377@P10: place, in order to limit risk.
+L378@P10: 7 Currently, these will be informal estimates of (1) the extent to which widely available elicitation techniques may improve and (2)
+L379@P10: how the model will perform on the same tasks when the next round of testing begins. As these are open research questions, we will
+L380@P10: aim to improve these forecasts over time so that they can be relied upon for risk judgments.
+L381@P10-11: Responsible Scaling Policy, Anthropic 74.1. ASL-3 Deployment Standard
+L382@P11: When a model must meet the ASL-3 Deployment Standard, we will evaluate whether the measures we
+L383@P11: have implemented make us robust to persistent attempts to misuse the capability in question. To make
+L384@P11: the required showing, we will need to satisfy the following criteria:
+L385@P11: 1. Threat modeling: Make a compelling case that the set of threats and the vectors through which an
+L386@P11: adversary could catastrophically misuse the deployed system have been sufficiently mapped out, and
+L387@P11: will commit to revising as necessary over time.
+L388@P11: 2. Defense in depth: Use a “defense in depth” approach by building a series of defensive layers, each
+L389@P11: designed to catch misuse attempts that might pass through previous barriers. As an example, this
+L390@P11: might entail achieving a high overall recall rate using harm refusal techniques. This is an area of
+L391@P11: active research, and new technologies may be added when ready.
+L392@P11: 3. Red-teaming: Conduct red-teaming that demonstrates that threat actors with realistic access levels
+L393@P11: and resources are highly unlikely to be able to consistently elicit information from any generally
+L394@P11: accessible systems that greatly increases their ability to cause catastrophic harm relative to other
+L395@P11: available tools.
+L396@P11: 10
+L397@P11: 4. Rapid remediation: Show that any compromises of the deployed system, such as jailbreaks or other
+L398@P11: attack pathways, will be identified and remediated promptly enough to prevent the overall system
+L399@P11: from meaningfully increasing an adversary’s ability to cause catastrophic harm. Example techniques
+L400@P11: could include rapid vulnerability patching, the ability to escalate to law enforcement when
+L401@P11: appropriate, and any necessary retention of logs for these activities.
+L402@P11: 5. Monitoring: Prespecify empirical evidence that would show the system is operating within the
+L403@P11: accepted risk range and define a process for reviewing the system’s performance on a reasonable
+L404@P11: cadence. Process examples include monitoring responses to jailbreak bounties, doing historical
+L405@P11: analysis or background monitoring, and any necessary retention of logs for these activities.
+L406@P11: 6. Trusted users: Establish criteria for determining when it may be appropriate to share a version of the
+L407@P11: model with reduced safeguards with trusted users. In addition, demonstrate that an alternative set of
+L408@P11: controls will provide equivalent levels of assurance. This could include a sufficient combination of
+L409@P11: user vetting, secure access controls, monitoring, log retention, and incident response protocols.
+L410@P11: 7. Third-party environments: Document how all relevant models will meet the criteria above, even if
+L411@P11: they are deployed in a third-party partner’s environment that may have a different set of safeguards.
+L412@P11: 4.2. ASL-3 Security Standard
+L413@P11: When a model must meet the ASL-3 Security Standard, we will evaluate whether the measures we have
+L414@P11: implemented make us highly protected against most attackers’ attempts at stealing model weights.
+L415@P11: 10 This criterion does not attempt to specify the exact red-teaming protocol (e.g., number of hours, level of access, or pass-fail criteria).
+L416@P11: Setting a principled pass-fail threshold will depend on other factors, such as the quality of our monitoring and ability to respond to
+L417@P11: jailbreaks rapidly. Due to the likely ease of bypassing or removing safeguards via fine-tuning, it may be difficult or impossible for
+L418@P11: these red-teaming tests to pass if weights are released or if unmoderated fine-tuning access is provided to untrusted users.
+L419@P11-12: Responsible Scaling Policy, Anthropic 8We consider the following groups in scope: hacktivists, criminal hacker groups, organized cybercrime groups,
+L420@P12: terrorist organizations, corporate espionage teams, internal employees,
+L421@P12: 11 and state-sponsored programs that
+L422@P12: use broad-based and non-targeted techniques (i.e., not novel attack chains).
+L423@P12: The following groups are out of scope for the ASL-3 Security Standard because further testing (as discussed
+L424@P12: below) should confirm that the model would not meaningfully increase their ability to do harm:
+L425@P12: state-sponsored programs that specifically target us (e.g., through novel attack chains or insider compromise)
+L426@P12: and a small number (~10) of non-state actors with state-level resourcing or backing that are capable of
+L427@P12: developing novel attack chains that utilize 0-day attacks.
+L428@P12: To make the required showing, we will need to satisfy the following criteria:
+L429@P12: 1. Threat modeling: Follow risk governance best practices, such as use of the MITRE ATT&CK
+L430@P12: Framework to establish the relationship between the identified threats, sensitive assets, attack
+L431@P12: vectors and, in doing so, sufficiently capture the resulting risks that must be addressed to protect
+L432@P12: model weights from theft attempts. As part of this requirement, we should specify our plans for
+L433@P12: revising the resulting threat model over time.
+L434@P12: 2. Security frameworks: Align to and, as needed, extend industry-standard security frameworks for
+L435@P12: addressing identified risks, such as disclosure of sensitive information, tampering with accounts and
+L436@P12: assets, and unauthorized elevation of privileges with the appropriate controls. This includes:
+L437@P12: a. Perimeters and access controls: Building strong perimeters and access controls around
+L438@P12: sensitive assets to ensure AI models and critical systems are protected from unauthorized
+L439@P12: access. We expect this will include a combination of physical security, encryption, cloud
+L440@P12: security, infrastructure policy, access management, and weight access minimization and
+L441@P12: monitoring.
+L442@P12: b. Lifecycle security: Securing links in the chain of systems and software used to develop
+L443@P12: models, to prevent compromised components from being introduced and to ensure only
+L444@P12: trusted code and hardware is used. We expect this will include a combination of software
+L445@P12: inventory, supply chain security, artifact integrity, binary authorization, hardware
+L446@P12: procurement, and secure research development lifecycle.
+L447@P12: c. Monitoring: Proactively identifying and mitigating threats through ongoing and effective
+L448@P12: monitoring, testing for vulnerabilities, and laying traps for potential attackers. We expect this
+L449@P12: will include a combination of endpoint patching, product security testing, log management,
+L450@P12: asset monitoring, and intruder deception techniques.
+L451@P12: d. Resourcing: Investing sufficient resources in security. We expect meeting this standard of
+L452@P12: security to require roughly 5-10% of employees being dedicated to security and
+L453@P12: security-adjacent work.
+L454@P12: e. Existing guidance: Aligning where appropriate with existing guidance on securing model
+L455@P12: weights, including Securing AI Model Weights, Preventing Theft and Misuse of Frontier
+L456@P12: Models (2024); security recommendations like Deploying AI Systems Securely
+L457@P12: 11 We will implement robust controls to mitigate basic insider risk, but consider mitigating risks from sophisticated or
+L458@P12: state-compromised insiders to be out of scope for ASL-3. We define “basic insider risk” as risk from an insider who does not have
+L459@P12: persistent or time-limited access to systems that process model weights. We define “sophisticated insider risk” as risk from an insider
+L460@P12: who has persistent access or can request time-limited access to systems that process model weights. We are committed to further
+L461@P12: enhancing these protections as a part of our ongoing preparations for higher security levels.
+L462@P12-13: Responsible Scaling Policy, Anthropic 9(CISA/NSA/FBI/ASD/CCCS/GCSB /GCHQ), ISO 42001, CSA’s AI Safety Initiative, and CoSAI; and
+L463@P13: standards frameworks like SSDF, SOC 2, NIST 800-53.
+L464@P13: 3. Audits: Develop plans to (1) audit and assess the design and implementation of the security program
+L465@P13: and (2) share these findings (and updates on any remediation efforts) with management on an
+L466@P13: appropriate cadence. We expect this to include independent validation of threat modeling and risk
+L467@P13: assessment results; a sampling-based audit of the operating effectiveness of the defined controls;
+L468@P13: periodic, broadly scoped, and independent testing with expert red-teamers who are
+L469@P13: industry-renowned and have been recognized in competitive challenges.
+L470@P13: 4. Third-party environments: Document how all relevant models will meet the criteria above, even if
+L471@P13: they are deployed in a third-party partner’s environment that may have a different set of safeguards.
+L472@P13: 4.3. Safeguards Decision
+L473@P13: If, after the evaluations above, we determine that we have met the ASL-3 Required Safeguards, then we
+L474@P13: may proceed with deploying and training models above the Capability Threshold, provided we have also
+L475@P13: conducted a follow-up capability assessment. The process for determining whether we have met the ASL-3
+L476@P13: Required Safeguards is as follows:
+L477@P13: 1. First, we will compile a Safeguards Report for each Required Safeguard that documents our
+L478@P13: implementation of the measures above, makes an affirmative case for why we have satisfied them,
+L479@P13: and advances recommendations on deployment decisions.
+L480@P13: 2. The Safeguards Report(s) will be escalated to the CEO and the Responsible Scaling Officer, who will
+L481@P13: (1) make the ultimate determination as to whether we have satisfied the Required Safeguards and (2)
+L482@P13: decide any deployment-related issues.
+L483@P13: 3. In general, as noted in Sections 7.1.4 and 7.2.2, we will solicit both internal and external expert
+L484@P13: feedback on the report as well as the CEO and RSO’s conclusions to inform future refinements to our
+L485@P13: methodology. For high-stakes issues, however, the CEO and RSO will likely solicit internal and
+L486@P13: external feedback on the report prior to making any decisions.
+L487@P13: 4. If the CEO and RSO decide to proceed with deployment and training, they will share their
+L488@P13: decision–as well as the underlying Safeguards Report, internal feedback, and any external
+L489@P13: feedback–with the Board of Directors and the Long-Term Benefit Trust before moving forward.
+L490@P13: 5. After the ASL-3 Required Safeguards are approved, they will be revisited and re-approved at least
+L491@P13: annually to re-affirm their suitability and sound implementation.
+L492@P13: If, however, we are unable to make the showing required above, we will restrict model deployment and
+L493@P13: further scaling.
+L494@P13: 5. Follow-Up Capability Assessment
+L495@P13: In parallel with upgrading a model to the Required Safeguards, we will (1) update this policy to include any
+L496@P13: additional Capability Thresholds for which the Required Safeguards would be insufficient; and (2) conduct a
+L497@P13: follow-up capability assessment to determine that the model’s capabilities fall sufficiently far away from those
+L498@P13: Capability Thresholds, following the procedures outlined in Section 3.
+L499@P13-14: Responsible Scaling Policy, Anthropic 106. Deployment and Scaling Outcomes
+L500@P14: 6.1. Continue Deployment and Further Scaling
+L501@P14: To summarize the commitments and procedures outlined above, we may deploy or store a model if either of
+L502@P14: the following criteria are met: (1) the model’s capabilities are sufficiently far away from the existing Capability
+L503@P14: Thresholds, making the current ASL-2 Standard appropriate; or (2) the model’s capabilities have surpassed the
+L504@P14: existing Capabilities Threshold, but we have implemented the ASL-3 Required Safeguards and confirmed that
+L505@P14: the model is sufficiently far away from the next set of Capability Thresholds as to make the model ASL-3
+L506@P14: Standard appropriate. We may also continue to train more capable models, conducting preliminary and
+L507@P14: comprehensive assessments as before.
+L508@P14: 6.2. Restrict Deployment and Further Scaling
+L509@P14: In any scenario where we determine that a model requires ASL-3 Required Safeguards but we are unable
+L510@P14: to implement them immediately, we will act promptly to reduce interim risk to acceptable levels until the
+L511@P14: ASL-3 Required Safeguards are in place:
+L512@P14: ● Interim measures: The CEO and Responsible Scaling Officer may approve the use of interim
+L513@P14: measures that provide the same level of assurance as the relevant ASL-3 Standard but are faster or
+L514@P14: simpler to implement. In the deployment context, such measures might include blocking model
+L515@P14: responses, downgrading to a less-capable model in a particular domain, or increasing the sensitivity
+L516@P14: of automated monitoring.
+L517@P14: 12
+L518@P14: In the security context, an example of such a measure would be storing the
+L519@P14: model weights in a single-purpose, isolated network that meets the ASL-3 Standard. In either case,
+L520@P14: the CEO and Responsible Scaling Officer will share their plan with the Board of Directors and the
+L521@P14: Long-Term Benefit Trust.
+L522@P14: ● Stronger restrictions: In the unlikely event that we cannot implement interim measures to
+L523@P14: adequately mitigate risk, we will impose stronger restrictions. In the deployment context, we will
+L524@P14: de-deploy the model and replace it with a model that falls below the Capability Threshold. Once the
+L525@P14: ASL-3 Deployment Standard can be met, the model may be re-deployed. In the security context, we
+L526@P14: will delete model weights. Given the availability of interim deployment and security protections,
+L527@P14: however, stronger restrictions should rarely be necessary.
+L528@P14: ● Monitoring pretraining: We will not train models with comparable or greater capabilities to the one
+L529@P14: that requires the ASL-3 Security Standard.
+L530@P14: 13 This is achieved by monitoring the capabilities of the
+L531@P14: model in pretraining and comparing them against the given model. If the pretraining model’s
+L532@P14: capabilities are comparable or greater, we will pause training until we have implemented the ASL-3
+L533@P14: Security Standard and established it is sufficient for the model. We will set expectations with internal
+L534@P14: stakeholders about the potential for such pauses.
+L535@P14: 13 We consider implementation of the ASL-3 Security Standard alone sufficient to continue training, regardless of whether the
+L536@P14: ASL-3 Deployment Standard is satisfied. “Comparable or greater capabilities” is operationalized as 1x or more in Effective
+L537@P14: Compute.
+L538@P14: 12 When choosing amongst options that satisfy the safety criteria, we will implement whichever interim safeguards minimize
+L539@P14: changes to customer experience.
+L540@P14-15: Responsible Scaling Policy, Anthropic 117. Governance and Transparency
+L541@P15: 7.1. Internal Governance
+L542@P15: To facilitate the effective implementation of this policy across the company, we commit to the following:
+L543@P15: 1. Responsible Scaling Officer: We will maintain the position of Responsible Scaling Officer, a
+L544@P15: designated member of staff who is responsible for reducing catastrophic risk, primarily by ensuring
+L545@P15: this policy is designed and implemented effectively. The Responsible Scaling Officer’s duties will
+L546@P15: include (but are not limited to): (1) as needed, proposing updates to this policy to the Board of
+L547@P15: Directors; (2) approving relevant model training or deployment decisions based on capability and
+L548@P15: safeguard assessments; (3) reviewing major contracts (i.e., deployment partnerships) for consistency
+L549@P15: with this policy; (4) overseeing implementation of this policy, including the allocation of sufficient
+L550@P15: resources; (5) receiving and addressing reports of potential instances of noncompliance
+L551@P15: 14
+L552@P15: ; (6) promptly
+L553@P15: notifying the Board of Directors of any cases of noncompliance that pose material risk
+L554@P15: 15
+L555@P15: ; and (7)
+L556@P15: making judgment calls on policy interpretation
+L557@P15: 16 and application.
+L558@P15: 2. Readiness: We will develop internal safety procedures for incident scenarios. Such scenarios include
+L559@P15: (1) pausing training in response to reaching Capability Thresholds; (2) responding to a security
+L560@P15: incident involving model weights; and (3) responding to severe jailbreaks or vulnerabilities in
+L561@P15: deployed models, including restricting access in safety emergencies that cannot otherwise be
+L562@P15: mitigated. We will run exercises to ensure our readiness for incident scenarios.
+L563@P15: 3. Transparency: We will share summaries of Capability Reports and Safeguards Reports with
+L564@P15: Anthropic’s regular-clearance staff, redacting any highly-sensitive information. We will share a
+L565@P15: minimally redacted version of these reports with a subset of staff, to help us surface relevant technical
+L566@P15: safety considerations.
+L567@P15: 4. Internal review: For each Capabilities or Safeguards Report, we will solicit feedback from internal
+L568@P15: teams with visibility into the relevant activities, with the aims of informing future refinements to our
+L569@P15: methodology and, in some circumstances, identifying weaknesses and informing the CEO and RSO’s
+L570@P15: decisions.
+L571@P15: 5. Noncompliance: We will maintain a process through which Anthropic staff may anonymously notify
+L572@P15: the Responsible Scaling Officer of any potential instances of noncompliance with this policy. We will
+L573@P15: also establish a policy governing noncompliance reporting, which will (1) protect reporters from
+L574@P15: retaliation and (2) set forth a mechanism for escalating reports to one or more members of the Board
+L575@P15: of Directors in cases where the report relates to conduct of the Responsible Scaling Officer. Further, we
+L576@P15: will track and investigate any reported or otherwise identified potential instances of noncompliance
+L577@P15: with this policy. Where reports are substantiated, we will take appropriate and proportional corrective
+L578@P15: action and document the same. The Responsible Scaling Officer will regularly update the Board of
+L579@P15: Directors on substantial cases of noncompliance and overall trends.
+L580@P15: 16
+L581@P15: In cases where this policy is unintentionally ambiguous, we will act in accordance with the Responsible Scaling Officer or
+L582@P15: CEO’s judgment, and aim to clarify the ambiguity in the next policy update.
+L583@P15: 15 Cases deemed to present minimal additional risk may be reported to the Board in quarterly summary reports.
+L584@P15: 14
+L585@P15: In addition to noncompliance processes, we will (1) establish pathways for Anthropic staff to raise any issues related to this
+L586@P15: policy, including the overall risk levels of our models and implementation challenges; and (2) regularly review our compliance
+L587@P15: with this policy’s procedural requirements.
+L588@P15-16: Responsible Scaling Policy, Anthropic 126. Employee agreements: We will not impose contractual non-disparagement obligations on
+L589@P16: employees, candidates, or former employees in a way that could impede or discourage them from
+L590@P16: publicly raising safety concerns about Anthropic. If we offer agreements with a non-disparagement
+L591@P16: clause, that clause will not preclude raising safety concerns, nor will it preclude disclosure of the
+L592@P16: existence of that clause.
+L593@P16: 7. Policy changes: Changes to this policy will be proposed by the CEO and the Responsible Scaling
+L594@P16: Officer and approved by the Board of Directors, in consultation with the Long-Term Benefit Trust.
+L595@P16: 17
+L596@P16: The current version of the RSP is accessible at www.anthropic.com/rsp. We will update the public
+L597@P16: version of the RSP before any changes take effect and record any differences from the prior draft in a
+L598@P16: change log.
+L599@P16: 7.2. Transparency and External Input
+L600@P16: To advance the public dialogue on the regulation of frontier AI model risks and to enable examination of
+L601@P16: our actions, we commit to the following:
+L602@P16: 1. Public disclosures: We will publicly release key information related to the evaluation and deployment
+L603@P16: of our models (not including sensitive details). These include summaries of related Capability and
+L604@P16: Safeguards reports when we deploy a model
+L605@P16: 18 as well as plans for current and future comprehensive
+L606@P16: capability assessments and deployment and security safeguards.
+L607@P16: 19 We will also periodically release
+L608@P16: information on internal reports of potential instances of non-compliance and other implementation
+L609@P16: challenges we encounter.
+L610@P16: 2. Expert input: We will solicit input from external experts in relevant domains in the process of
+L611@P16: developing and conducting capability and safeguards assessments. We may also solicit external
+L612@P16: expert input prior to making final decisions on the capability and safeguards assessments.
+L613@P16: 3. U.S. Government notice: We will notify a relevant U.S. Government entity if a model requires stronger
+L614@P16: protections than the ASL-2 Standard.
+L615@P16: 4. Procedural compliance review: On approximately an annual basis, we will commission a third-party
+L616@P16: review that assesses whether we adhered to this policy’s main procedural commitments (we expect to
+L617@P16: iterate on the exact list since this has not been done before for RSPs). This review will focus on
+L618@P16: procedural compliance, not substantive outcomes. We will also do such reviews internally on a more
+L619@P16: regular cadence.
+L620@P16: 19 These will be posted to www.anthropic.com/rsp-updates. We anticipate providing updates at least every 6-12 months. Where
+L621@P16: possible, we will include descriptions of the empirical evaluation results we believe would indicate that a model is no longer safe
+L622@P16: to store under the ASL-2 Standard. Our purpose in these updates is to provide sufficient detail to facilitate conversations about
+L623@P16: best practices for safeguards, capability evaluations, and elicitation.
+L624@P16: 18 We currently expect that if we do not deploy the model publicly and instead proceed with training or limited deployments, we
+L625@P16: will likely instead share evaluation details with a relevant U.S. Government entity.
+L626@P16: 17
+L627@P16: It is possible at some point in the future that another actor in the frontier AI ecosystem will pass, or be on track to imminently
+L628@P16: pass, a Capability Threshold without implementing measures equivalent to the Required Safeguards such that their actions
+L629@P16: pose a serious risk for the world. In such a scenario, because the incremental increase in risk attributable to us would be small,
+L630@P16: we might decide to lower the Required Safeguards. If we take this measure, however, we will also acknowledge the overall level
+L631@P16: of risk posed by AI systems (including ours), and will invest significantly in making a case to the U.S. government for taking
+L632@P16: regulatory action to mitigate such risk to acceptable levels.
+L633@P16-17: Responsible Scaling Policy, Anthropic 13Appendices
+L634@P17: Appendix A: Glossary
+L635@P17: AI Safety
+L636@P17: Levels (ASLs)
+L637@P17: Technical and operational standards for safely training and deploying frontier AI models.
+L638@P17: Higher ASLs correspond to stronger safety and security measures required for more
+L639@P17: capable models.
+L640@P17: ASL-2
+L641@P17: Standard
+L642@P17: The current default standard for all Anthropic models, including security measures, safety
+L643@P17: testing, and automated misuse detection.
+L644@P17: ASL-3
+L645@P17: Standard
+L646@P17: A higher level of safeguards required when a model cannot be certified as ASL-2
+L647@P17: appropriate. It includes more stringent security and deployment measures designed to
+L648@P17: mitigate risks from more capable models.
+L649@P17: Capability
+L650@P17: Report
+L651@P17: A document attesting that a model is sufficiently far from each of the relevant Capability
+L652@P17: Thresholds, and therefore (still) appropriate for storing under an ASL-N Standard. It
+L653@P17: includes evaluation procedures, results, and other relevant evidence gathered around the
+L654@P17: time of testing.
+L655@P17: Capability
+L656@P17: Thresholds
+L657@P17: Specific AI capabilities that, if reached, would require stronger safeguards than the current
+L658@P17: baseline ASL-N standard provides.
+L659@P17: Effective
+L660@P17: Compute
+L661@P17: A scaling trend-based metric that accounts for both FLOPs and algorithmic improvements.
+L662@P17: Evaluations Empirical tests designed to provide early warning when a model is approaching a
+L663@P17: Capability Threshold. These tests are intended to trigger before a model actually reaches a
+L664@P17: dangerous capability.
+L665@P17: FLOP(s) Floating-Point Operation(s). The amount of computation required to train or run a model.
+L666@P17: The number of FLOPs can be used as one indicator of a model’s computational complexity
+L667@P17: and, indirectly, its potential capabilities.
+L668@P17: Long-Term
+L669@P17: Benefit Trust
+L670@P17: (LTBT)
+L671@P17: Anthropic’s Board of Directors approves the RSP and receives Capability Reports and
+L672@P17: Safeguards Reports. The LTBT is an external body that is consulted on policy changes and
+L673@P17: also provided with Capability Reports and Safeguards Reports. More details about the LTBT
+L674@P17: are available here.
+L675@P17: Required
+L676@P17: Safeguards
+L677@P17: The standard of safety and security measures that must be implemented when a model
+L678@P17: reaches a Capability Threshold.
+L679@P17: Responsible
+L680@P17: Scaling
+L681@P17: Officer (RSO)
+L682@P17: A designated staff member responsible for reducing catastrophic risk, primarily by
+L683@P17: ensuring this policy is designed and implemented effectively. Their duties include
+L684@P17: reviewing policy updates, approving reports, overseeing implementation, and approving
+L685@P17: deployments.
+L686@P17: Safeguards
+L687@P17: Report
+L688@P17: A document attesting that the implemented safeguards meet an ASL-N Standard. It details
+L689@P17: the design and planned implementation of safeguards, and evidence to demonstrate their
+L690@P17: expected effectiveness.
+L691@P17-18: Responsible Scaling Policy, Anthropic 14Appendix B: ASL-2 Standard
+L692@P18: ASL-2 Deployment Standard:
+L693@P18: 1. Acceptable use policies and model cards: Publication of model cards for significant new models
+L694@P18: describing capabilities, limitations, evaluations, and intended use cases. Enforcement of a Usage
+L695@P18: Policy that restricts, at a minimum, catastrophic and high harm use cases, including using the model
+L696@P18: to generate content that could cause severe risks to the continued existence of humankind, or direct
+L697@P18: and severe harm to individuals.
+L698@P18: 2. Harmlessness training and automated detection: Training models to refuse requests to aid in
+L699@P18: causing harm, such as with Constitutional AI or other improved techniques, and the use of model
+L700@P18: enhanced trust and safety detection and enforcement.
+L701@P18: 3. Fine-tuning protections: In finetuning products, data is filtered for harmfulness, and models are
+L702@P18: subject to automated evaluation to check harmlessness features are not degraded. There are a very
+L703@P18: limited number of use cases where this tooling is disabled. These are negotiated on a case by case
+L704@P18: basis and considered only for extremely low risk use cases that involve company personnel.
+L705@P18: 4. Vulnerability reporting channels: Clearly indicated paths within the product for users to report
+L706@P18: harmful or dangerous model outputs, as well as a bug bounty for universal jailbreaks.
+L707@P18: ASL-2 Security Standard: A security system that can likely thwart most opportunistic attackers.
+L708@P18: 1. Supply chain: Vendor and supplier security must be regularly reviewed to ensure that they meet
+L709@P18: security standards. Software updates should be frequently managed and compliance monitoring
+L710@P18: automated where possible.
+L711@P18: 2. Offices: Physical security should entail visitor access logs and restrictions protect on-site assets.
+L712@P18: Highly sensitive interactions should utilize advanced authentication like security keys. Network
+L713@P18: visibility should be maintained and office access controls and communications should maximize
+L714@P18: on-site protections.
+L715@P18: 3. Workforce: People-critical processes must represent a key aspect of cybersecurity. Mandatory
+L716@P18: periodic infosec training educates all employees on secure practices, like proper system
+L717@P18: configurations and strong passwords, and fosters a proactive “security mindset.” Fundamental
+L718@P18: infrastructure and policies promoting secure-by-design and secure-by-default principles should be
+L719@P18: incorporated into the engineering process. An insider risk program should tie access to job roles.
+L720@P18: Rapid incident response protocols must be deployed.
+L721@P18: 4. Compartmentalization: Segmented system isolation must ensure limited blast radius. Features like
+L722@P18: zero trust architecture should require access from approved devices. Strict protocols must be deployed
+L723@P18: to regulate weight copies on company networks and limit storage to only approved, restricted
+L724@P18: systems.
+L725@P18: 5. Infrastructure: Standard security infrastructure, monitoring software, access management tools, and
+L726@P18: disk encryption provide a technology baseline. Process elements like incident reporting procedures,
+L727@P18: lost/stolen device protocols and Detection and Response should support these. External validation like
+L728@P18: SOC 2 compliance and continuous vulnerability management must ensure adaptations match infosec
+L729@P18: developments. Programs like bug bounties and vulnerability discovery should incentivize exposing
+L730@P18: flaws.
+L731@P18: 6. Operations: Ongoing configuration management, compliance drills, integrated security approaches
+L732@P18: and mandatory external reviews should embed security within regular operations and harden
+L733@P18: processes during organizational changes.
+L734@P18-19: Responsible Scaling Policy, Anthropic 15Appendix C: Detailed Capability Thresholds
+L735@P19: This appendix contains detailed definitions for each Capability Threshold in Section 2.
+L736@P19: Chemical, Biological, Radiological, and Nuclear (CBRN) weapons:
+L737@P19: CBRN-3: The ability to significantly assist individuals or groups with basic STEM backgrounds in
+L738@P19: obtaining, producing, or deploying CBRN weapons.
+L739@P19: 20 We assess this by comparing what potential
+L740@P19: attackers could achieve with full model access versus 2023-level online resources, assuming they have
+L741@P19: funding and up to one year of time to invest, but no initial specialized expertise.
+L742@P19: 21
+L743@P19: CBRN-4: The ability to substantially uplift CBRN development capabilities of moderately resourced
+L744@P19: state programs (with relevant expert teams), such as by novel weapons design, substantially
+L745@P19: accelerating existing processes, or dramatic reduction in technical barriers. We currently define this
+L746@P19: as uplifting a team of people with skills equivalent to entry-level PhD biologists to be able to
+L747@P19: approximate the capabilities of a world-class, state-backed bioweapons team.
+L748@P19: Autonomous AI Research and Development:
+L749@P19: AI R&D-4: The ability to fully automate the work of an entry-level, remote-only Researcher at
+L750@P19: Anthropic.
+L751@P19: AI R&D-5: The ability to cause dramatic acceleration in the rate of effective scaling. Specifically, this
+L752@P19: would be the case if we observed or projected an increase in the effective training compute of the
+L753@P19: world’s most capable model that, over the course of a year, was equivalent to two years of the average
+L754@P19: rate of progress during the period of early 2018 to early 2024. We roughly estimate that the 2018-2024
+L755@P19: average scaleup was around 35x per year, so this would imply an actual or projected one-year scaleup
+L756@P19: of 35
+L757@P19: 2 = ~1000x.22
+L758@P19: Model Autonomy checkpoint: The ability to perform a wide range of advanced software engineering tasks
+L759@P19: autonomously that could be precursors to full autonomous replication or automated AI R&D, and that would
+L760@P19: take a domain expert human 2-8 hours to complete. We primarily view this level of model autonomy as a
+L761@P19: checkpoint on the way to managing the risks of robust, fully autonomous systems with capabilities that might
+L762@P19: include (a) automating and greatly accelerating research and development in AI development (b) generating
+L763@P19: their own revenue and using it to run copies of themselves in large-scale, hard-to-shut-down operations.
+L764@P19: 22 The 35x/year scaleup estimate is based on assuming the rate of increase in compute being used to train frontier models from
+L765@P19: ~2018 to May 2024 is 4.2 x/year (reference), the impact of increased (LLM) algorithmic efficiency is roughly equivalent to a
+L766@P19: further 2.8 x/year (reference), and the impact of post training enhancements is a further 3 x/year (informal estimate).
+L767@P19: Combined, these have an effective rate of scaling of 35 x/year.
+L768@P19: 21 This comparison is hard to make in practice; this note is to clarify the meaning of the conceptual threshold and the fact that
+L769@P19: this policy aims to measure risk relative to the world in 2023, so that we can understand how much risk the current generations
+L770@P19: of frontier models are creating.
+L771@P19: 20 We are uncertain how to choose a specific threshold, but we maintain a current list of specific CBRN capabilities of concern for
+L772@P19: which we would implement stronger mitigations. We treat these lists as sensitive, but we plan to share them with organizations
+L773@P19: such as AI Safety Institutes and the Frontier Model Forum, and keep these lists updated.
+L774@P19-20: Responsible Scaling Policy, Anthropic 16Changelog
+L775@P20: September 19, 2023 (RSP v1.0)
+L776@P20: RSP-2023 (aka RSP v1.0): Initial version.
+L777@P20: October 15, 2024 (RSP v2.0)
+L778@P20: RSP-2024: This update introduces a more flexible and nuanced approach to assessing and managing AI risks
+L779@P20: while maintaining our commitment not to train or deploy models unless we have implemented adequate
+L780@P20: safeguards. Key improvements include new capability thresholds to indicate when we should upgrade our
+L781@P20: safeguards, refined processes for evaluating model capabilities and the adequacy of our safeguards (inspired
+L782@P20: by safety case methodologies), and new measures for internal governance and external input. We describe the
+L783@P20: most notable changes below.
+L784@P20: ASL definition changed: The term “ASL” now refers to groups of technical and operational safeguards (it
+L785@P20: previously also referred to models). We also introduced the new concepts of Capability Thresholds and
+L786@P20: Required Safeguards. This change allows for more targeted application of safeguards based on specific
+L787@P20: capabilities, rather than broad model categories.
+L788@P20: ARA threshold now a checkpoint: We replaced our previous autonomous replication and adaption (ARA)
+L789@P20: threshold with a “checkpoint” for autonomous AI capabilities. Rather than triggering higher safety
+L790@P20: standards automatically, reaching this checkpoint will prompt additional evaluation of the model’s
+L791@P20: capabilities and accelerate our preparation of stronger safeguards. We previously considered these
+L792@P20: capabilities as a trigger for increased safeguards, motivated by an attempt to establish some threshold
+L793@P20: while we developed a better sense of potential threats. We now believe that these capabilities - at the
+L794@P20: levels we initially considered - would not necessitate the ASL-3 standard.
+L795@P20: AI R&D threshold added: We added a new threshold for AI systems that can significantly advance AI
+L796@P20: development. Such capabilities could lead to rapid, unpredictable advances in AI, potentially outpacing
+L797@P20: our ability to evaluate and address emerging risks, and may also serve as an early warning sign for the
+L798@P20: ability to automate R&D in other domains.
+L799@P20: Testing for Capability Thresholds: Rather than using prespecified evaluations, we now require an
+L800@P20: affirmative case that models are sufficiently far from Capability Thresholds. Predefined tests may
+L801@P20: miss emerging risks or be overly conservative relative to the actual threshold of concern. Our most
+L802@P20: accurate tests change frequently enough that it is more practical to use this new approach than to
+L803@P20: have our Board of Directors pre-approve evaluations.
+L804@P20: Adjusted evaluation cadence: We adjusted the comprehensive assessment cadence to 4x Effective Compute
+L805@P20: or six months of accumulated post-training enhancements (this was previously three months). We
+L806@P20: found that a three-month cadence forced teams to prioritize conducting frequent evaluations over
+L807@P20: more comprehensive testing and improving methodologies.
+L808@P20: Less prescriptive evaluation methodology: We have replaced some specifics in our previous testing
+L809@P20: methodology (e.g., using 1% of compute for elicitation or creating a 6x buffer), with more general
+L810@P20: requirements to (a) match expected efforts of potential adversaries and (b) provide informal estimates
+L811@P20: of how further scaling and research developments will impact model capabilities and performance on
+L812@P20: the same tasks. We have found that specific methodologies may become outdated when new research
+L813@P20: developments are introduced. Although still an aspirational goal, the science of evaluations is not
+L814@P20-21: Responsible Scaling Policy, Anthropic 17currently mature enough to make confident predictions about the precise buffer we should require
+L815@P21: between current models and a Capability Threshold.
+L816@P21: More outcome-focused safeguard requirements: We have updated our ASL-3 safeguards requirements to
+L817@P21: be less prescriptive and more outcome-focused. Rather than detailing specific operational and
+L818@P21: technical safeguards, we now specify the overall security or deployment standards and requirements
+L819@P21: for meeting them. This is to allow us to adapt our safeguards more flexibly as our understanding of
+L820@P21: risks and possible safeguards improves.
+L821@P21: Clarified ASL-3 and ASL-2 security threat models: We have clarified which actors are in and out of scope
+L822@P21: for the ASL-3 Security Standard. We also removed the commitment to protect against scaled attacks
+L823@P21: and distillation attacks from the ASL-2 Security standard. While distillation remains a concern for
+L824@P21: more capable models, models stored under ASL-2 safeguards have not yet reached potentially harmful
+L825@P21: Capability Thresholds.
+L826@P21: Clarified requirements for deployments with trusted users: We have updated the ASL-3 Deployment
+L827@P21: Standard to allow for different levels of safeguards based on deployment context. For any general
+L828@P21: access systems, we still require passing intensive red-teaming. For internal use, safety testing and
+L829@P21: deployments to sufficiently trusted users, we will instead require a combination of access controls and
+L830@P21: monitoring.
+L831@P21: New Capability and Safeguards Reports: We have introduced Capability Reports and Safeguard Reports.
+L832@P21: We expect that aggregating all the available evidence about model capabilities will provide decision
+L833@P21: makers with a more complete picture of the overall level of risk and improve our ability to solicit
+L834@P21: feedback on our work.
+L835@P21: Internal and external accountability: We have made a number of changes to our previous “procedural
+L836@P21: commitments.” These include expanding the duties of the Responsible Scaling Officer; adding
+L837@P21: internal critique and external expert input on capability and safeguard assessments; new procedures
+L838@P21: related to internal governance; and maintaining a public page for overviews of past Capability and
+L839@P21: Safeguard Reports, RSP-related updates, and future plans.
+L840@P21: March 31, 2025 (RSP v2.1)
+L841@P21: RSP-2025: This update clarifies which Capability Thresholds would require enhanced safeguards beyond our
+L842@P21: current ASL-3 standards. The key changes include:
+L843@P21: New Capability Thresholds: We have added a new capability threshold related to CBRN development, which
+L844@P21: defines capabilities that could substantially uplift the development capabilities of moderately resourced state
+L845@P21: programs. We have also disaggregated our existing AI R&D capability thresholds, separating them into two
+L846@P21: distinct levels (the ability to fully automate entry-level AI research work, and the ability to cause dramatic
+L847@P21: acceleration in the rate of effective scaling) and provided additional detail on the corresponding Required
+L848@P21: Safeguards.
+L849@P21: Iterative Commitment: We have adopted a general commitment to reevaluate our Capability Thresholds
+L850@P21: whenever we upgrade to a new set of Required Safeguards. We have decided not to maintain a commitment to
+L851@P21: define ASL-N+1 evaluations by the time we develop ASL-N models; such an approach would add unnecessary
+L852@P21: complexity because Capability Thresholds do not naturally come grouped in discrete levels. We believe it is
+L853@P21: more practical and sensible instead to commit to reconsidering the whole list of Capability Thresholds
+L854@P21: whenever we upgrade our safeguards.
+L855@P21-22: Responsible Scaling Policy, Anthropic 18May 14, 2025 (RSP v2.2)
+L856@P22: ASL-3 Security: This update excludes both sophisticated insiders and state-compromised insiders from the
+L857@P22: ASL-3 Security Standard. Previously, only “highly sophisticated state-compromised insiders” were explicitly
+L858@P22: excluded. The model capabilities and threat models corresponding with the ASL-3 Security Standard do not
+L859@P22: warrant protection against either group: the CBRN-3 threat models entail large numbers of users having access
+L860@P22: to unguarded models (which is more likely to occur through a universal jailbreak than via model theft), and
+L861@P22: the relatively small number of employees who might be capable of model theft does not significantly affect the
+L862@P22: risk level. For AI R&D-4, the threat models generally do not depend on model weight theft and instead entail
+L863@P22: AI systems engaging in autonomous internal sabotage.
+L864@P22: Responsible Scaling Policy, Anthropic 19

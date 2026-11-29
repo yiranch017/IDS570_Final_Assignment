@@ -1,0 +1,369 @@
+company,entity_type,entity,family_contexts,literal_safety_contexts,connected_overlap_groups
+Anthropic,CARDINAL,1,39,9,13
+Anthropic,CARDINAL,1.,7,1,2
+Anthropic,CARDINAL,10,1,0,1
+Anthropic,CARDINAL,11,1,0,1
+Anthropic,CARDINAL,12,2,1,1
+Anthropic,CARDINAL,13,1,1,1
+Anthropic,CARDINAL,16,2,2,1
+Anthropic,CARDINAL,18,2,0,1
+Anthropic,CARDINAL,19,4,0,2
+Anthropic,CARDINAL,1x,2,1,1
+Anthropic,CARDINAL,2,41,8,14
+Anthropic,CARDINAL,20,1,1,1
+Anthropic,CARDINAL,3,10,5,6
+Anthropic,CARDINAL,3.,7,3,3
+Anthropic,CARDINAL,4,13,1,3
+Anthropic,CARDINAL,4.,5,0,1
+Anthropic,CARDINAL,4.2,1,0,1
+Anthropic,CARDINAL,4.3,3,0,1
+Anthropic,CARDINAL,5,7,2,2
+Anthropic,CARDINAL,5.,2,0,1
+Anthropic,CARDINAL,6,3,1,2
+Anthropic,CARDINAL,6.1,1,0,1
+Anthropic,CARDINAL,6.2,3,0,1
+Anthropic,CARDINAL,7,1,0,1
+Anthropic,CARDINAL,7.1,2,1,1
+Anthropic,CARDINAL,9,8,0,1
+Anthropic,CARDINAL,One,5,3,3
+Anthropic,CARDINAL,one,4,0,2
+Anthropic,CARDINAL,three,8,6,3
+Anthropic,CARDINAL,two,9,3,4
+Anthropic,DATE,18,2,0,1
+Anthropic,DATE,2022,1,1,1
+Anthropic,DATE,2023,2,2,1
+Anthropic,DATE,2024,3,3,1
+Anthropic,DATE,6-12 months,2,0,1
+Anthropic,DATE,ASL-3,1,0,1
+Anthropic,DATE,September 2023,3,2,2
+Anthropic,DATE,the coming decade,2,2,1
+Anthropic,DATE,the last year,5,3,2
+Anthropic,DATE,the mid-2010s,2,1,1
+Anthropic,DATE,the spring of,1,1,1
+Anthropic,DATE,today,5,2,3
+Anthropic,DATE,zero-day,1,0,1
+Anthropic,FAC,ASL-3 Standard,2,0,1
+Anthropic,GPE,AI,80,52,23
+Anthropic,GPE,Anthropic,2,2,1
+Anthropic,GPE,Mechanistic,2,1,1
+Anthropic,GPE,U.S.,4,2,1
+Anthropic,GPE,UK,2,2,1
+Anthropic,GPE,US,2,2,1
+Anthropic,GPE,n’t,1,1,1
+Anthropic,LAW,Section 2,6,0,1
+Anthropic,LAW,Section 3,2,0,1
+Anthropic,LAW,Section 4,8,0,2
+Anthropic,LAW,Section 5,7,0,1
+Anthropic,LAW,the ASL Standards,4,0,1
+Anthropic,MONEY,#,16,13,6
+Anthropic,MONEY,## Taking,4,4,1
+Anthropic,MONEY,###,5,2,4
+Anthropic,NORP,Anthropic,5,3,1
+Anthropic,NORP,SSDF,1,1,1
+Anthropic,ORDINAL,First,11,3,3
+Anthropic,ORDINAL,Second,4,2,1
+Anthropic,ORDINAL,Third,4,1,2
+Anthropic,ORDINAL,first,4,2,3
+Anthropic,ORDINAL,third,5,0,3
+Anthropic,ORG,AI,61,38,19
+Anthropic,ORG,AI Safety Initiative,1,1,1
+Anthropic,ORG,AI Safety Institutes,1,1,1
+Anthropic,ORG,AI Safety Level Standards,7,3,2
+Anthropic,ORG,ASL,3,0,1
+Anthropic,ORG,ASL Standards,3,1,1
+Anthropic,ORG,ASL-2,3,2,1
+Anthropic,ORG,ASL-2 Standard,4,0,2
+Anthropic,ORG,ASL-3 Required Safeguards,5,0,2
+Anthropic,ORG,ASL-3 Security Standard,1,0,1
+Anthropic,ORG,ASL-N,1,0,1
+Anthropic,ORG,ASL-N Standard,7,0,3
+Anthropic,ORG,An ASL Standard,4,2,1
+Anthropic,ORG,Anthropic’s Board of Directors,4,1,1
+Anthropic,ORG,Appendix C. Capability Capability Thresholds Required Safeguards Chemical,2,0,1
+Anthropic,ORG,Autonomous AI Research and Development (AI R&D,3,0,1
+Anthropic,ORG,Background AI Safety Level Standards,4,2,1
+Anthropic,ORG,Biological,6,0,2
+Anthropic,ORG,CAI,4,2,2
+Anthropic,ORG,CSA,1,1,1
+Anthropic,ORG,Capability Reports,8,3,2
+Anthropic,ORG,Capability Thresholds,6,2,3
+Anthropic,ORG,Capability Thresholds and Required Safeguards,6,0,2
+Anthropic,ORG,Chemical,4,0,1
+Anthropic,ORG,CoSAI,1,1,1
+Anthropic,ORG,Constitutional AI,4,3,2
+Anthropic,ORG,EU,2,2,1
+Anthropic,ORG,Effective Compute,4,1,3
+Anthropic,ORG,Frontier AI,2,1,1
+Anthropic,ORG,Frontier AI Safety Commitments,3,3,1
+Anthropic,ORG,ISO 42001,1,1,1
+Anthropic,ORG,RLHF,2,2,1
+Anthropic,ORG,RSO,10,2,3
+Anthropic,ORG,RSP,18,8,6
+Anthropic,ORG,Responsible Scaling Policy,3,2,2
+Anthropic,ORG,Restrict Deployment and Further Scaling,3,0,1
+Anthropic,ORG,SOC 2,1,1,1
+Anthropic,ORG,Sections,2,0,1
+Anthropic,ORG,The ASL-2 Security and Deployment Standards,1,0,1
+Anthropic,ORG,Thresholds,19,0,6
+Anthropic,ORG,Thresholds Specific AI,1,0,1
+Anthropic,ORG,U.S. Government,4,0,2
+Anthropic,ORG,each Required Safeguard,5,0,1
+Anthropic,ORG,the ASL-2 Deployment and Security Standards,4,0,2
+Anthropic,ORG,the ASL-2 Standard,3,0,2
+Anthropic,ORG,the ASL-3 Deployment Standard,6,1,2
+Anthropic,ORG,the ASL-3 Required Safeguards,29,0,4
+Anthropic,ORG,the ASL-3 Security Standard,4,0,1
+Anthropic,ORG,the ASL-3 Security or Deployment Standard,4,0,1
+Anthropic,ORG,the ASL-4 Standard,9,0,2
+Anthropic,ORG,the Board of Directors,6,2,4
+Anthropic,ORG,the Capability Thresholds,5,0,1
+Anthropic,ORG,the Capability Thresholds and Required Safeguards,2,0,1
+Anthropic,ORG,the Deployment and Security Standards,4,0,1
+Anthropic,ORG,the Frontier Model Forum,1,1,1
+Anthropic,ORG,the Long-Term Benefit Trust,4,1,3
+Anthropic,ORG,the Required Safeguards,13,0,3
+Anthropic,ORG,the Responsible Scaling Officer,6,2,2
+Anthropic,ORG,the Responsible Scaling Policy,2,2,1
+Anthropic,PERSON,ASL-3 Standard,6,3,2
+Anthropic,PERSON,Appendix A.,3,0,1
+Anthropic,PERSON,Appendix B. ●,1,0,1
+Anthropic,PERSON,CBRN-3,2,0,1
+Anthropic,PERSON,Capability Threshold,11,0,3
+Anthropic,PERSON,Capability Thresholds,3,0,2
+Anthropic,PERSON,Claude,1,1,1
+Anthropic,PERSON,Mechanistic,1,0,1
+Anthropic,PERSON,RL,2,0,1
+Anthropic,PERSON,Radiological,6,0,2
+Anthropic,PERSON,Required Safeguards,15,0,3
+Anthropic,PERSON,STEM degrees,2,0,1
+Anthropic,PERSON,Safeguards Report,3,1,1
+Anthropic,PERSON,Safeguards Reports,4,1,1
+Anthropic,PERSON,Threshold,3,0,2
+Anthropic,PRODUCT,ASL Standards,4,1,1
+Anthropic,PRODUCT,Safeguards Report,2,0,1
+Anthropic,PRODUCT,Voluntary White House,2,2,1
+Anthropic,PRODUCT,the ASL-2 Standard,3,0,2
+Anthropic,WORK_OF_ART,Constitutional AI,2,2,1
+Anthropic,WORK_OF_ART,Floating-Point Operation(s,1,0,1
+Anthropic,WORK_OF_ART,Safeguards Report,5,0,1
+Anthropic,WORK_OF_ART,The Responsible Scaling Officer’s,1,0,1
+Anthropic,WORK_OF_ART,the ASL-3 Security Standard,1,0,1
+Anthropic,WORK_OF_ART,the ASL-4 Security Standard,1,0,1
+Anthropic,WORK_OF_ART,the Responsible Scaling Officer,2,1,1
+OpenAI,CARDINAL,1,7,1,3
+OpenAI,CARDINAL,1.1,6,2,1
+OpenAI,CARDINAL,10Safeguards,1,0,1
+OpenAI,CARDINAL,13,1,1,1
+OpenAI,CARDINAL,15C,4,1,1
+OpenAI,CARDINAL,18Claim,4,0,1
+OpenAI,CARDINAL,2,9,1,4
+OpenAI,CARDINAL,2025OpenAI,2,1,1
+OpenAI,CARDINAL,21,3,1,1
+OpenAI,CARDINAL,2For,2,0,1
+OpenAI,CARDINAL,3,9,1,2
+OpenAI,CARDINAL,3.1,1,1,1
+OpenAI,CARDINAL,3.2,1,0,1
+OpenAI,CARDINAL,3These,2,0,1
+OpenAI,CARDINAL,3includes,1,1,1
+OpenAI,CARDINAL,4 Safeguarding,6,1,1
+OpenAI,CARDINAL,4.1,5,0,1
+OpenAI,CARDINAL,4.2,7,0,1
+OpenAI,CARDINAL,4.3,4,0,1
+OpenAI,CARDINAL,4.4,5,2,1
+OpenAI,CARDINAL,4Our,2,0,1
+OpenAI,CARDINAL,4Threat,2,0,1
+OpenAI,CARDINAL,5,3,0,1
+OpenAI,CARDINAL,6,1,0,1
+OpenAI,CARDINAL,One,1,1,1
+OpenAI,CARDINAL,five,1,0,1
+OpenAI,CARDINAL,four,5,1,1
+OpenAI,CARDINAL,millions,2,0,1
+OpenAI,CARDINAL,one,8,4,3
+OpenAI,CARDINAL,thousands,2,1,1
+OpenAI,CARDINAL,three,1,1,1
+OpenAI,CARDINAL,two,4,0,1
+OpenAI,DATE,15th April,2,1,1
+OpenAI,DATE,18 or older,1,1,1
+OpenAI,DATE,2021,1,0,1
+OpenAI,DATE,2024,1,1,1
+OpenAI,DATE,6 months,2,2,1
+OpenAI,DATE,The past year,2,2,1
+OpenAI,DATE,Today,2,1,1
+OpenAI,DATE,more than 6 months,3,2,1
+OpenAI,DATE,today,4,2,2
+OpenAI,DATE,zero-day,1,0,1
+OpenAI,DATE,zero-days,1,0,1
+OpenAI,FAC,Framework,3,0,1
+OpenAI,GPE,AI,41,20,15
+OpenAI,GPE,California,1,1,1
+OpenAI,GPE,Florida,1,1,1
+OpenAI,GPE,OpenAI,1,1,1
+OpenAI,GPE,US,3,1,2
+OpenAI,LAW,Section 2.3,4,0,2
+OpenAI,LAW,Section 3.1,4,1,1
+OpenAI,LAW,Section 4.2,3,1,1
+OpenAI,LAW,Table 1,2,0,1
+OpenAI,LAW,Table 3,4,0,1
+OpenAI,LAW,Table 5: Claims,1,0,1
+OpenAI,LAW,the Preparedness Framework Our,5,1,1
+OpenAI,LOC,• Require,4,0,1
+OpenAI,MONEY,#,3,3,2
+OpenAI,MONEY,hundreds of billions of dollars,2,1,1
+OpenAI,NORP,C.2,5,0,1
+OpenAI,ORDINAL,first,5,0,1
+OpenAI,ORDINAL,third,4,1,1
+OpenAI,ORG,AGI,2,1,1
+OpenAI,ORG,AI,20,12,8
+OpenAI,ORG,API,2,0,1
+OpenAI,ORG,Autonomous Replication and Adaptation,1,1,1
+OpenAI,ORG,Biological,4,0,2
+OpenAI,ORG,Board,2,1,1
+OpenAI,ORG,Board’s Safety and Security Committee,5,2,1
+OpenAI,ORG,C2PA,1,1,1
+OpenAI,ORG,CDC,3,0,2
+OpenAI,ORG,Capabilities Report,4,1,1
+OpenAI,ORG,Capability Reports,2,0,1
+OpenAI,ORG,Framework,3,0,1
+OpenAI,ORG,Frontier AI Framework,2,0,1
+OpenAI,ORG,Lack of Autonomous Capability • Not,4,0,1
+OpenAI,ORG,Longrange Autonomy,2,0,1
+OpenAI,ORG,Meta’s,2,0,1
+OpenAI,ORG,OpenAI,19,5,7
+OpenAI,ORG,OpenAI Leadership,7,2,3
+OpenAI,ORG,RSP,2,0,1
+OpenAI,ORG,Raising Concerns Policy,1,0,1
+OpenAI,ORG,Recommend,4,1,1
+OpenAI,ORG,Research Categories,1,0,1
+OpenAI,ORG,SAG,28,8,7
+OpenAI,ORG,SSC,2,1,1
+OpenAI,ORG,Safeguards,5,0,1
+OpenAI,ORG,The Safeguards Report,7,0,1
+OpenAI,ORG,The Safety Advisory Group,3,3,1
+OpenAI,ORG,The Safety and Security Committee,2,1,1
+OpenAI,ORG,Tracked,10,5,4
+OpenAI,ORG,Tracked Categories,19,2,6
+OpenAI,ORG,Tracked Category,6,0,3
+OpenAI,ORG,the Capabilities Report,2,0,1
+OpenAI,ORG,the Cloud Security Alliance’s AI Safety Initiative,1,1,1
+OpenAI,ORG,the National Center for Missing,3,2,1
+OpenAI,ORG,the OpenAI Board of Directors (Board,2,1,1
+OpenAI,ORG,the Preparedness Framework,9,5,3
+OpenAI,ORG,the Safeguards Report,5,0,1
+OpenAI,ORG,the Safety Advisory Group,4,2,1
+OpenAI,ORG,this Framework’s Tracked Categories,4,0,1
+OpenAI,ORG,• Access,2,0,1
+OpenAI,ORG,• Contribute,5,0,2
+OpenAI,ORG,• Details,6,0,1
+OpenAI,ORG,• Further,1,0,1
+OpenAI,ORG,• Identified,7,0,1
+OpenAI,ORG,• Independent,3,0,1
+OpenAI,ORG,• Interpretability,2,0,1
+OpenAI,ORG,• Iterated,2,0,1
+OpenAI,ORG,• Jailbreak,1,0,1
+OpenAI,ORG,• Safeguarding,6,1,1
+OpenAI,ORG,• Steering,2,0,1
+OpenAI,ORG,• System Architecture,5,0,2
+OpenAI,ORG,• Testing,1,0,1
+OpenAI,ORG,• Trust,2,0,1
+OpenAI,ORG,• Unlearning,2,0,1
+OpenAI,ORG,• “Canary,1,0,1
+OpenAI,PERSON,Appendix,5,1,1
+OpenAI,PERSON,Appendix B. We,3,0,1
+OpenAI,PERSON,Appendix B. • Internal Transparency,1,0,1
+OpenAI,PERSON,Appendix C.1,5,0,1
+OpenAI,PERSON,Appendix C.2,3,0,1
+OpenAI,PERSON,Convert Autonomous Replication,4,0,1
+OpenAI,PERSON,FedRAMP,1,1,1
+OpenAI,PERSON,GPT‑4,4,2,1
+OpenAI,PERSON,Khan Academy,3,2,1
+OpenAI,PERSON,Marginal,4,0,1
+OpenAI,PERSON,Model Spec,1,0,1
+OpenAI,PERSON,OpenAI,1,0,1
+OpenAI,PERSON,Preparedness Framework,1,1,1
+OpenAI,PERSON,Require,6,1,3
+OpenAI,PERSON,Robustness • Training,4,0,1
+OpenAI,PERSON,SAG,14,3,3
+OpenAI,PERSON,Safeguard,5,0,1
+OpenAI,PERSON,Thorn’s Safer,2,1,1
+OpenAI,PERSON,• For,3,2,1
+OpenAI,PERSON,• Safeguard,2,0,1
+OpenAI,PRODUCT,ISO 27001,1,1,1
+OpenAI,PRODUCT,Safeguards,3,0,1
+OpenAI,PRODUCT,Table 1: Tracked Categories 2.3 Research Categories,1,0,1
+OpenAI,PRODUCT,Table 4:,3,0,1
+OpenAI,WORK_OF_ART,Capabilities Report,1,0,1
+OpenAI,WORK_OF_ART,Nuclear and Radiological,4,0,1
+OpenAI,WORK_OF_ART,OpenAI Leadership,5,0,2
+OpenAI,WORK_OF_ART,Robustness,4,0,1
+OpenAI,WORK_OF_ART,Safeguards Report,1,0,1
+OpenAI,WORK_OF_ART,The Preparedness Framework,1,0,1
+OpenAI,WORK_OF_ART,Usage Monitoring,3,0,1
+OpenAI,WORK_OF_ART,the Preparedness Framework,4,4,2
+xAI,CARDINAL,1.,4,2,2
+xAI,CARDINAL,10,1,1,1
+xAI,CARDINAL,2,5,1,4
+xAI,CARDINAL,2.1,1,0,1
+xAI,CARDINAL,2.1.1,1,0,1
+xAI,CARDINAL,2.2.1,1,0,1
+xAI,CARDINAL,2.2.3,1,0,1
+xAI,CARDINAL,2.3,1,0,1
+xAI,CARDINAL,2.3.1,1,0,1
+xAI,CARDINAL,2.3.3,1,0,1
+xAI,CARDINAL,20,1,0,1
+xAI,CARDINAL,3,3,1,2
+xAI,CARDINAL,3.,4,2,3
+xAI,CARDINAL,3.1,1,1,1
+xAI,CARDINAL,3.2,1,1,1
+xAI,CARDINAL,4,2,1,1
+xAI,CARDINAL,4.,1,1,1
+xAI,CARDINAL,6,1,1,1
+xAI,CARDINAL,9,1,1,1
+xAI,CARDINAL,less than 1,2,0,2
+xAI,CARDINAL,more than one hundred,2,1,1
+xAI,CARDINAL,three,1,1,1
+xAI,CARDINAL,two,4,1,3
+xAI,DATE,2024,1,0,1
+xAI,DATE,2025,1,0,1
+xAI,DATE,Table 1,1,0,1
+xAI,GPE,AI,20,16,7
+xAI,LAW,Grok 4,5,1,2
+xAI,LAW,Section 2,1,0,1
+xAI,LAW,Section 2.1,5,3,2
+xAI,LAW,Section 2.2,5,3,2
+xAI,LAW,Section 2.3,5,3,2
+xAI,LAW,Section 3.1,1,1,1
+xAI,LAW,Section 3.2,1,1,1
+xAI,MONEY,## Model,5,5,1
+xAI,MONEY,## Report,4,4,1
+xAI,MONEY,###,7,7,1
+xAI,MONEY,### Community,5,5,1
+xAI,MONEY,### Responsible,7,7,1
+xAI,MONEY,over $1 billion,1,1,1
+xAI,ORDINAL,first,2,2,1
+xAI,ORDINAL,third,5,5,5
+xAI,ORG,AI,8,5,4
+xAI,ORG,AgentHarm,1,0,1
+xAI,ORG,CSAM,2,0,1
+xAI,ORG,DeepSeek-R1,1,1,1
+xAI,ORG,Evaluations Chemical,1,0,1
+xAI,ORG,Frontier AI Framework,6,6,1
+xAI,ORG,MASK,1,0,1
+xAI,ORG,Mitigations Due,1,0,1
+xAI,ORG,RMF,8,3,7
+xAI,ORG,SecureBio,1,0,1
+xAI,ORG,Societal Risks,1,0,1
+xAI,ORG,This Risk Management Framework,1,1,1
+xAI,ORG,Trust & Safety # Safety,4,4,1
+xAI,ORG,VCT,1,0,1
+xAI,ORG,WMDP,1,0,1
+xAI,ORG,Weapons of Mass Destruction Proxy,2,1,1
+xAI,PERSON,Grok,8,3,4
+xAI,PERSON,Grok 4,5,0,3
+xAI,PERSON,Grok 4 API,1,0,1
+xAI,PERSON,Grok 4’s,6,1,3
+xAI,PERSON,Ivanov,1,0,1
+xAI,PERSON,Li et al.,1,0,1
+xAI,PERSON,Safeguard Implementation,1,0,1
+xAI,PERSON,Training Grok 4,2,2,1
+xAI,PRODUCT,the Grok 4,2,2,1
+xAI,WORK_OF_ART,The Instruction Hierarchy,1,1,1

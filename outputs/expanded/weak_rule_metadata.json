@@ -1,0 +1,17 @@
+{
+  "rule_version": 1,
+  "counts": {
+    "ABSTAIN": 275,
+    "TECHNICAL": 118,
+    "GOVERNANCE": 25,
+    "MIXED_CUES": 3
+  },
+  "binary_examples": 143,
+  "unique_binary_focal_sentences": 118,
+  "binary_overlap_groups": 62,
+  "technical_regex": "\\b(?:train\\w*|classifiers?|filters?|red.team\\w*|benchmarks?|evaluat\\w*|test\\w*|jailbreak\\w*|mitigat\\w*|monitor\\w*|refus\\w*|adversarial|interpretability|detect\\w*|subver\\w*)\\b",
+  "governance_regex": "\\b(?:governance|board|committee|officer|leadership|whistleblower|transparency|regulat\\w*|governments?|legislation|disclos\\w*|redact\\w*|non.?compliance|non.disparagement|contractual|approv\\w*|escalat\\w*|publicly\\s+rais\\w*|internal\\s+review)\\b",
+  "unit": "focal sentence fragment within the saved occurrence window",
+  "human_validated": false,
+  "limits": "Cue proxies can mislabel the focal use; no cues is not OTHER and both cue sets is not a validated MIXED meaning. Rules were developed exploratorily on this corpus."
+}

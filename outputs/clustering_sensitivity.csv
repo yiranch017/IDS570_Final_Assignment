@@ -1,0 +1,4 @@
+mode,contexts,cosine_silhouette,cluster_company_nmi,warning
+all_windows,63,0.0575,0.3814,descriptive sensitivity only; few source documents; no semantic ground truth
+one_window_per_overlap_group,40,0.042,0.1946,descriptive sensitivity only; few source documents; no semantic ground truth
+overlap_reduced_and_policy_names_masked,40,0.034,0.1921,descriptive sensitivity only; few source documents; no semantic ground truth

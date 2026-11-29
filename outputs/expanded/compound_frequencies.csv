@@ -1,0 +1,106 @@
+document_id,company,genre,phrase,mentions
+openai_approach_2023,OpenAI,public_essay,AI safety,2
+openai_approach_2023,OpenAI,public_essay,Safety Advisory Group,0
+openai_approach_2023,OpenAI,public_essay,safety evaluations,1
+openai_approach_2023,OpenAI,public_essay,safety evaluation,0
+openai_approach_2023,OpenAI,public_essay,safety training,0
+openai_approach_2023,OpenAI,public_essay,safety research,0
+openai_approach_2023,OpenAI,public_essay,safety testing,0
+openai_approach_2023,OpenAI,public_essay,safety standards,0
+openai_approach_2023,OpenAI,public_essay,safety measures,0
+openai_approach_2023,OpenAI,public_essay,deployment safeguards,0
+openai_approach_2023,OpenAI,public_essay,required safeguards,0
+openai_approach_2023,OpenAI,public_essay,safety and security,0
+openai_approach_2023,OpenAI,public_essay,safety protocols,0
+openai_approach_2023,OpenAI,public_essay,safety policies,0
+openai_approach_2023,OpenAI,public_essay,safety policy,0
+openai_preparedness_v2,OpenAI,risk_framework,AI safety,1
+openai_preparedness_v2,OpenAI,risk_framework,Safety Advisory Group,2
+openai_preparedness_v2,OpenAI,risk_framework,safety evaluations,0
+openai_preparedness_v2,OpenAI,risk_framework,safety evaluation,0
+openai_preparedness_v2,OpenAI,risk_framework,safety training,0
+openai_preparedness_v2,OpenAI,risk_framework,safety research,1
+openai_preparedness_v2,OpenAI,risk_framework,safety testing,0
+openai_preparedness_v2,OpenAI,risk_framework,safety standards,0
+openai_preparedness_v2,OpenAI,risk_framework,safety measures,1
+openai_preparedness_v2,OpenAI,risk_framework,deployment safeguards,1
+openai_preparedness_v2,OpenAI,risk_framework,required safeguards,0
+openai_preparedness_v2,OpenAI,risk_framework,safety and security,5
+openai_preparedness_v2,OpenAI,risk_framework,safety protocols,0
+openai_preparedness_v2,OpenAI,risk_framework,safety policies,0
+openai_preparedness_v2,OpenAI,risk_framework,safety policy,0
+anthropic_core_2023,Anthropic,public_essay,AI safety,22
+anthropic_core_2023,Anthropic,public_essay,Safety Advisory Group,0
+anthropic_core_2023,Anthropic,public_essay,safety evaluations,0
+anthropic_core_2023,Anthropic,public_essay,safety evaluation,0
+anthropic_core_2023,Anthropic,public_essay,safety training,0
+anthropic_core_2023,Anthropic,public_essay,safety research,18
+anthropic_core_2023,Anthropic,public_essay,safety testing,0
+anthropic_core_2023,Anthropic,public_essay,safety standards,1
+anthropic_core_2023,Anthropic,public_essay,safety measures,0
+anthropic_core_2023,Anthropic,public_essay,deployment safeguards,0
+anthropic_core_2023,Anthropic,public_essay,required safeguards,0
+anthropic_core_2023,Anthropic,public_essay,safety and security,1
+anthropic_core_2023,Anthropic,public_essay,safety protocols,0
+anthropic_core_2023,Anthropic,public_essay,safety policies,0
+anthropic_core_2023,Anthropic,public_essay,safety policy,0
+anthropic_rsp_v22,Anthropic,risk_framework,AI safety,8
+anthropic_rsp_v22,Anthropic,risk_framework,Safety Advisory Group,0
+anthropic_rsp_v22,Anthropic,risk_framework,safety evaluations,0
+anthropic_rsp_v22,Anthropic,risk_framework,safety evaluation,0
+anthropic_rsp_v22,Anthropic,risk_framework,safety training,0
+anthropic_rsp_v22,Anthropic,risk_framework,safety research,0
+anthropic_rsp_v22,Anthropic,risk_framework,safety testing,1
+anthropic_rsp_v22,Anthropic,risk_framework,safety standards,1
+anthropic_rsp_v22,Anthropic,risk_framework,safety measures,0
+anthropic_rsp_v22,Anthropic,risk_framework,deployment safeguards,0
+anthropic_rsp_v22,Anthropic,risk_framework,required safeguards,40
+anthropic_rsp_v22,Anthropic,risk_framework,safety and security,6
+anthropic_rsp_v22,Anthropic,risk_framework,safety protocols,0
+anthropic_rsp_v22,Anthropic,risk_framework,safety policies,0
+anthropic_rsp_v22,Anthropic,risk_framework,safety policy,0
+xai_rmf_2025,xAI,risk_framework,AI safety,0
+xai_rmf_2025,xAI,risk_framework,Safety Advisory Group,0
+xai_rmf_2025,xAI,risk_framework,safety evaluations,0
+xai_rmf_2025,xAI,risk_framework,safety evaluation,1
+xai_rmf_2025,xAI,risk_framework,safety training,1
+xai_rmf_2025,xAI,risk_framework,safety research,0
+xai_rmf_2025,xAI,risk_framework,safety testing,0
+xai_rmf_2025,xAI,risk_framework,safety standards,0
+xai_rmf_2025,xAI,risk_framework,safety measures,0
+xai_rmf_2025,xAI,risk_framework,deployment safeguards,0
+xai_rmf_2025,xAI,risk_framework,required safeguards,0
+xai_rmf_2025,xAI,risk_framework,safety and security,1
+xai_rmf_2025,xAI,risk_framework,safety protocols,0
+xai_rmf_2025,xAI,risk_framework,safety policies,0
+xai_rmf_2025,xAI,risk_framework,safety policy,0
+xai_safety_snapshot,xAI,safety_landing_page,AI safety,1
+xai_safety_snapshot,xAI,safety_landing_page,Safety Advisory Group,0
+xai_safety_snapshot,xAI,safety_landing_page,safety evaluations,3
+xai_safety_snapshot,xAI,safety_landing_page,safety evaluation,0
+xai_safety_snapshot,xAI,safety_landing_page,safety training,0
+xai_safety_snapshot,xAI,safety_landing_page,safety research,0
+xai_safety_snapshot,xAI,safety_landing_page,safety testing,0
+xai_safety_snapshot,xAI,safety_landing_page,safety standards,0
+xai_safety_snapshot,xAI,safety_landing_page,safety measures,0
+xai_safety_snapshot,xAI,safety_landing_page,deployment safeguards,0
+xai_safety_snapshot,xAI,safety_landing_page,required safeguards,0
+xai_safety_snapshot,xAI,safety_landing_page,safety and security,0
+xai_safety_snapshot,xAI,safety_landing_page,safety protocols,0
+xai_safety_snapshot,xAI,safety_landing_page,safety policies,0
+xai_safety_snapshot,xAI,safety_landing_page,safety policy,0
+xai_grok4_2025,xAI,model_card,AI safety,0
+xai_grok4_2025,xAI,model_card,Safety Advisory Group,0
+xai_grok4_2025,xAI,model_card,safety evaluations,1
+xai_grok4_2025,xAI,model_card,safety evaluation,0
+xai_grok4_2025,xAI,model_card,safety training,1
+xai_grok4_2025,xAI,model_card,safety research,0
+xai_grok4_2025,xAI,model_card,safety testing,0
+xai_grok4_2025,xAI,model_card,safety standards,0
+xai_grok4_2025,xAI,model_card,safety measures,0
+xai_grok4_2025,xAI,model_card,deployment safeguards,0
+xai_grok4_2025,xAI,model_card,required safeguards,0
+xai_grok4_2025,xAI,model_card,safety and security,0
+xai_grok4_2025,xAI,model_card,safety protocols,0
+xai_grok4_2025,xAI,model_card,safety policies,0
+xai_grok4_2025,xAI,model_card,safety policy,0

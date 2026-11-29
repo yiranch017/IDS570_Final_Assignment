@@ -1,0 +1,18 @@
+{
+  "documents": 6,
+  "words": 27955,
+  "safety_mentions": 151,
+  "core_framework_contexts": 63,
+  "source_pdf_pages": 54,
+  "connected_overlap_groups": 61,
+  "sklearn_version": "1.9.1",
+  "keyword": "exact case-insensitive safety; safe/safer counted separately",
+  "context_unit": "up to 50 whitespace tokens before and after each occurrence",
+  "run_date": "2026-11-21",
+  "not_run": [
+    "spaCy NER",
+    "BERT",
+    "supervised classifier",
+    "human validation"
+  ]
+}

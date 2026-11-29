@@ -1,0 +1,10 @@
+cluster,company,sampled_occurrences
+0,OpenAI,10
+0,Anthropic,9
+0,xAI,5
+1,OpenAI,3
+1,Anthropic,5
+1,xAI,0
+2,OpenAI,1
+2,Anthropic,0
+2,xAI,2

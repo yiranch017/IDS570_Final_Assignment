@@ -1,0 +1,19 @@
+{
+  "label_mode": "weak",
+  "binary_examples": 143,
+  "human_reviewed_examples": 0,
+  "class_counts": {
+    "TECHNICAL": 118,
+    "GOVERNANCE": 25
+  },
+  "required_per_class": 25,
+  "labels_file": "ai_safety_project/data/expanded/weak_rule_annotations.csv",
+  "status": "completed_with_weak_labels",
+  "folds": 3,
+  "probability_review_interval": [
+    0.4,
+    0.6
+  ],
+  "probabilities_calibrated": false,
+  "evaluation_target": "rule-label agreement, not independent human accuracy"
+}

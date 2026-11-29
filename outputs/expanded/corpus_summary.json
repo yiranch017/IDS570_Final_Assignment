@@ -1,0 +1,12 @@
+{
+  "run_date": "2026-11-28",
+  "documents": 7,
+  "words": 30824,
+  "source_pdf_pages": 62,
+  "family_occurrences": 421,
+  "safety_occurrences": 157,
+  "overlap_groups": 90,
+  "primary_framework_documents": 3,
+  "compound_counts_nested": true,
+  "human_labels_completed": false
+}

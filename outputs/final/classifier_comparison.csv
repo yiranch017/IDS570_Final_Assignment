@@ -1,0 +1,4 @@
+variant,macro_f1,majority_macro_f1,governance_recall,technical_recall,target
+original,0.48877448877448876,0.4521072796934866,0.04,0.9915254237288136,held-out agreement with weak rule labels
+company_policy_names_masked,0.48877448877448876,0.4521072796934866,0.04,0.9915254237288136,held-out agreement with weak rule labels
+names_and_rule_cues_masked,0.48877448877448876,0.4521072796934866,0.04,0.9915254237288136,held-out agreement with weak rule labels

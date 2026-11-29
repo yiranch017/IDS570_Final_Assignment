@@ -1,0 +1,94 @@
+L0: 【0†iframe†www.googletagmanager.com】
+L1: 
+L2: 【1†Try for free†grok.com】
+L3: 
+L4: Products
+L5: 
+L6: 【1†Grok†grok.com】【2†Business】【3†Government】
+L7: 
+L8: Download
+L9: 
+L10: 【4†iOS†apps.apple.com】【5†Android†play.google.com】【6†Grok on X†x.com】【7†Grok Bot】
+L11: 
+L12: Developers
+L13: 
+L14: 【8†API Console†console.x.ai】【9†Documentation†docs.x.ai】【10†Grok Build】
+L15: 
+L16: 【1†Try for free†grok.com】
+L17: 
+L18: Trust & Safety
+L19: # Safety at SpaceXSI
+L20: 
+L21: As progress in AI continues, SpaceXSI remains committed to the safety of our models and products. Advances in reasoning raise new risks — and unlock new layers of defense.
+L22: 
+L23: 【11†Frontier AI Framework†media.x.ai】 【12†Join Our Safety Team】
+L24: 
+L25: ### Responsible development
+L26: 
+L27: We integrate safety evaluations throughout the model development lifecycle, from pre-training through deployment.
+L28: ### Transparency
+L29: 
+L30: We publish model cards, safety evaluations, and our Frontier AI Framework to keep the community informed.
+L31: 
+L32: ### Community engagement
+L33: 
+L34: We actively hire safety researchers and engage with the broader AI safety community to improve our practices.
+L35: 
+L36: Documentation
+L37: ## Model cards
+L38: 
+L39: We publish detailed model cards for each of our frontier models, covering capabilities, limitations, safety evaluations, and intended use.
+L40: 
+L41: 【13†Grok 4.7†media.x.ai】【14†Grok 4.6†media.x.ai】【15†Grok 4.5†media.x.ai】【16†Grok 4 Fast†data.x.ai】【17†Grok Code Fast 1†data.x.ai】【18†Grok 4†data.x.ai】
+L42: 
+L43: Reporting
+L44: ## Report a concern
+L45: 
+L46: If you encounter safety issues with any of our models or products, please reach out. We take every report seriously.
+L47: 
+L48: Email safety@x.ai【19†HackerOne†hackerone.com】
+L49: 
+L50: Safety concerns Report harmful outputs, jailbreaks, or other safety issues.safety@x.ai【19†Security vulnerabilities Report through our HackerOne bug bounty program.†hackerone.com】【12†Join the team Our safety team is actively hiring researchers and engineers.Open roles】
+L51: 
+L52: © 2026 SpaceX Super Intelligence LLC
+L53: 【1†Built with Grok†grok.com】
+L54: 
+L55: Products
+L56: 
+L57: 【20†Chat】【10†Build】【21†Imagine】【22†Voice】【23†Bot】【24†Grokipedia†grokipedia.com】
+L58: 
+L59: Download
+L60: 
+L61: 【1†grok.com†grok.com】【4†iOS†apps.apple.com】【5†Android†play.google.com】【6†Grok on X†x.com】
+L62: 
+L63: Solutions
+L64: 
+L65: 【2†Business】【25†Startups】【3†Government】【26†Customer Support】【27†Legal】【28†Security】【29†Use Cases】
+L66: 
+L67: Grok Bot
+L68: 
+L69: 【23†Overview】【30†Marketplace】【31†Guides】【32†Use Cases】【33†Changelog】
+L70: 
+L71: Developers
+L72: 【34†API Overview】【35†Pricing】【36†Models†docs.x.ai】【37†Console†console.x.ai】【38†Changelog】【9†Docs†docs.x.ai】【39†Status†status.x.ai】
+L73: 
+L74: Enterprise
+L75: 
+L76: 【40†Contact Sales】【41†FAQs】【42†BAA】【43†DPA】
+L77: 
+L78: Company
+L79: 
+L80: 【44†About】【45†Colossus】【12†Careers】【46†Partners】【47†News】【48†Contact】
+L81: 
+L82: Trust
+L83: 
+L84: 【49†Safety】【50†Security】【51†Privacy Portal】【52†Subprocessors】【53†Help Center†docs.x.ai】
+L85: 
+L86: 【54†Legal】
+L87: 
+L88: 【55†Terms】【56†Enterprise Terms】【57†Startup Terms】【58†Privacy】【59†Cookies】【60†AUP】【61†Brand】
+L89: 
+L90: Social
+L91: 【62†@SpaceXSI†x.com】【63†@grok†x.com】【64†Discord†discord.com】
+L92: 
+L93: 【1†Built with Grok†grok.com】

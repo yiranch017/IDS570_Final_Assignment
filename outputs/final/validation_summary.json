@@ -1,0 +1,10 @@
+{
+  "checks_passed": true,
+  "occurrences": 421,
+  "focal_vectors": 157,
+  "weak_binary_labels": 143,
+  "documents_in_grouped_evaluation": 7,
+  "independent_human_labels": 0,
+  "verified_reading_entries": 12,
+  "report_text_checked": false
+}

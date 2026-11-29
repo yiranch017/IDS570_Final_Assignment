@@ -1,0 +1,7 @@
+company,scope,documents,words,safety_mentions,safety_per_1000_words
+OpenAI,all_pilot,2,9810,35,3.57
+OpenAI,2025_frameworks,1,8608,23,2.67
+Anthropic,all_pilot,2,14607,94,6.44
+Anthropic,2025_frameworks,1,8456,27,3.19
+xAI,all_pilot,2,3538,22,6.22
+xAI,2025_frameworks,1,3408,13,3.81
