@@ -1,0 +1,37 @@
+{
+  "original_human_cases": 20,
+  "original_human_counts": {
+    "MIXED": 4,
+    "OTHER": 7,
+    "GOVERNANCE": 8,
+    "TECHNICAL": 1
+  },
+  "assistant_rule_application_counts": {
+    "TECHNICAL": 5,
+    "OTHER": 6,
+    "MIXED": 3,
+    "GOVERNANCE": 6
+  },
+  "assistant_revised_cases": [
+    "R01",
+    "R03",
+    "R04",
+    "R05",
+    "R08",
+    "R11",
+    "R12",
+    "R13",
+    "R15",
+    "R18",
+    "R20"
+  ],
+  "human_reasons_blank": [
+    "R13",
+    "R19"
+  ],
+  "classifier_retrained": false,
+  "classifier_metrics_changed": false,
+  "sample": "purposive; no overall accuracy or inter-coder agreement estimate",
+  "rule": "focal immediate function; broader public purpose retained in original interpretive notes",
+  "mixed": "direct connection of technical evidence/protection with institutional action"
+}

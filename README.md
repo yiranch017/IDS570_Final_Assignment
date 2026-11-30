@@ -12,7 +12,7 @@ The analysis includes:
 - Whole-corpus spaCy named-entity recognition, concept–entity co-occurrences, and an audit queue.
 - BERT representations of focal safety tokens, exploratory clustering, cross-document similarity, and PCA.
 - TF–IDF and logistic regression with transparent weak labeling and document-grouped evaluation.
-- Source-checked close-reading evidence with PDF viewer page references.
+- Source-checked close-reading evidence with printed page numbers and separate PDF viewer locations.
 
 The safety lexicon includes safety, safe, safer, safest, safely, and safeguard forms. Compound counts overlap word counts. Occurrence windows can overlap; grouping by source document keeps overlapping windows on the same side of each evaluation split.
 
@@ -25,6 +25,7 @@ The safety lexicon includes safety, safe, safer, safest, safely, and safeguard f
 | `data/original_pdfs/` | Four official company PDFs used to check key passages |
 | `data/processed/` | Original six-document pilot corpus and annotation sheets |
 | `data/expanded/` | Seven-document corpus, occurrence windows, and separate annotation files |
+| `data/review/` | Original 20-case human review and a separately attributed immediate-function audit |
 | `outputs/expanded/` | Current lexical, NER, BERT, and classifier outputs |
 | `outputs/final/` | Summary tables, lexical figure, and source-checked reading evidence |
 | `outputs/` | Earlier pilot outputs, retained for provenance |
@@ -69,12 +70,16 @@ The three-fold document-grouped classifier achieves macro-F1 0.489, compared wit
 
 The final model flags 66 probabilities between 0.4 and 0.6, including 59 nontraining windows. These uncalibrated probabilities guide close reading; they do not establish mixed meanings or frame prevalence. Full predictions, evaluation folds, features, and metrics are saved under `outputs/expanded/`.
 
-Independent human review belongs in `data/expanded/annotation_review.csv`. Those fields remain blank in this version. The default `python src/run_classifier.py` uses that independent-review route and will record `awaiting_review_labels` until its requirements are met. Use the explicit weak-mode command above to reproduce the supplied results. Do not copy weak labels into human-review fields.
+`data/expanded/annotation_review.csv` contains the author's original judgments for 20 purposively selected occurrences. The original sample has eight GOVERNANCE, one TECHNICAL, four MIXED, and seven OTHER judgments. `data/review/original_human_review.csv` preserves the sample with reasons and source links. These judgments support close reading and do not provide a random test set or an independent accuracy estimate.
 
-The NER outputs contain false positives, including AI and policy titles classified as organizations. The 36-item audit and 12 PDF-checked close-reading entries are assistant-produced and are labeled accordingly. No independent annotation agreement or human accuracy statistic is claimed.
+`data/review/immediate_function_review.csv` records a subsequent assistant application of the author's selected rule: code the focal term's immediate function, while retaining broader public reassurance and company image in interpretation notes. Eleven proposed labels differ from the original human codes. The audit attributes those revisions to the assistant and does not present them as individually human-confirmed labels. Original human fields are preserved unchanged. A MIXED reading requires a direct connection between technical protection or evidence and institutional action.
+
+The model was not retrained after this review, and the reported classifier metrics remain the weak-label results. The default `python src/run_classifier.py` uses original human labels and will record `awaiting_review_labels` while either focal class has fewer than 25 reviewed examples. Use the explicit weak-mode command above to reproduce the supplied results. Do not copy weak labels or assisted revisions into human-review fields.
+
+The NER outputs contain false positives, including AI and policy titles classified as organizations. The 36-item entity audit remains assistant-produced. The 12 PDF-checked close-reading entries retain their initial assistant readings alongside any original human code and separately attributed immediate-function revision. Their `human_reviewed` field indicates that the focal occurrence was included in the human review; it does not endorse every assistant interpretation in the row. No independent annotation agreement or human accuracy statistic is claimed.
 
 ## Source provenance
 
-Company documents are primary evidence. Source URLs and retrieval metadata are retained with the data. Frozen extracted text is the analysis source; downloading a newer page or extracting a PDF again must not silently replace it. Publication and retrieval dates are different, and the current corpus does not establish a 2023–2026 trend.
+Company documents are primary evidence. Source URLs and retrieval metadata are retained with the data. Frozen extracted text is the analysis source; downloading a newer page or extracting a PDF again must not silently replace it. Publication and retrieval dates are different, and the current corpus does not establish a 2023–2026 trend. `verified_document_pages` in the close-reading table uses page numbers printed in the retained PDFs; `verified_pdf_viewer_pages` retains the one-based viewer positions for navigation. These can differ when a document has cover or contents pages.
 
 The source documents remain attributable to their respective publishers. This repository preserves them for the course analysis and does not assign a new license to their contents.

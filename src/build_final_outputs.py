@@ -25,6 +25,18 @@ def read(name):
 def normalized(text):
     return re.sub(r'\s+', ' ', unicodedata.normalize('NFKC',text)).strip().lower()
 
+def printed_page_number(document_id, text):
+    """Read the printed locator independently of the PDF viewer's page count."""
+    if document_id == 'anthropic_rsp_v22':
+        match = re.search(r'responsible scaling policy, anthropic\s+(\d+)\s*$', normalized(text))
+    elif document_id == 'xai_rmf_2025':
+        match = re.match(r'\s*(\d+)\b', text)
+    else:
+        match = re.search(r'\n(\d+)\s*$', text)
+    if match is None:
+        raise ValueError(f'No printed page number found for {document_id}')
+    return match[1]
+
 READINGS = [
  ('openai_preparedness_v2_lex0013','Safety Advisory Group','GOVERNANCE','An advisory body recommends safeguards while leadership retains approval authority; the named committee oversees decisions.'),
  ('openai_preparedness_v2_lex0087','Reliable and Robust System Oversight','TECHNICAL','Oversight here describes detecting and preventing harmful model actions; the word alone does not identify board governance.'),
@@ -66,17 +78,30 @@ def main():
               'target':'held-out agreement with weak rule labels'} for r in metrics])
     predictions=read('outputs/expanded/classifier_all_predictions.csv')
     byid={r['context_id']:r for r in predictions}
+    human={r['context_id']:r for r in read('data/expanded/annotation_review.csv')
+           if r['manual_frame'] and r['reviewer'].strip()}
+    clarified={r['context_id']:r for r in read('data/review/immediate_function_review.csv')}
     evidence=[]; pdfs={}
     for ident,anchor,frame,interpretation in READINGS:
         row=byid[ident];doc=row['document_id']
         if doc not in pdfs:pdfs[doc]=PdfReader(ROOT/'data/original_pdfs'/f'{doc}.pdf')
         pages=[i+1 for i,p in enumerate(pdfs[doc].pages) if normalized(anchor) in normalized(p.extract_text())]
         assert pages, (ident,anchor)
+        printed=[printed_page_number(doc,pdfs[doc].pages[i-1].extract_text()) for i in pages]
+        manual=human.get(ident,{})
+        clarification=clarified.get(ident,{})
         evidence.append({'context_id':ident,'document_id':doc,'source_url':row['source_url'],
-                         'verified_pdf_viewer_pages':';'.join(map(str,pages)),'verification_anchor':anchor,
+                         'verified_pdf_viewer_pages':';'.join(map(str,pages)),
+                         'verified_document_pages':';'.join(printed),'verification_anchor':anchor,
                          'assistant_reading':frame,'interpretation':interpretation,
                          'p_technical_final_model':row['p_technical'],'training_example':row['was_training_example'],
-                         'human_reviewed':False,'provenance':'assistant close reading checked against retained source PDF'})
+                         'human_reviewed':bool(manual),
+                         'original_manual_frame':manual.get('manual_frame',''),
+                         'manual_reviewer':manual.get('reviewer',''),
+                         'assistant_immediate_function_frame':clarification.get('immediate_function_frame',''),
+                         'assistant_revision_status':clarification.get('revision_status',''),
+                         'assistant_revision_human_confirmed':clarification.get('individual_revised_label_human_confirmed',''),
+                         'provenance':'Initial assistant reading checked against retained PDF; original human code and assisted clarification are separate fields. Human review of the occurrence does not confirm the assistant interpretation.'})
     write_csv(FINAL/'close_reading_evidence.csv',evidence)
     types=Counter()
     for row in read('outputs/expanded/ner_entity_types.csv'):types[row['entity_type']]+=int(row['mentions'])
@@ -89,7 +114,11 @@ def main():
            'nontraining_occurrences':sum(r['was_training_example']=='False' for r in predictions),
            'near_half_all':sum(r['near_half_review_flag']=='True' for r in predictions),
            'near_half_nontraining':sum(r['was_training_example']=='False' and r['near_half_review_flag']=='True' for r in predictions),
-           'interpretation':'Predictions are model outputs, not estimated frame prevalence; close readings are assistant-produced and user-unreviewed.'}
+           'original_human_reviewed_occurrences':len(human),
+           'original_human_frame_counts':dict(Counter(r['manual_frame'] for r in human.values())),
+           'assistant_revised_occurrences':sum(r['revision_status']=='revised interpretation' for r in clarified.values()),
+           'classifier_retrained_after_review':False,
+           'interpretation':'Predictions are model outputs, not estimated frame prevalence. The purposive human review is preserved separately from assistant interpretations and does not supply an independent accuracy estimate.'}
     (FINAL/'report_statistics.json').write_text(json.dumps(stats,indent=2));print(json.dumps(stats,indent=2))
 
 if __name__=='__main__':main()

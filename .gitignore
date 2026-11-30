@@ -18,6 +18,10 @@ __pycache__/
 /word_files/
 /archive/
 /reports/
+/current_report/
+/report_revisions/
+/review_materials/
+/CORPUS_PUBLICATION_CONTEXT*
 *.docx
 *.zip
 *.pdf

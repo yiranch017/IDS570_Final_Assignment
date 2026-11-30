@@ -6,5 +6,14 @@
   "nontraining_occurrences": 278,
   "near_half_all": 66,
   "near_half_nontraining": 59,
-  "interpretation": "Predictions are model outputs, not estimated frame prevalence; close readings are assistant-produced and user-unreviewed."
+  "original_human_reviewed_occurrences": 20,
+  "original_human_frame_counts": {
+    "GOVERNANCE": 8,
+    "OTHER": 7,
+    "MIXED": 4,
+    "TECHNICAL": 1
+  },
+  "assistant_revised_occurrences": 11,
+  "classifier_retrained_after_review": false,
+  "interpretation": "Predictions are model outputs, not estimated frame prevalence. The purposive human review is preserved separately from assistant interpretations and does not supply an independent accuracy estimate."
 }
